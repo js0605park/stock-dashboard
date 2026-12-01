@@ -113,8 +113,13 @@ footer{padding:14px;font-size:11px;color:var(--mute);line-height:1.6}
   var D = JSON.parse(document.getElementById('payload').textContent);
   var mkt = 'us', flt = 's1';
 
-  function won(v){return v.toLocaleString('ko-KR',{maximumFractionDigits:0})+'원'}
-  function usd(v){return '$'+v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+  function num(v,dec){
+    var s=(dec!=null?v.toFixed(dec):String(Math.round(v))).split('.');
+    s[0]=s[0].replace(/\B(?=(\d{3})+(?!\d))/g,',');
+    return s.join('.');
+  }
+  function won(v){return num(v,0)+'원'}
+  function usd(v){return '$'+num(v,2)}
   function price(s){return s.currency==='KRW'?won(s.close):usd(s.close)}
   function pct(s){
     var v=s.change_pct;
@@ -126,7 +131,7 @@ footer{padding:14px;font-size:11px;color:var(--mute);line-height:1.6}
   idxHost.innerHTML = D.markets.us.indices.concat(D.markets.kr.indices).map(function(i){
     var v=i.change_pct;
     return '<div><b>'+i.name+'</b><span class="'+(v>0?'up':v<0?'down':'flat')+'">'+
-      i.close.toLocaleString('en-US',{maximumFractionDigits:2})+' '+(v>0?'+':'')+v.toFixed(2)+'%</span></div>';
+      num(i.close,2)+' '+(v>0?'+':'')+v.toFixed(2)+'%</span></div>';
   }).join('');
 
   document.getElementById('gen').textContent = D.generated_at_label;
