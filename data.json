@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T11:05:19+09:00",
- "generated_at_label": "2026-12-01 11:05 KST",
+ "generated_at": "2026-12-01T11:07:55+09:00",
+ "generated_at_label": "2026-12-01 11:07 KST",
  "source": "Yahoo Finance 일별/주별 시세 (장마감 종가 기준) · CNN Fear & Greed",
  "criteria": "RSI 25 · OBV 25(보조 15) · MACD 20 · 주봉 20 · 상대강도 10 = 100점",
  "sentiment": {
