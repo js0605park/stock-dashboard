@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-01T23:34:54+09:00",
- "generated_at_label": "2026-12-01 23:34 KST",
+ "generated_at": "2026-12-01T23:37:56+09:00",
+ "generated_at_label": "2026-12-01 23:37 KST",
  "source": "Yahoo Finance 일별/주별 시세 (장마감 종가 기준) · CNN Fear & Greed",
  "criteria": "RSI 25 · OBV 25(보조 15) · MACD 20 · 주봉 20 · 쌍바닥 10 = 100점 · 전제 20일 수익률 ≤0% + RSI·OBV · RSI 상한 1차 45/40 · 2차 50/45 (미장·미장ETF/국장·국내ETF)",
  "sentiment": {
   "vix": {
    "key": "vix",
    "name": "VIX",
-   "value": 21.13,
-   "change_pct": -3.78,
+   "value": 21.05,
+   "change_pct": -4.14,
    "state": "경계",
    "as_of": "12/1 (화)",
    "url": "https://finance.yahoo.com/quote/%5EVIX"
@@ -92,7 +92,7 @@
   },
   "us_etf": {
    "label": "미장 ETF",
-   "count": 17,
+   "count": 18,
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "indices": [
@@ -123,8 +123,8 @@
    ],
    "summary": [
     "다우존스 +0.10% · S&P 500 +0.65% · 나스닥 +1.45% — 지수 동반 상승 마감",
-    "관심종목 17개 중 상승 14 / 하락 3, 상승 주도 라운드힐 T-REX 2배 DRAM ETF +17.2%, 라운드힐 메모리 ETF +8.9%",
-    "미장 ETF 17개 · 미장 규칙 (RSI<40 · 상한 45/50 · S&P 500 · USD)"
+    "관심종목 18개 중 상승 15 / 하락 3, 상승 주도 라운드힐 T-REX 2배 DRAM ETF +17.2%, 앰플리파이 아시아 메모리 TOP10 ETF +9.6%",
+    "미장 ETF 18개 · 미장 규칙 (RSI<40 · 상한 45/50 · S&P 500 · USD)"
    ]
   },
   "kr_etf": {
@@ -7415,6 +7415,65 @@
      "max": 10,
      "value": null,
      "text": "저점 53.40 (42일 전) → 54.57 (5일 전) 차 +2.2% · 사이 반등 고점 59.20(+8.5%) · 간격 37일"
+    }
+   }
+  },
+  {
+   "market": "us_etf",
+   "sym": "AHBM",
+   "ticker": "AHBM",
+   "name": "앰플리파이 아시아 메모리 TOP10 ETF",
+   "board": "US",
+   "close": 17.36,
+   "prev_close": 15.84,
+   "change_pct": 9.6,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "USD",
+   "is_us": true,
+   "total": 45,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -15.9,
+   "cap1": 45.0,
+   "cap2": 50.0,
+   "cap_state": "2차 이내",
+   "block": "OBV 신호 미충족",
+   "obv_state": "신호 없음",
+   "db_state": "쌍바닥 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 40,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 47.6,
+     "text": "RSI 47.6 · 10일 최저 28.0(40 미만) → 현재 47.6, 기준선 재돌파 · 상한 1차 45/2차 50 (2차 이내)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -15.9,
+     "text": "20일 주가 -15.9% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -1.48,
+     "text": "MACD -1.48 / 시그널 -1.62 · 0선 아래 골든크로스 (1일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "주봉 데이터 부족"
+    },
+    "쌍바닥": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "7거래일 이상 떨어진 두 저점(±6%) 없음"
     }
    }
   },
