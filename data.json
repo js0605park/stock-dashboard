@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T11:42:23+09:00",
- "generated_at_label": "2026-12-01 11:42 KST",
+ "generated_at": "2026-12-01T13:30:14+09:00",
+ "generated_at_label": "2026-12-01 13:30 KST",
  "source": "Yahoo Finance 일별/주별 시세 (장마감 종가 기준) · CNN Fear & Greed",
- "criteria": "RSI 25 · OBV 25(보조 15) · MACD 20 · 주봉 20 · 상대강도 10 = 100점",
+ "criteria": "RSI 25 · OBV 25(보조 15) · MACD 20 · 주봉 20 · 상대강도 10 = 100점 (미장·SOXX RSI<40, 국장·국내 ETF RSI<30)",
  "sentiment": {
   "vix": {
    "key": "vix",
@@ -30,6 +30,7 @@
    "label": "미장",
    "count": 82,
    "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
    "indices": [
     {
      "symbol": "^DJI",
@@ -58,13 +59,14 @@
    ],
    "summary": [
     "다우존스 +0.10% · S&P 500 +0.65% · 나스닥 +1.45% — 지수 동반 상승 마감",
-    "관심종목 82개 중 상승 56 / 하락 26, 상승 주도 라운드힐 T-REX 2배 DRAM ETF +17.2%, 팔로 알토 네트웍스 +10.1%"
+    "관심종목 82개 중 상승 57 / 하락 25, 상승 주도 라운드힐 T-REX 2배 DRAM ETF +17.2%, 팔로 알토 네트웍스 +10.1%"
    ]
   },
   "kr": {
    "label": "국장",
    "count": 37,
    "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
    "indices": [
     {
      "symbol": "^KS11",
@@ -87,6 +89,35 @@
     "코스피 +6.21% · 코스닥 +3.89% — 지수 동반 상승 마감",
     "관심종목 37개 중 상승 34 / 하락 3, 상승 주도 LG이노텍 +16.0%, SK스퀘어 +12.1%"
    ]
+  },
+  "etf": {
+   "label": "ETF",
+   "count": 21,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "indices": [
+    {
+     "symbol": "^KS11",
+     "name": "코스피",
+     "close": 5221.17,
+     "change_pct": 6.21,
+     "as_of": "11/30 (월)",
+     "as_of_iso": "2026-11-30"
+    },
+    {
+     "symbol": "^KQ11",
+     "name": "코스닥",
+     "close": 736.55,
+     "change_pct": 3.89,
+     "as_of": "11/30 (월)",
+     "as_of_iso": "2026-11-30"
+    }
+   ],
+   "summary": [
+    "코스피 +6.21% · 코스닥 +3.89% — 지수 동반 상승 마감",
+    "관심종목 21개 중 상승 18 / 하락 3, 상승 주도 TIGER AI반도체핵심공정 +10.2%, HANARO 전력설비투자 +9.2%",
+    "국내 ETF 20개 (RSI<30 · 코스피 기준) · 미국 ETF 1개 (RSI<40 · S&P 500 기준)"
+   ]
   }
  },
  "stocks": [
@@ -102,6 +133,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 100,
    "stage1": false,
@@ -155,6 +187,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 90,
    "stage1": false,
@@ -208,6 +241,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 90,
    "stage1": false,
@@ -261,6 +295,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 90,
    "stage1": false,
@@ -314,6 +349,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 80,
    "stage1": false,
@@ -367,6 +403,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 80,
    "stage1": false,
@@ -420,6 +457,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 80,
    "stage1": false,
@@ -473,6 +511,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 75,
    "stage1": false,
@@ -526,6 +565,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 75,
    "stage1": false,
@@ -579,6 +619,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 75,
    "stage1": false,
@@ -632,6 +673,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 70,
    "stage1": true,
@@ -685,6 +727,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 70,
    "stage1": false,
@@ -738,6 +781,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 70,
    "stage1": false,
@@ -791,6 +835,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 70,
    "stage1": true,
@@ -844,6 +889,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 70,
    "stage1": true,
@@ -897,6 +943,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 70,
    "stage1": false,
@@ -950,6 +997,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 70,
    "stage1": false,
@@ -1003,6 +1051,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 70,
    "stage1": false,
@@ -1056,6 +1105,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 70,
    "stage1": false,
@@ -1109,6 +1159,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 70,
    "stage1": true,
@@ -1162,6 +1213,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 65,
    "stage1": false,
@@ -1215,6 +1267,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 60,
    "stage1": true,
@@ -1268,6 +1321,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 60,
    "stage1": true,
@@ -1321,6 +1375,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 60,
    "stage1": true,
@@ -1374,6 +1429,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 55,
    "stage1": false,
@@ -1427,6 +1483,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 55,
    "stage1": false,
@@ -1480,6 +1537,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 55,
    "stage1": false,
@@ -1533,6 +1591,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 55,
    "stage1": false,
@@ -1586,6 +1645,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 55,
    "stage1": false,
@@ -1639,6 +1699,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 55,
    "stage1": false,
@@ -1692,6 +1753,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -1745,6 +1807,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -1798,6 +1861,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -1851,6 +1915,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -1904,6 +1969,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -1957,6 +2023,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -2010,6 +2077,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -2063,6 +2131,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -2116,6 +2185,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -2169,6 +2239,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -2222,6 +2293,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -2275,6 +2347,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -2328,6 +2401,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -2381,6 +2455,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -2434,6 +2509,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -2487,6 +2563,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -2540,6 +2617,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -2593,6 +2671,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -2646,6 +2725,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -2699,6 +2779,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -2752,6 +2833,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -2805,6 +2887,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
@@ -2848,6 +2931,60 @@
   },
   {
    "market": "us",
+   "sym": "SNDK",
+   "ticker": "SNDK",
+   "name": "샌디스크",
+   "board": null,
+   "close": 89.83,
+   "prev_close": 85.36,
+   "change_pct": 5.24,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "USD",
+   "is_us": true,
+   "ref": "^GSPC",
+   "total": 45,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "신호 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 40,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 37.4,
+     "text": "RSI 37.4 · 10일 최저 25.4 (기준 40) 과매도 후 반등"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -37.6,
+     "text": "20일 주가 -37.6% · OBV 신호 없음"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -20.75,
+     "text": "MACD -20.75 / 시그널 -21.48 · 0선 아래 골든크로스 (1일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 0,
+     "max": 10,
+     "value": -18.8,
+     "text": "10일 -18.8% vs 지수 -2.9%",
+     "idx_ret": -2.9
+    }
+   }
+  },
+  {
+   "market": "us",
    "sym": "RKLB",
    "ticker": "RKLB",
    "name": "로켓 랩",
@@ -2858,6 +2995,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 40,
    "stage1": true,
@@ -2911,6 +3049,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 35,
    "stage1": false,
@@ -2964,6 +3103,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 35,
    "stage1": false,
@@ -3017,6 +3157,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 30,
    "stage1": false,
@@ -3070,6 +3211,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 30,
    "stage1": false,
@@ -3123,6 +3265,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 30,
    "stage1": false,
@@ -3176,6 +3319,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 30,
    "stage1": false,
@@ -3229,6 +3373,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 30,
    "stage1": false,
@@ -3282,6 +3427,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 30,
    "stage1": false,
@@ -3335,6 +3481,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 30,
    "stage1": false,
@@ -3388,6 +3535,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 30,
    "stage1": false,
@@ -3441,6 +3589,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 30,
    "stage1": false,
@@ -3494,6 +3643,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 30,
    "stage1": false,
@@ -3547,6 +3697,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 30,
    "stage1": false,
@@ -3600,6 +3751,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 30,
    "stage1": false,
@@ -3653,6 +3805,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 25,
    "stage1": false,
@@ -3706,6 +3859,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 25,
    "stage1": false,
@@ -3759,6 +3913,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 25,
    "stage1": false,
@@ -3812,6 +3967,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 25,
    "stage1": false,
@@ -3865,6 +4021,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 25,
    "stage1": false,
@@ -3918,6 +4075,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 25,
    "stage1": false,
@@ -3971,6 +4129,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 25,
    "stage1": false,
@@ -4024,6 +4183,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 25,
    "stage1": false,
@@ -4077,6 +4237,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 25,
    "stage1": false,
@@ -4120,59 +4281,6 @@
   },
   {
    "market": "us",
-   "sym": "SNDK",
-   "ticker": "SNDK",
-   "name": "샌디스크",
-   "board": null,
-   "close": 94.39,
-   "prev_close": 97.03,
-   "change_pct": -2.71,
-   "as_of": "11/19 (목)",
-   "as_of_iso": "2026-11-19",
-   "currency": "USD",
-   "ref": "^GSPC",
-   "total": 25,
-   "stage1": false,
-   "stage2": false,
-   "obv_state": "신호 없음",
-   "wk_state": "추세 미충족",
-   "rsi_ref": 40,
-   "calc": {
-    "RSI": {
-     "score": 25,
-     "max": 25,
-     "value": 29.4,
-     "text": "RSI 29.4 · 10일 최저 26.3 (기준 40) 과매도 후 반등"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": -40.1,
-     "text": "20일 주가 -40.1% · OBV 신호 없음"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 20,
-     "value": -21.18,
-     "text": "MACD -21.18 / 시그널 -20.27 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 20,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "상대강도": {
-     "score": 0,
-     "max": 10,
-     "value": -6.4,
-     "text": "10일 -6.4% vs 지수 -6.4%",
-     "idx_ret": -6.4
-    }
-   }
-  },
-  {
-   "market": "us",
    "sym": "TSM",
    "ticker": "TSM",
    "name": "TSMC",
@@ -4183,6 +4291,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 25,
    "stage1": false,
@@ -4236,6 +4345,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 25,
    "stage1": false,
@@ -4289,6 +4399,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 25,
    "stage1": false,
@@ -4342,6 +4453,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 20,
    "stage1": false,
@@ -4395,6 +4507,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "USD",
+   "is_us": true,
    "ref": "^GSPC",
    "total": 10,
    "stage1": false,
@@ -4448,6 +4561,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 90,
    "stage1": false,
@@ -4501,6 +4615,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 75,
    "stage1": false,
@@ -4554,6 +4669,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 70,
    "stage1": false,
@@ -4607,6 +4723,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KQ11",
    "total": 70,
    "stage1": false,
@@ -4660,6 +4777,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 70,
    "stage1": false,
@@ -4713,6 +4831,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KQ11",
    "total": 65,
    "stage1": false,
@@ -4766,6 +4885,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 50,
    "stage1": true,
@@ -4819,6 +4939,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 50,
    "stage1": true,
@@ -4872,6 +4993,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 50,
    "stage1": true,
@@ -4925,6 +5047,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 50,
    "stage1": true,
@@ -4978,6 +5101,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 45,
    "stage1": false,
@@ -5031,6 +5155,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 45,
    "stage1": false,
@@ -5084,6 +5209,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 45,
    "stage1": false,
@@ -5137,6 +5263,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 45,
    "stage1": false,
@@ -5190,6 +5317,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 45,
    "stage1": false,
@@ -5243,6 +5371,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 45,
    "stage1": false,
@@ -5296,6 +5425,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KQ11",
    "total": 45,
    "stage1": false,
@@ -5349,6 +5479,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 45,
    "stage1": false,
@@ -5402,6 +5533,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 40,
    "stage1": false,
@@ -5455,6 +5587,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 35,
    "stage1": false,
@@ -5508,6 +5641,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 35,
    "stage1": false,
@@ -5561,6 +5695,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 35,
    "stage1": false,
@@ -5614,6 +5749,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 35,
    "stage1": false,
@@ -5667,6 +5803,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 35,
    "stage1": false,
@@ -5720,6 +5857,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KQ11",
    "total": 35,
    "stage1": false,
@@ -5773,6 +5911,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 35,
    "stage1": false,
@@ -5826,6 +5965,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 25,
    "stage1": false,
@@ -5879,6 +6019,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 25,
    "stage1": false,
@@ -5932,6 +6073,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 25,
    "stage1": false,
@@ -5985,6 +6127,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 20,
    "stage1": false,
@@ -6038,6 +6181,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 20,
    "stage1": false,
@@ -6091,6 +6235,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 20,
    "stage1": false,
@@ -6144,6 +6289,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KQ11",
    "total": 20,
    "stage1": false,
@@ -6197,6 +6343,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 15,
    "stage1": false,
@@ -6250,6 +6397,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 10,
    "stage1": false,
@@ -6303,6 +6451,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 0,
    "stage1": false,
@@ -6356,6 +6505,7 @@
    "as_of": "11/30 (월)",
    "as_of_iso": "2026-11-30",
    "currency": "KRW",
+   "is_us": false,
    "ref": "^KS11",
    "total": 0,
    "stage1": false,
@@ -6393,6 +6543,1140 @@
      "max": 10,
      "value": -5.8,
      "text": "10일 -5.8% vs 지수 +2.4%",
+     "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "etf",
+   "sym": "426030.KS",
+   "ticker": "426030",
+   "name": "TIME 미국나스닥100액티브",
+   "board": "KOSPI",
+   "close": 34580.0,
+   "prev_close": 34390.0,
+   "change_pct": 0.55,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "is_us": false,
+   "ref": "^KS11",
+   "total": 70,
+   "stage1": true,
+   "stage2": false,
+   "obv_state": "매집 다이버전스",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 39.3,
+     "text": "RSI 39.3 · 10일 최저 28.5 (기준 30) 과매도 후 반등"
+    },
+    "OBV": {
+     "score": 25,
+     "max": 25,
+     "value": -13.7,
+     "text": "20일 주가 -13.7% · 매집 다이버전스 (주가 횡보·하락 속 OBV 상승)"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -1997.21,
+     "text": "MACD -1997.21 / 시그널 -2141.87 · 0선 아래 골든크로스 (2일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 0,
+     "max": 10,
+     "value": -3.4,
+     "text": "10일 -3.4% vs 지수 +2.4%",
+     "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "etf",
+   "sym": "157500.KS",
+   "ticker": "157500",
+   "name": "TIGER 증권",
+   "board": "KOSPI",
+   "close": 10570.0,
+   "prev_close": 9820.0,
+   "change_pct": 7.64,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "is_us": false,
+   "ref": "^KS11",
+   "total": 55,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "신호 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 63.3,
+     "text": "RSI 63.3 · 10일 최저 29.0 (기준 30) 과매도 후 반등"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": 4.3,
+     "text": "20일 주가 +4.3% · OBV 신호 없음"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -220.21,
+     "text": "MACD -220.21 / 시그널 -450.90 · 0선 아래 골든크로스 (5일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 10,
+     "max": 10,
+     "value": 19.6,
+     "text": "10일 +19.6% vs 지수 +2.4%",
+     "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "etf",
+   "sym": "455850.KS",
+   "ticker": "455850",
+   "name": "SOL AI반도체소부장",
+   "board": "KOSPI",
+   "close": 18995.0,
+   "prev_close": 18025.0,
+   "change_pct": 5.38,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "is_us": false,
+   "ref": "^KS11",
+   "total": 55,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "매집 다이버전스",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 47.6,
+     "text": "RSI 47.6 · 10일 최저 37.3 (기준 30) 기준 미달·반등 없음"
+    },
+    "OBV": {
+     "score": 25,
+     "max": 25,
+     "value": -12.7,
+     "text": "20일 주가 -12.7% · 매집 다이버전스 (주가 횡보·하락 속 OBV 상승)"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -1358.94,
+     "text": "MACD -1358.94 / 시그널 -1587.82 · 0선 아래 골든크로스 (2일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 10,
+     "max": 10,
+     "value": 2.9,
+     "text": "10일 +2.9% vs 지수 +2.4%",
+     "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "etf",
+   "sym": "0023A0.KS",
+   "ticker": "0023A0",
+   "name": "SOL 미국양자컴퓨팅TOP10",
+   "board": "KOSPI",
+   "close": 15695.0,
+   "prev_close": 15465.0,
+   "change_pct": 1.49,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "is_us": false,
+   "ref": "^KS11",
+   "total": 45,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "신호 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 42.3,
+     "text": "RSI 42.3 · 10일 최저 26.2 (기준 30) 과매도 후 반등"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -12.7,
+     "text": "20일 주가 -12.7% · OBV 신호 없음"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -1218.85,
+     "text": "MACD -1218.85 / 시그널 -1335.16 · 0선 아래 골든크로스 (2일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 0,
+     "max": 10,
+     "value": -3.5,
+     "text": "10일 -3.5% vs 지수 +2.4%",
+     "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "etf",
+   "sym": "266390.KS",
+   "ticker": "266390",
+   "name": "KODEX 경기소비재",
+   "board": "KOSPI",
+   "close": 15900.0,
+   "prev_close": 15355.0,
+   "change_pct": 3.55,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "is_us": false,
+   "ref": "^KS11",
+   "total": 45,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "OBV 20일선 상회",
+   "wk_state": "20주선 상승 전환",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 66.7,
+     "text": "RSI 66.7 · 10일 최저 48.3 (기준 30) 기준 미달·반등 없음"
+    },
+    "OBV": {
+     "score": 15,
+     "max": 25,
+     "value": 20.0,
+     "text": "20일 주가 +20.0% · OBV 20일선 상회 (거래량 유입)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 20,
+     "value": 359.08,
+     "text": "MACD +359.08 / 시그널 +210.56 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 20,
+     "max": 20,
+     "value": null,
+     "text": "20주선 상승 전환"
+    },
+    "상대강도": {
+     "score": 10,
+     "max": 10,
+     "value": 11.0,
+     "text": "10일 +11.0% vs 지수 +2.4%",
+     "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "etf",
+   "sym": "396500.KS",
+   "ticker": "396500",
+   "name": "TIGER 반도체TOP10",
+   "board": "KOSPI",
+   "close": 26505.0,
+   "prev_close": 24410.0,
+   "change_pct": 8.58,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "is_us": false,
+   "ref": "^KS11",
+   "total": 45,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "OBV 20일선 상회",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 48.5,
+     "text": "RSI 48.5 · 10일 최저 35.3 (기준 30) 기준 미달·반등 없음"
+    },
+    "OBV": {
+     "score": 15,
+     "max": 25,
+     "value": -16.4,
+     "text": "20일 주가 -16.4% · OBV 20일선 상회 (거래량 유입)"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -1739.86,
+     "text": "MACD -1739.86 / 시그널 -1960.34 · 0선 아래 골든크로스 (1일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 10,
+     "max": 10,
+     "value": 5.2,
+     "text": "10일 +5.2% vs 지수 +2.4%",
+     "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "etf",
+   "sym": "456600.KS",
+   "ticker": "456600",
+   "name": "TIME 글로벌AI인공지능액티브",
+   "board": "KOSPI",
+   "close": 42550.0,
+   "prev_close": 42005.0,
+   "change_pct": 1.3,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "is_us": false,
+   "ref": "^KS11",
+   "total": 45,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "신호 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 39.3,
+     "text": "RSI 39.3 · 10일 최저 22.4 (기준 30) 과매도 후 반등"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -12.8,
+     "text": "20일 주가 -12.8% · OBV 신호 없음"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -2609.55,
+     "text": "MACD -2609.55 / 시그널 -2855.59 · 0선 아래 골든크로스 (2일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 0,
+     "max": 10,
+     "value": -2.8,
+     "text": "10일 -2.8% vs 지수 +2.4%",
+     "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "etf",
+   "sym": "SOXX",
+   "ticker": "SOXX",
+   "name": "아이셰어즈 반도체 ETF",
+   "board": "US",
+   "close": 137.91,
+   "prev_close": 134.07,
+   "change_pct": 2.86,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "USD",
+   "is_us": true,
+   "ref": "^GSPC",
+   "total": 45,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "신호 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 40,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 44.2,
+     "text": "RSI 44.2 · 10일 최저 29.1 (기준 40) 과매도 후 반등"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -12.3,
+     "text": "20일 주가 -12.3% · OBV 신호 없음"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -8.57,
+     "text": "MACD -8.57 / 시그널 -8.77 · 0선 아래 골든크로스 (1일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 0,
+     "max": 10,
+     "value": -7.6,
+     "text": "10일 -7.6% vs 지수 -2.9%",
+     "idx_ret": -2.9
+    }
+   }
+  },
+  {
+   "market": "etf",
+   "sym": "139280.KS",
+   "ticker": "139280",
+   "name": "TIGER 경기방어",
+   "board": "KOSPI",
+   "close": 12175.0,
+   "prev_close": 12215.0,
+   "change_pct": -0.33,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "is_us": false,
+   "ref": "^KS11",
+   "total": 40,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "신호 없음",
+   "wk_state": "20주선 상승 전환",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 53.5,
+     "text": "RSI 53.5 · 10일 최저 36.6 (기준 30) 기준 미달·반등 없음"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": 3.0,
+     "text": "20일 주가 +3.0% · OBV 신호 없음"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": 9.4,
+     "text": "MACD +9.40 / 시그널 -12.43 · 0선 아래 골든크로스 (2일 전)"
+    },
+    "주봉": {
+     "score": 20,
+     "max": 20,
+     "value": null,
+     "text": "20주선 상승 전환"
+    },
+    "상대강도": {
+     "score": 0,
+     "max": 10,
+     "value": -0.1,
+     "text": "10일 -0.1% vs 지수 +2.4%",
+     "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "etf",
+   "sym": "457480.KS",
+   "ticker": "457480",
+   "name": "ACE 테슬라밸류체인액티브",
+   "board": "KOSPI",
+   "close": 16375.0,
+   "prev_close": 15900.0,
+   "change_pct": 2.99,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "is_us": false,
+   "ref": "^KS11",
+   "total": 35,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "OBV 20일선 상회",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 50.3,
+     "text": "RSI 50.3 · 10일 최저 34.5 (기준 30) 기준 미달·반등 없음"
+    },
+    "OBV": {
+     "score": 15,
+     "max": 25,
+     "value": -5.9,
+     "text": "20일 주가 -5.9% · OBV 20일선 상회 (거래량 유입)"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -380.76,
+     "text": "MACD -380.76 / 시그널 -404.27 · 0선 아래 골든크로스 (1일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 0,
+     "max": 10,
+     "value": 0.4,
+     "text": "10일 +0.4% vs 지수 +2.4%",
+     "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "etf",
+   "sym": "491820.KS",
+   "ticker": "491820",
+   "name": "HANARO 전력설비투자",
+   "board": "KOSPI",
+   "close": 28600.0,
+   "prev_close": 26185.0,
+   "change_pct": 9.22,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "is_us": false,
+   "ref": "^KS11",
+   "total": 35,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "매집 다이버전스",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 50.4,
+     "text": "RSI 50.4 · 10일 최저 33.4 (기준 30) 기준 미달·반등 없음"
+    },
+    "OBV": {
+     "score": 25,
+     "max": 25,
+     "value": -10.0,
+     "text": "20일 주가 -10.0% · 매집 다이버전스 (주가 횡보·하락 속 OBV 상승)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 20,
+     "value": -1884.37,
+     "text": "MACD -1884.37 / 시그널 -2451.66 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 10,
+     "max": 10,
+     "value": 7.4,
+     "text": "10일 +7.4% vs 지수 +2.4%",
+     "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "etf",
+   "sym": "495060.KS",
+   "ticker": "495060",
+   "name": "TIME 코리아밸류업액티브",
+   "board": "KOSPI",
+   "close": 21175.0,
+   "prev_close": 20075.0,
+   "change_pct": 5.48,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "is_us": false,
+   "ref": "^KS11",
+   "total": 35,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "OBV 20일선 상회",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 47.5,
+     "text": "RSI 47.5 · 10일 최저 30.2 (기준 30) 기준 미달·반등 없음"
+    },
+    "OBV": {
+     "score": 15,
+     "max": 25,
+     "value": -10.1,
+     "text": "20일 주가 -10.1% · OBV 20일선 상회 (거래량 유입)"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -988.41,
+     "text": "MACD -988.41 / 시그널 -1145.61 · 0선 아래 골든크로스 (5일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 0,
+     "max": 10,
+     "value": 1.5,
+     "text": "10일 +1.5% vs 지수 +2.4%",
+     "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "etf",
+   "sym": "232080.KS",
+   "ticker": "232080",
+   "name": "TIGER 코스닥150",
+   "board": "KOSPI",
+   "close": 12615.0,
+   "prev_close": 12145.0,
+   "change_pct": 3.87,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "is_us": false,
+   "ref": "^KS11",
+   "total": 25,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "OBV 20일선 상회",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 56.7,
+     "text": "RSI 56.7 · 10일 최저 36.1 (기준 30) 기준 미달·반등 없음"
+    },
+    "OBV": {
+     "score": 15,
+     "max": 25,
+     "value": 1.5,
+     "text": "20일 주가 +1.5% · OBV 20일선 상회 (거래량 유입)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 20,
+     "value": -304.83,
+     "text": "MACD -304.83 / 시그널 -539.92 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 10,
+     "max": 10,
+     "value": 14.4,
+     "text": "10일 +14.4% vs 지수 +2.4%",
+     "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "etf",
+   "sym": "411060.KS",
+   "ticker": "411060",
+   "name": "ACE KRX금현물",
+   "board": "KOSPI",
+   "close": 21770.0,
+   "prev_close": 21905.0,
+   "change_pct": -0.62,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "is_us": false,
+   "ref": "^KS11",
+   "total": 25,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "신호 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 35.8,
+     "text": "RSI 35.8 · 10일 최저 22.2 (기준 30) 과매도 후 반등"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -7.5,
+     "text": "20일 주가 -7.5% · OBV 신호 없음"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 20,
+     "value": -838.53,
+     "text": "MACD -838.53 / 시그널 -760.27 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 0,
+     "max": 10,
+     "value": -5.8,
+     "text": "10일 -5.8% vs 지수 +2.4%",
+     "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "etf",
+   "sym": "466920.KS",
+   "ticker": "466920",
+   "name": "SOL 조선TOP3플러스",
+   "board": "KOSPI",
+   "close": 17545.0,
+   "prev_close": 17050.0,
+   "change_pct": 2.9,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "is_us": false,
+   "ref": "^KS11",
+   "total": 25,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "신호 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 43.1,
+     "text": "RSI 43.1 · 10일 최저 24.5 (기준 30) 과매도 후 반등"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -10.5,
+     "text": "20일 주가 -10.5% · OBV 신호 없음"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 20,
+     "value": -1166.57,
+     "text": "MACD -1166.57 / 시그널 -1360.17 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 0,
+     "max": 10,
+     "value": -4.0,
+     "text": "10일 -4.0% vs 지수 +2.4%",
+     "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "etf",
+   "sym": "471760.KS",
+   "ticker": "471760",
+   "name": "TIGER AI반도체핵심공정",
+   "board": "KOSPI",
+   "close": 9980.0,
+   "prev_close": 9055.0,
+   "change_pct": 10.22,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "is_us": false,
+   "ref": "^KS11",
+   "total": 25,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "OBV 20일선 상회",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 48.5,
+     "text": "RSI 48.5 · 10일 최저 33.9 (기준 30) 기준 미달·반등 없음"
+    },
+    "OBV": {
+     "score": 15,
+     "max": 25,
+     "value": -14.0,
+     "text": "20일 주가 -14.0% · OBV 20일선 상회 (거래량 유입)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 20,
+     "value": -846.16,
+     "text": "MACD -846.16 / 시그널 -1023.99 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 10,
+     "max": 10,
+     "value": 8.2,
+     "text": "10일 +8.2% vs 지수 +2.4%",
+     "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "etf",
+   "sym": "277630.KS",
+   "ticker": "277630",
+   "name": "TIGER 코스피",
+   "board": "KOSPI",
+   "close": 54465.0,
+   "prev_close": 51430.0,
+   "change_pct": 5.9,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "is_us": false,
+   "ref": "^KS11",
+   "total": 20,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "신호 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 48.4,
+     "text": "RSI 48.4 · 10일 최저 30.9 (기준 30) 기준 미달·반등 없음"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -10.4,
+     "text": "20일 주가 -10.4% · OBV 신호 없음"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -2626.52,
+     "text": "MACD -2626.52 / 시그널 -3011.49 · 0선 아래 골든크로스 (2일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 0,
+     "max": 10,
+     "value": 1.8,
+     "text": "10일 +1.8% vs 지수 +2.4%",
+     "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "etf",
+   "sym": "305720.KS",
+   "ticker": "305720",
+   "name": "KODEX 2차전지산업",
+   "board": "KOSPI",
+   "close": 12665.0,
+   "prev_close": 12320.0,
+   "change_pct": 2.8,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "is_us": false,
+   "ref": "^KS11",
+   "total": 20,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "신호 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 50.1,
+     "text": "RSI 50.1 · 10일 최저 33.1 (기준 30) 기준 미달·반등 없음"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -7.6,
+     "text": "20일 주가 -7.6% · OBV 신호 없음"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -504.07,
+     "text": "MACD -504.07 / 시그널 -610.33 · 0선 아래 골든크로스 (2일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 0,
+     "max": 10,
+     "value": 1.8,
+     "text": "10일 +1.8% vs 지수 +2.4%",
+     "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "etf",
+   "sym": "442580.KS",
+   "ticker": "442580",
+   "name": "PLUS 글로벌HBM반도체",
+   "board": "KOSPI",
+   "close": 68580.0,
+   "prev_close": 64575.0,
+   "change_pct": 6.2,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "is_us": false,
+   "ref": "^KS11",
+   "total": 20,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "신호 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 43.7,
+     "text": "RSI 43.7 · 10일 최저 31.0 (기준 30) 기준 미달·반등 없음"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -21.0,
+     "text": "20일 주가 -21.0% · OBV 신호 없음"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -5647.91,
+     "text": "MACD -5647.91 / 시그널 -5946.76 · 0선 아래 골든크로스 (1일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 0,
+     "max": 10,
+     "value": -2.6,
+     "text": "10일 -2.6% vs 지수 +2.4%",
+     "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "etf",
+   "sym": "266410.KS",
+   "ticker": "266410",
+   "name": "KODEX 필수소비재",
+   "board": "KOSPI",
+   "close": 9090.0,
+   "prev_close": 9125.0,
+   "change_pct": -0.38,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "is_us": false,
+   "ref": "^KS11",
+   "total": 10,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "신호 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 54.9,
+     "text": "RSI 54.9 · 10일 최저 41.0 (기준 30) 기준 미달·반등 없음"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": 1.9,
+     "text": "20일 주가 +1.9% · OBV 신호 없음"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 20,
+     "value": 8.01,
+     "text": "MACD +8.01 / 시그널 -80.92 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 10,
+     "max": 10,
+     "value": 5.0,
+     "text": "10일 +5.0% vs 지수 +2.4%",
+     "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "etf",
+   "sym": "091170.KS",
+   "ticker": "091170",
+   "name": "KODEX 은행",
+   "board": "KOSPI",
+   "close": 14150.0,
+   "prev_close": 14035.0,
+   "change_pct": 0.82,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "is_us": false,
+   "ref": "^KS11",
+   "total": 0,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "신호 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 44.1,
+     "text": "RSI 44.1 · 10일 최저 37.0 (기준 30) 기준 미달·반등 없음"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": 0.1,
+     "text": "20일 주가 +0.1% · OBV 신호 없음"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 20,
+     "value": -173.22,
+     "text": "MACD -173.22 / 시그널 -172.93 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 0,
+     "max": 10,
+     "value": -5.7,
+     "text": "10일 -5.7% vs 지수 +2.4%",
      "idx_ret": 2.4
     }
    }
