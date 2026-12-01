@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T11:16:27+09:00",
- "generated_at_label": "2026-12-01 11:16 KST",
+ "generated_at": "2026-12-01T11:42:23+09:00",
+ "generated_at_label": "2026-12-01 11:42 KST",
  "source": "Yahoo Finance 일별/주별 시세 (장마감 종가 기준) · CNN Fear & Greed",
  "criteria": "RSI 25 · OBV 25(보조 15) · MACD 20 · 주봉 20 · 상대강도 10 = 100점",
  "sentiment": {
@@ -58,7 +58,7 @@
    ],
    "summary": [
     "다우존스 +0.10% · S&P 500 +0.65% · 나스닥 +1.45% — 지수 동반 상승 마감",
-    "관심종목 82개 중 상승 57 / 하락 25, 상승 주도 라운드힐 T-REX 2배 DRAM ETF +15.9%, 플루언스 에너지 +10.0%"
+    "관심종목 82개 중 상승 56 / 하락 26, 상승 주도 라운드힐 T-REX 2배 DRAM ETF +17.2%, 팔로 알토 네트웍스 +10.1%"
    ]
   },
   "kr": {
@@ -77,14 +77,14 @@
     {
      "symbol": "^KQ11",
      "name": "코스닥",
-     "close": 708.99,
-     "change_pct": 8.13,
-     "as_of": "11/27 (금)",
-     "as_of_iso": "2026-11-27"
+     "close": 736.55,
+     "change_pct": 3.89,
+     "as_of": "11/30 (월)",
+     "as_of_iso": "2026-11-30"
     }
    ],
    "summary": [
-    "코스피 +6.21% · 코스닥 +8.13% — 지수 동반 상승 마감",
+    "코스피 +6.21% · 코스닥 +3.89% — 지수 동반 상승 마감",
     "관심종목 37개 중 상승 34 / 하락 3, 상승 주도 LG이노텍 +16.0%, SK스퀘어 +12.1%"
    ]
   }
@@ -145,68 +145,68 @@
   },
   {
    "market": "us",
-   "sym": "ZS",
-   "ticker": "ZS",
-   "name": "지스케일러",
+   "sym": "META",
+   "ticker": "META",
+   "name": "메타",
    "board": null,
-   "close": 239.49,
-   "prev_close": 230.86,
-   "change_pct": 3.74,
-   "as_of": "11/27 (금)",
-   "as_of_iso": "2026-11-27",
+   "close": 633.47,
+   "prev_close": 628.96,
+   "change_pct": 0.72,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
    "currency": "USD",
    "ref": "^GSPC",
-   "total": 100,
+   "total": 90,
    "stage1": false,
    "stage2": true,
-   "obv_state": "매집 다이버전스",
-   "wk_state": "20주선 상승 전환",
+   "obv_state": "OBV 20일선 상회",
+   "wk_state": "60주선 상회",
    "rsi_ref": 40,
    "calc": {
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 63.0,
-     "text": "RSI 63.0 · 10일 최저 32.2 (기준 40) 과매도 후 반등"
+     "value": 51.4,
+     "text": "RSI 51.4 · 10일 최저 30.3 (기준 40) 과매도 후 반등"
     },
     "OBV": {
-     "score": 25,
+     "score": 15,
      "max": 25,
-     "value": -3.4,
-     "text": "20일 주가 -3.4% · 매집 다이버전스 (주가 횡보·하락 속 OBV 상승)"
+     "value": 3.0,
+     "text": "20일 주가 +3.0% · OBV 20일선 상회 (거래량 유입)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": 2.35,
-     "text": "MACD +2.35 / 시그널 -2.09 · 0선 아래 골든크로스 (4일 전)"
+     "value": -12.37,
+     "text": "MACD -12.37 / 시그널 -16.45 · 0선 아래 골든크로스 (2일 전)"
     },
     "주봉": {
      "score": 20,
      "max": 20,
      "value": null,
-     "text": "20주선 상승 전환"
+     "text": "60주선 상회"
     },
     "상대강도": {
      "score": 10,
      "max": 10,
-     "value": 23.9,
-     "text": "10일 +23.9% vs 지수 -3.9%",
-     "idx_ret": -3.9
+     "value": -1.3,
+     "text": "10일 -1.3% vs 지수 -2.9%",
+     "idx_ret": -2.9
     }
    }
   },
   {
    "market": "us",
-   "sym": "PLTR",
-   "ticker": "PLTR",
-   "name": "팔란티어 테크놀로지스",
+   "sym": "SPCX",
+   "ticker": "SPCX",
+   "name": "스페이스X(SPCX)",
    "board": null,
-   "close": 172.17,
-   "prev_close": 163.59,
-   "change_pct": 5.24,
-   "as_of": "11/27 (금)",
-   "as_of_iso": "2026-11-27",
+   "close": 137.92,
+   "prev_close": 133.59,
+   "change_pct": 3.24,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
    "currency": "USD",
    "ref": "^GSPC",
    "total": 90,
@@ -219,20 +219,20 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 51.5,
-     "text": "RSI 51.5 · 10일 최저 26.4 (기준 40) 과매도 후 반등"
+     "value": 49.5,
+     "text": "RSI 49.5 · 10일 최저 38.5 (기준 40) 과매도 후 반등"
     },
     "OBV": {
      "score": 15,
      "max": 25,
-     "value": -12.3,
-     "text": "20일 주가 -12.3% · OBV 20일선 상회 (거래량 유입)"
+     "value": 2.4,
+     "text": "20일 주가 +2.4% · OBV 20일선 상회 (거래량 유입)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -6.3,
-     "text": "MACD -6.30 / 시그널 -7.44 · 0선 아래 골든크로스 (2일 전)"
+     "value": -3.48,
+     "text": "MACD -3.48 / 시그널 -3.55 · 0선 아래 골든크로스 (1일 전)"
     },
     "주봉": {
      "score": 20,
@@ -243,9 +243,62 @@
     "상대강도": {
      "score": 10,
      "max": 10,
-     "value": 0.3,
-     "text": "10일 +0.3% vs 지수 -3.9%",
-     "idx_ret": -3.9
+     "value": -0.9,
+     "text": "10일 -0.9% vs 지수 -2.9%",
+     "idx_ret": -2.9
+    }
+   }
+  },
+  {
+   "market": "us",
+   "sym": "ZS",
+   "ticker": "ZS",
+   "name": "지스케일러",
+   "board": null,
+   "close": 260.46,
+   "prev_close": 239.49,
+   "change_pct": 8.76,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "USD",
+   "ref": "^GSPC",
+   "total": 90,
+   "stage1": false,
+   "stage2": true,
+   "obv_state": "OBV 20일선 상회",
+   "wk_state": "20주선 상승 전환",
+   "rsi_ref": 40,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 69.5,
+     "text": "RSI 69.5 · 10일 최저 32.2 (기준 40) 과매도 후 반등"
+    },
+    "OBV": {
+     "score": 15,
+     "max": 25,
+     "value": 9.5,
+     "text": "20일 주가 +9.5% · OBV 20일선 상회 (거래량 유입)"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": 5.67,
+     "text": "MACD +5.67 / 시그널 -0.54 · 0선 아래 골든크로스 (5일 전)"
+    },
+    "주봉": {
+     "score": 20,
+     "max": 20,
+     "value": null,
+     "text": "20주선 상승 전환"
+    },
+    "상대강도": {
+     "score": 10,
+     "max": 10,
+     "value": 35.3,
+     "text": "10일 +35.3% vs 지수 -2.9%",
+     "idx_ret": -2.9
     }
    }
   },
@@ -255,11 +308,11 @@
    "ticker": "DELL",
    "name": "델테크놀로지",
    "board": null,
-   "close": 316.96,
-   "prev_close": 297.06,
-   "change_pct": 6.7,
-   "as_of": "11/27 (금)",
-   "as_of_iso": "2026-11-27",
+   "close": 328.4,
+   "prev_close": 316.96,
+   "change_pct": 3.61,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
    "currency": "USD",
    "ref": "^GSPC",
    "total": 80,
@@ -272,20 +325,20 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 41.0,
-     "text": "RSI 41.0 · 10일 최저 28.5 (기준 40) 과매도 후 반등"
+     "value": 43.2,
+     "text": "RSI 43.2 · 10일 최저 28.5 (기준 40) 과매도 후 반등"
     },
     "OBV": {
      "score": 15,
      "max": 25,
-     "value": -33.3,
-     "text": "20일 주가 -33.3% · OBV 20일선 상회 (거래량 유입)"
+     "value": -22.6,
+     "text": "20일 주가 -22.6% · OBV 20일선 상회 (거래량 유입)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -41.58,
-     "text": "MACD -41.58 / 시그널 -43.82 · 0선 아래 골든크로스 (2일 전)"
+     "value": -38.17,
+     "text": "MACD -38.17 / 시그널 -42.69 · 0선 아래 골든크로스 (3일 전)"
     },
     "주봉": {
      "score": 20,
@@ -296,9 +349,9 @@
     "상대강도": {
      "score": 0,
      "max": 10,
-     "value": -14.6,
-     "text": "10일 -14.6% vs 지수 -3.9%",
-     "idx_ret": -3.9
+     "value": -4.7,
+     "text": "10일 -4.7% vs 지수 -2.9%",
+     "idx_ret": -2.9
     }
    }
   },
@@ -308,11 +361,11 @@
    "ticker": "FLNC",
    "name": "플루언스 에너지",
    "board": null,
-   "close": 5.19,
-   "prev_close": 4.72,
-   "change_pct": 9.96,
-   "as_of": "11/27 (금)",
-   "as_of_iso": "2026-11-27",
+   "close": 5.27,
+   "prev_close": 5.19,
+   "change_pct": 1.54,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
    "currency": "USD",
    "ref": "^GSPC",
    "total": 80,
@@ -325,20 +378,20 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 51.0,
-     "text": "RSI 51.0 · 10일 최저 25.0 (기준 40) 과매도 후 반등"
+     "value": 51.9,
+     "text": "RSI 51.9 · 10일 최저 25.0 (기준 40) 과매도 후 반등"
     },
     "OBV": {
      "score": 25,
      "max": 25,
-     "value": -14.8,
-     "text": "20일 주가 -14.8% · 매집 다이버전스 (주가 횡보·하락 속 OBV 상승)"
+     "value": -7.9,
+     "text": "20일 주가 -7.9% · 매집 다이버전스 (주가 횡보·하락 속 OBV 상승)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -0.55,
-     "text": "MACD -0.55 / 시그널 -0.69 · 0선 아래 골든크로스 (2일 전)"
+     "value": -0.45,
+     "text": "MACD -0.45 / 시그널 -0.64 · 0선 아래 골든크로스 (3일 전)"
     },
     "주봉": {
      "score": 0,
@@ -349,9 +402,9 @@
     "상대강도": {
      "score": 10,
      "max": 10,
-     "value": 9.6,
-     "text": "10일 +9.6% vs 지수 -3.9%",
-     "idx_ret": -3.9
+     "value": 12.6,
+     "text": "10일 +12.6% vs 지수 -2.9%",
+     "idx_ret": -2.9
     }
    }
   },
@@ -410,6 +463,59 @@
   },
   {
    "market": "us",
+   "sym": "CRWD",
+   "ticker": "CRWD",
+   "name": "크라우드 스트라이크 홀딩스",
+   "board": null,
+   "close": 235.24,
+   "prev_close": 217.2,
+   "change_pct": 8.31,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "USD",
+   "ref": "^GSPC",
+   "total": 75,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "신호 없음",
+   "wk_state": "20주선 상승 전환",
+   "rsi_ref": 40,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 52.1,
+     "text": "RSI 52.1 · 10일 최저 37.8 (기준 40) 과매도 후 반등"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -6.1,
+     "text": "20일 주가 -6.1% · OBV 신호 없음"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -6.03,
+     "text": "MACD -6.03 / 시그널 -6.14 · 0선 아래 골든크로스 (1일 전)"
+    },
+    "주봉": {
+     "score": 20,
+     "max": 20,
+     "value": null,
+     "text": "20주선 상승 전환"
+    },
+    "상대강도": {
+     "score": 10,
+     "max": 10,
+     "value": 3.8,
+     "text": "10일 +3.8% vs 지수 -2.9%",
+     "idx_ret": -2.9
+    }
+   }
+  },
+  {
+   "market": "us",
    "sym": "IBM",
    "ticker": "IBM",
    "name": "IBM",
@@ -457,6 +563,59 @@
      "max": 10,
      "value": -0.8,
      "text": "10일 -0.8% vs 지수 -2.9%",
+     "idx_ret": -2.9
+    }
+   }
+  },
+  {
+   "market": "us",
+   "sym": "PLTR",
+   "ticker": "PLTR",
+   "name": "팔란티어 테크놀로지스",
+   "board": null,
+   "close": 168.39,
+   "prev_close": 172.17,
+   "change_pct": -2.2,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "USD",
+   "ref": "^GSPC",
+   "total": 75,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "신호 없음",
+   "wk_state": "20주선 상승 전환",
+   "rsi_ref": 40,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 48.8,
+     "text": "RSI 48.8 · 10일 최저 26.4 (기준 40) 과매도 후 반등"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -8.5,
+     "text": "20일 주가 -8.5% · OBV 신호 없음"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -5.43,
+     "text": "MACD -5.43 / 시그널 -7.04 · 0선 아래 골든크로스 (3일 전)"
+    },
+    "주봉": {
+     "score": 20,
+     "max": 20,
+     "value": null,
+     "text": "20주선 상승 전환"
+    },
+    "상대강도": {
+     "score": 10,
+     "max": 10,
+     "value": 0.2,
+     "text": "10일 +0.2% vs 지수 -2.9%",
      "idx_ret": -2.9
     }
    }
@@ -732,11 +891,11 @@
    "ticker": "PANW",
    "name": "팔로 알토 네트웍스",
    "board": null,
-   "close": 366.76,
-   "prev_close": 356.14,
-   "change_pct": 2.98,
-   "as_of": "11/27 (금)",
-   "as_of_iso": "2026-11-27",
+   "close": 403.96,
+   "prev_close": 366.76,
+   "change_pct": 10.14,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
    "currency": "USD",
    "ref": "^GSPC",
    "total": 70,
@@ -749,20 +908,20 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 56.0,
-     "text": "RSI 56.0 · 10일 최저 35.1 (기준 40) 과매도 후 반등"
+     "value": 65.2,
+     "text": "RSI 65.2 · 10일 최저 35.1 (기준 40) 과매도 후 반등"
     },
     "OBV": {
      "score": 15,
      "max": 25,
-     "value": -3.6,
-     "text": "20일 주가 -3.6% · OBV 20일선 상회 (거래량 유입)"
+     "value": 10.4,
+     "text": "20일 주가 +10.4% · OBV 20일선 상회 (거래량 유입)"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": -2.02,
-     "text": "MACD -2.02 / 시그널 -7.35 · 골든크로스 없음"
+     "value": 2.62,
+     "text": "MACD +2.62 / 시그널 -5.36 · 골든크로스 없음"
     },
     "주봉": {
      "score": 20,
@@ -773,9 +932,9 @@
     "상대강도": {
      "score": 10,
      "max": 10,
-     "value": 13.7,
-     "text": "10일 +13.7% vs 지수 -3.9%",
-     "idx_ret": -3.9
+     "value": 25.4,
+     "text": "10일 +25.4% vs 지수 -2.9%",
+     "idx_ret": -2.9
     }
    }
   },
@@ -838,11 +997,11 @@
    "ticker": "SYM",
    "name": "심보틱",
    "board": null,
-   "close": 38.7,
-   "prev_close": 38.02,
-   "change_pct": 1.79,
-   "as_of": "11/27 (금)",
-   "as_of_iso": "2026-11-27",
+   "close": 39.99,
+   "prev_close": 38.7,
+   "change_pct": 3.33,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
    "currency": "USD",
    "ref": "^GSPC",
    "total": 70,
@@ -855,20 +1014,20 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 55.8,
-     "text": "RSI 55.8 · 10일 최저 28.9 (기준 40) 과매도 후 반등"
+     "value": 59.2,
+     "text": "RSI 59.2 · 10일 최저 28.9 (기준 40) 과매도 후 반등"
     },
     "OBV": {
      "score": 15,
      "max": 25,
-     "value": 3.5,
-     "text": "20일 주가 +3.5% · OBV 20일선 상회 (거래량 유입)"
+     "value": 5.4,
+     "text": "20일 주가 +5.4% · OBV 20일선 상회 (거래량 유입)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -0.76,
-     "text": "MACD -0.76 / 시그널 -1.33 · 0선 아래 골든크로스 (3일 전)"
+     "value": -0.38,
+     "text": "MACD -0.38 / 시그널 -1.14 · 0선 아래 골든크로스 (4일 전)"
     },
     "주봉": {
      "score": 0,
@@ -879,9 +1038,9 @@
     "상대강도": {
      "score": 10,
      "max": 10,
-     "value": 9.2,
-     "text": "10일 +9.2% vs 지수 -3.9%",
-     "idx_ret": -3.9
+     "value": 14.8,
+     "text": "10일 +14.8% vs 지수 -2.9%",
+     "idx_ret": -2.9
     }
    }
   },
@@ -1470,59 +1629,6 @@
   },
   {
    "market": "us",
-   "sym": "META",
-   "ticker": "META",
-   "name": "메타",
-   "board": null,
-   "close": 628.96,
-   "prev_close": 609.89,
-   "change_pct": 3.13,
-   "as_of": "11/27 (금)",
-   "as_of_iso": "2026-11-27",
-   "currency": "USD",
-   "ref": "^GSPC",
-   "total": 55,
-   "stage1": false,
-   "stage2": false,
-   "obv_state": "신호 없음",
-   "wk_state": "추세 미충족",
-   "rsi_ref": 40,
-   "calc": {
-    "RSI": {
-     "score": 25,
-     "max": 25,
-     "value": 50.3,
-     "text": "RSI 50.3 · 10일 최저 30.3 (기준 40) 과매도 후 반등"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": 0.7,
-     "text": "20일 주가 +0.7% · OBV 신호 없음"
-    },
-    "MACD": {
-     "score": 20,
-     "max": 20,
-     "value": -15.27,
-     "text": "MACD -15.27 / 시그널 -17.46 · 0선 아래 골든크로스 (1일 전)"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 20,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "상대강도": {
-     "score": 10,
-     "max": 10,
-     "value": 0.9,
-     "text": "10일 +0.9% vs 지수 -3.9%",
-     "idx_ret": -3.9
-    }
-   }
-  },
-  {
-   "market": "us",
    "sym": "RTX",
    "ticker": "RTX",
    "name": "RTX",
@@ -1735,54 +1841,54 @@
   },
   {
    "market": "us",
-   "sym": "CRWD",
-   "ticker": "CRWD",
-   "name": "크라우드 스트라이크 홀딩스",
+   "sym": "DRAM",
+   "ticker": "DRAM",
+   "name": "라운드힐 메모리 ETF",
    "board": null,
-   "close": 217.2,
-   "prev_close": 209.3,
-   "change_pct": 3.77,
-   "as_of": "11/27 (금)",
-   "as_of_iso": "2026-11-27",
+   "close": 40.93,
+   "prev_close": 37.57,
+   "change_pct": 8.94,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
    "currency": "USD",
    "ref": "^GSPC",
    "total": 45,
    "stage1": false,
    "stage2": false,
    "obv_state": "신호 없음",
-   "wk_state": "20주선 상승 전환",
+   "wk_state": "추세 미충족",
    "rsi_ref": 40,
    "calc": {
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 43.1,
-     "text": "RSI 43.1 · 10일 최저 37.8 (기준 40) 과매도 후 반등"
+     "value": 47.8,
+     "text": "RSI 47.8 · 10일 최저 30.6 (기준 40) 과매도 후 반등"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -16.8,
-     "text": "20일 주가 -16.8% · OBV 신호 없음"
+     "value": -14.7,
+     "text": "20일 주가 -14.7% · OBV 신호 없음"
     },
     "MACD": {
-     "score": 0,
-     "max": 20,
-     "value": -7.61,
-     "text": "MACD -7.61 / 시그널 -6.17 · 골든크로스 없음"
-    },
-    "주봉": {
      "score": 20,
      "max": 20,
+     "value": -3.2,
+     "text": "MACD -3.20 / 시그널 -3.54 · 0선 아래 골든크로스 (1일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
      "value": null,
-     "text": "20주선 상승 전환"
+     "text": "20주선 하락 (60주선 데이터 부족)"
     },
     "상대강도": {
      "score": 0,
      "max": 10,
-     "value": -5.5,
-     "text": "10일 -5.5% vs 지수 -3.9%",
-     "idx_ret": -3.9
+     "value": -3.5,
+     "text": "10일 -3.5% vs 지수 -2.9%",
+     "idx_ret": -2.9
     }
    }
   },
@@ -1894,6 +2000,59 @@
   },
   {
    "market": "us",
+   "sym": "GEV",
+   "ticker": "GEV",
+   "name": "GE 버노바",
+   "board": null,
+   "close": 776.26,
+   "prev_close": 735.31,
+   "change_pct": 5.57,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "USD",
+   "ref": "^GSPC",
+   "total": 45,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "신호 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 40,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 46.5,
+     "text": "RSI 46.5 · 10일 최저 32.0 (기준 40) 과매도 후 반등"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -9.5,
+     "text": "20일 주가 -9.5% · OBV 신호 없음"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -39.62,
+     "text": "MACD -39.62 / 시그널 -41.38 · 0선 아래 골든크로스 (1일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 0,
+     "max": 10,
+     "value": -3.3,
+     "text": "10일 -3.3% vs 지수 -2.9%",
+     "idx_ret": -2.9
+    }
+   }
+  },
+  {
+   "market": "us",
    "sym": "GLW",
    "ticker": "GLW",
    "name": "코닝",
@@ -1994,6 +2153,59 @@
      "max": 10,
      "value": 1.9,
      "text": "10일 +1.9% vs 지수 -2.9%",
+     "idx_ret": -2.9
+    }
+   }
+  },
+  {
+   "market": "us",
+   "sym": "IONQ",
+   "ticker": "IONQ",
+   "name": "아이온큐",
+   "board": null,
+   "close": 26.26,
+   "prev_close": 24.97,
+   "change_pct": 5.17,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "USD",
+   "ref": "^GSPC",
+   "total": 45,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "신호 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 40,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 45.3,
+     "text": "RSI 45.3 · 10일 최저 29.2 (기준 40) 과매도 후 반등"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -12.6,
+     "text": "20일 주가 -12.6% · OBV 신호 없음"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -2.66,
+     "text": "MACD -2.66 / 시그널 -2.73 · 0선 아래 골든크로스 (1일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 0,
+     "max": 10,
+     "value": -9.1,
+     "text": "10일 -9.1% vs 지수 -2.9%",
      "idx_ret": -2.9
     }
    }
@@ -2110,11 +2322,11 @@
    "ticker": "LITE",
    "name": "루멘텀 홀딩스",
    "board": null,
-   "close": 514.63,
-   "prev_close": 476.58,
-   "change_pct": 7.98,
-   "as_of": "11/27 (금)",
-   "as_of_iso": "2026-11-27",
+   "close": 550.74,
+   "prev_close": 514.63,
+   "change_pct": 7.02,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
    "currency": "USD",
    "ref": "^GSPC",
    "total": 45,
@@ -2127,20 +2339,20 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 39.3,
-     "text": "RSI 39.3 · 10일 최저 30.1 (기준 40) 과매도 후 반등"
+     "value": 43.0,
+     "text": "RSI 43.0 · 10일 최저 30.1 (기준 40) 과매도 후 반등"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -44.0,
-     "text": "20일 주가 -44.0% · OBV 신호 없음"
+     "value": -34.5,
+     "text": "20일 주가 -34.5% · OBV 신호 없음"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -85.34,
-     "text": "MACD -85.34 / 시그널 -86.90 · 0선 아래 골든크로스 (1일 전)"
+     "value": -78.43,
+     "text": "MACD -78.43 / 시그널 -85.21 · 0선 아래 골든크로스 (2일 전)"
     },
     "주봉": {
      "score": 0,
@@ -2151,9 +2363,9 @@
     "상대강도": {
      "score": 0,
      "max": 10,
-     "value": -17.6,
-     "text": "10일 -17.6% vs 지수 -3.9%",
-     "idx_ret": -3.9
+     "value": -7.7,
+     "text": "10일 -7.7% vs 지수 -2.9%",
+     "idx_ret": -2.9
     }
    }
   },
@@ -2424,15 +2636,15 @@
   },
   {
    "market": "us",
-   "sym": "RAM",
-   "ticker": "RAM",
-   "name": "라운드힐 T-REX 2배 DRAM ETF",
+   "sym": "QBTS",
+   "ticker": "QBTS",
+   "name": "디 웨이브 퀀텀",
    "board": null,
-   "close": 4.29,
-   "prev_close": 3.7,
-   "change_pct": 15.95,
-   "as_of": "11/27 (금)",
-   "as_of_iso": "2026-11-27",
+   "close": 8.12,
+   "prev_close": 7.58,
+   "change_pct": 7.12,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
    "currency": "USD",
    "ref": "^GSPC",
    "total": 45,
@@ -2445,20 +2657,73 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 38.2,
-     "text": "RSI 38.2 · 10일 최저 29.6 (기준 40) 과매도 후 반등"
+     "value": 40.6,
+     "text": "RSI 40.6 · 10일 최저 24.1 (기준 40) 과매도 후 반등"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -55.5,
-     "text": "20일 주가 -55.5% · OBV 신호 없음"
+     "value": -23.8,
+     "text": "20일 주가 -23.8% · OBV 신호 없음"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -1.41,
-     "text": "MACD -1.41 / 시그널 -1.44 · 0선 아래 골든크로스 (1일 전)"
+     "value": -1.38,
+     "text": "MACD -1.38 / 시그널 -1.45 · 0선 아래 골든크로스 (1일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 0,
+     "max": 10,
+     "value": -15.1,
+     "text": "10일 -15.1% vs 지수 -2.9%",
+     "idx_ret": -2.9
+    }
+   }
+  },
+  {
+   "market": "us",
+   "sym": "RAM",
+   "ticker": "RAM",
+   "name": "라운드힐 T-REX 2배 DRAM ETF",
+   "board": null,
+   "close": 5.03,
+   "prev_close": 4.29,
+   "change_pct": 17.25,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "USD",
+   "ref": "^GSPC",
+   "total": 45,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "신호 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 40,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 43.0,
+     "text": "RSI 43.0 · 10일 최저 29.6 (기준 40) 과매도 후 반등"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -38.6,
+     "text": "20일 주가 -38.6% · OBV 신호 없음"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -1.29,
+     "text": "MACD -1.29 / 시그널 -1.41 · 0선 아래 골든크로스 (2일 전)"
     },
     "주봉": {
      "score": 0,
@@ -2469,9 +2734,62 @@
     "상대강도": {
      "score": 0,
      "max": 10,
-     "value": -31.7,
-     "text": "10일 -31.7% vs 지수 -3.9%",
-     "idx_ret": -3.9
+     "value": -14.9,
+     "text": "10일 -14.9% vs 지수 -2.9%",
+     "idx_ret": -2.9
+    }
+   }
+  },
+  {
+   "market": "us",
+   "sym": "RGTI",
+   "ticker": "RGTI",
+   "name": "리게티 컴퓨팅",
+   "board": null,
+   "close": 8.91,
+   "prev_close": 8.53,
+   "change_pct": 4.45,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "USD",
+   "ref": "^GSPC",
+   "total": 45,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "신호 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 40,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 42.9,
+     "text": "RSI 42.9 · 10일 최저 27.5 (기준 40) 과매도 후 반등"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -20.8,
+     "text": "20일 주가 -20.8% · OBV 신호 없음"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -1.17,
+     "text": "MACD -1.17 / 시그널 -1.20 · 0선 아래 골든크로스 (1일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 0,
+     "max": 10,
+     "value": -7.4,
+     "text": "10일 -7.4% vs 지수 -2.9%",
+     "idx_ret": -2.9
     }
    }
   },
@@ -2530,15 +2848,15 @@
   },
   {
    "market": "us",
-   "sym": "SPCX",
-   "ticker": "SPCX",
-   "name": "스페이스X(SPCX)",
+   "sym": "RKLB",
+   "ticker": "RKLB",
+   "name": "로켓 랩",
    "board": null,
-   "close": 133.59,
-   "prev_close": 127.44,
-   "change_pct": 4.83,
-   "as_of": "11/27 (금)",
-   "as_of_iso": "2026-11-27",
+   "close": 54.27,
+   "prev_close": 50.88,
+   "change_pct": 6.66,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
    "currency": "USD",
    "ref": "^GSPC",
    "total": 40,
@@ -2551,33 +2869,33 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 45.9,
-     "text": "RSI 45.9 · 10일 최저 38.5 (기준 40) 과매도 후 반등"
+     "value": 49.4,
+     "text": "RSI 49.4 · 10일 최저 35.6 (기준 40) 과매도 후 반등"
     },
     "OBV": {
      "score": 15,
      "max": 25,
-     "value": -7.2,
-     "text": "20일 주가 -7.2% · OBV 20일선 상회 (거래량 유입)"
+     "value": -0.8,
+     "text": "20일 주가 -0.8% · OBV 20일선 상회 (거래량 유입)"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": -4.07,
-     "text": "MACD -4.07 / 시그널 -3.57 · 골든크로스 없음"
+     "value": -2.52,
+     "text": "MACD -2.52 / 시그널 -2.35 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
      "max": 20,
      "value": null,
-     "text": "20주선 하락 (60주선 데이터 부족)"
+     "text": "20주선 하락·60주선 하회"
     },
     "상대강도": {
      "score": 0,
      "max": 10,
-     "value": -4.5,
-     "text": "10일 -4.5% vs 지수 -3.9%",
-     "idx_ret": -3.9
+     "value": -11.8,
+     "text": "10일 -11.8% vs 지수 -2.9%",
+     "idx_ret": -2.9
     }
    }
   },
@@ -2746,11 +3064,11 @@
    "ticker": "ABBV",
    "name": "애브비",
    "board": null,
-   "close": 291.88,
-   "prev_close": 294.48,
-   "change_pct": -0.88,
-   "as_of": "11/27 (금)",
-   "as_of_iso": "2026-11-27",
+   "close": 291.1,
+   "prev_close": 291.88,
+   "change_pct": -0.27,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
    "currency": "USD",
    "ref": "^GSPC",
    "total": 30,
@@ -2763,20 +3081,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 53.6,
-     "text": "RSI 53.6 · 10일 최저 45.5 (기준 40) 기준 미달·반등 없음"
+     "value": 52.7,
+     "text": "RSI 52.7 · 10일 최저 45.5 (기준 40) 기준 미달·반등 없음"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 0.4,
-     "text": "20일 주가 +0.4% · OBV 신호 없음"
+     "value": -1.3,
+     "text": "20일 주가 -1.3% · OBV 신호 없음"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": 2.78,
-     "text": "MACD +2.78 / 시그널 +3.36 · 골든크로스 없음"
+     "value": 2.53,
+     "text": "MACD +2.53 / 시그널 +3.20 · 골든크로스 없음"
     },
     "주봉": {
      "score": 20,
@@ -2787,9 +3105,9 @@
     "상대강도": {
      "score": 10,
      "max": 10,
-     "value": -0.9,
-     "text": "10일 -0.9% vs 지수 -3.9%",
-     "idx_ret": -3.9
+     "value": -1.3,
+     "text": "10일 -1.3% vs 지수 -2.9%",
+     "idx_ret": -2.9
     }
    }
   },
@@ -3488,11 +3806,11 @@
    "ticker": "CEG",
    "name": "콘스텔레이션 에너지",
    "board": null,
-   "close": 238.1,
-   "prev_close": 235.28,
-   "change_pct": 1.2,
-   "as_of": "11/27 (금)",
-   "as_of_iso": "2026-11-27",
+   "close": 239.7,
+   "prev_close": 238.1,
+   "change_pct": 0.67,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
    "currency": "USD",
    "ref": "^GSPC",
    "total": 25,
@@ -3505,20 +3823,20 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 40.4,
-     "text": "RSI 40.4 · 10일 최저 37.5 (기준 40) 과매도 후 반등"
+     "value": 41.3,
+     "text": "RSI 41.3 · 10일 최저 37.5 (기준 40) 과매도 후 반등"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -10.0,
-     "text": "20일 주가 -10.0% · OBV 신호 없음"
+     "value": -8.6,
+     "text": "20일 주가 -8.6% · OBV 신호 없음"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": -6.54,
-     "text": "MACD -6.54 / 시그널 -3.47 · 골든크로스 없음"
+     "value": -7.01,
+     "text": "MACD -7.01 / 시그널 -4.17 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -3529,115 +3847,9 @@
     "상대강도": {
      "score": 0,
      "max": 10,
-     "value": -15.7,
-     "text": "10일 -15.7% vs 지수 -3.9%",
-     "idx_ret": -3.9
-    }
-   }
-  },
-  {
-   "market": "us",
-   "sym": "DRAM",
-   "ticker": "DRAM",
-   "name": "라운드힐 메모리 ETF",
-   "board": null,
-   "close": 37.57,
-   "prev_close": 34.83,
-   "change_pct": 7.87,
-   "as_of": "11/27 (금)",
-   "as_of_iso": "2026-11-27",
-   "currency": "USD",
-   "ref": "^GSPC",
-   "total": 25,
-   "stage1": false,
-   "stage2": false,
-   "obv_state": "신호 없음",
-   "wk_state": "추세 미충족",
-   "rsi_ref": 40,
-   "calc": {
-    "RSI": {
-     "score": 25,
-     "max": 25,
-     "value": 42.3,
-     "text": "RSI 42.3 · 10일 최저 30.6 (기준 40) 과매도 후 반등"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": -27.4,
-     "text": "20일 주가 -27.4% · OBV 신호 없음"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 20,
-     "value": -3.66,
-     "text": "MACD -3.66 / 시그널 -3.62 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 20,
-     "value": null,
-     "text": "20주선 하락 (60주선 데이터 부족)"
-    },
-    "상대강도": {
-     "score": 0,
-     "max": 10,
-     "value": -13.9,
-     "text": "10일 -13.9% vs 지수 -3.9%",
-     "idx_ret": -3.9
-    }
-   }
-  },
-  {
-   "market": "us",
-   "sym": "GEV",
-   "ticker": "GEV",
-   "name": "GE 버노바",
-   "board": null,
-   "close": 735.31,
-   "prev_close": 715.0,
-   "change_pct": 2.84,
-   "as_of": "11/27 (금)",
-   "as_of_iso": "2026-11-27",
-   "currency": "USD",
-   "ref": "^GSPC",
-   "total": 25,
-   "stage1": false,
-   "stage2": false,
-   "obv_state": "신호 없음",
-   "wk_state": "추세 미충족",
-   "rsi_ref": 40,
-   "calc": {
-    "RSI": {
-     "score": 25,
-     "max": 25,
-     "value": 40.5,
-     "text": "RSI 40.5 · 10일 최저 32.0 (기준 40) 과매도 후 반등"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": -17.2,
-     "text": "20일 주가 -17.2% · OBV 신호 없음"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 20,
-     "value": -44.4,
-     "text": "MACD -44.40 / 시그널 -41.82 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 20,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "상대강도": {
-     "score": 0,
-     "max": 10,
-     "value": -10.2,
-     "text": "10일 -10.2% vs 지수 -3.9%",
-     "idx_ret": -3.9
+     "value": -14.5,
+     "text": "10일 -14.5% vs 지수 -2.9%",
+     "idx_ret": -2.9
     }
    }
   },
@@ -3691,59 +3903,6 @@
      "value": -9.4,
      "text": "10일 -9.4% vs 지수 -2.9%",
      "idx_ret": -2.9
-    }
-   }
-  },
-  {
-   "market": "us",
-   "sym": "IONQ",
-   "ticker": "IONQ",
-   "name": "아이온큐",
-   "board": null,
-   "close": 24.97,
-   "prev_close": 23.54,
-   "change_pct": 6.07,
-   "as_of": "11/27 (금)",
-   "as_of_iso": "2026-11-27",
-   "currency": "USD",
-   "ref": "^GSPC",
-   "total": 25,
-   "stage1": false,
-   "stage2": false,
-   "obv_state": "신호 없음",
-   "wk_state": "추세 미충족",
-   "rsi_ref": 40,
-   "calc": {
-    "RSI": {
-     "score": 25,
-     "max": 25,
-     "value": 42.0,
-     "text": "RSI 42.0 · 10일 최저 29.2 (기준 40) 과매도 후 반등"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": -21.3,
-     "text": "20일 주가 -21.3% · OBV 신호 없음"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 20,
-     "value": -2.95,
-     "text": "MACD -2.95 / 시그널 -2.75 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 20,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "상대강도": {
-     "score": 0,
-     "max": 10,
-     "value": -19.1,
-     "text": "10일 -19.1% vs 지수 -3.9%",
-     "idx_ret": -3.9
     }
    }
   },
@@ -3855,68 +4014,15 @@
   },
   {
    "market": "us",
-   "sym": "QBTS",
-   "ticker": "QBTS",
-   "name": "디 웨이브 퀀텀",
-   "board": null,
-   "close": 7.58,
-   "prev_close": 7.0,
-   "change_pct": 8.29,
-   "as_of": "11/27 (금)",
-   "as_of_iso": "2026-11-27",
-   "currency": "USD",
-   "ref": "^GSPC",
-   "total": 25,
-   "stage1": false,
-   "stage2": false,
-   "obv_state": "신호 없음",
-   "wk_state": "추세 미충족",
-   "rsi_ref": 40,
-   "calc": {
-    "RSI": {
-     "score": 25,
-     "max": 25,
-     "value": 36.3,
-     "text": "RSI 36.3 · 10일 최저 24.1 (기준 40) 과매도 후 반등"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": -34.4,
-     "text": "20일 주가 -34.4% · OBV 신호 없음"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 20,
-     "value": -1.5,
-     "text": "MACD -1.50 / 시그널 -1.46 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 20,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "상대강도": {
-     "score": 0,
-     "max": 10,
-     "value": -23.0,
-     "text": "10일 -23.0% vs 지수 -3.9%",
-     "idx_ret": -3.9
-    }
-   }
-  },
-  {
-   "market": "us",
    "sym": "QS",
    "ticker": "QS",
    "name": "퀀텀스케이프",
    "board": null,
-   "close": 3.0,
-   "prev_close": 2.94,
-   "change_pct": 2.04,
-   "as_of": "11/27 (금)",
-   "as_of_iso": "2026-11-27",
+   "close": 3.06,
+   "prev_close": 3.0,
+   "change_pct": 2.0,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
    "currency": "USD",
    "ref": "^GSPC",
    "total": 25,
@@ -3929,20 +4035,20 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 34.6,
-     "text": "RSI 34.6 · 10일 최저 25.6 (기준 40) 과매도 후 반등"
+     "value": 36.4,
+     "text": "RSI 36.4 · 10일 최저 25.6 (기준 40) 과매도 후 반등"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -28.6,
-     "text": "20일 주가 -28.6% · OBV 신호 없음"
+     "value": -24.6,
+     "text": "20일 주가 -24.6% · OBV 신호 없음"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": -0.39,
-     "text": "MACD -0.39 / 시그널 -0.32 · 골든크로스 없음"
+     "value": -0.38,
+     "text": "MACD -0.38 / 시그널 -0.33 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -3953,9 +4059,9 @@
     "상대강도": {
      "score": 0,
      "max": 10,
-     "value": -22.7,
-     "text": "10일 -22.7% vs 지수 -3.9%",
-     "idx_ret": -3.9
+     "value": -16.8,
+     "text": "10일 -16.8% vs 지수 -2.9%",
+     "idx_ret": -2.9
     }
    }
   },
@@ -3965,11 +4071,11 @@
    "ticker": "QUBT",
    "name": "퀀텀 컴퓨팅",
    "board": null,
-   "close": 4.83,
-   "prev_close": 4.59,
-   "change_pct": 5.23,
-   "as_of": "11/27 (금)",
-   "as_of_iso": "2026-11-27",
+   "close": 5.07,
+   "prev_close": 4.83,
+   "change_pct": 4.97,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
    "currency": "USD",
    "ref": "^GSPC",
    "total": 25,
@@ -3982,20 +4088,20 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 37.6,
-     "text": "RSI 37.6 · 10일 최저 26.4 (기준 40) 과매도 후 반등"
+     "value": 41.5,
+     "text": "RSI 41.5 · 10일 최저 26.4 (기준 40) 과매도 후 반등"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -29.2,
-     "text": "20일 주가 -29.2% · OBV 신호 없음"
+     "value": -23.2,
+     "text": "20일 주가 -23.2% · OBV 신호 없음"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": -0.63,
-     "text": "MACD -0.63 / 시그널 -0.57 · 골든크로스 없음"
+     "value": -0.58,
+     "text": "MACD -0.58 / 시그널 -0.57 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -4006,115 +4112,9 @@
     "상대강도": {
      "score": 0,
      "max": 10,
-     "value": -17.0,
-     "text": "10일 -17.0% vs 지수 -3.9%",
-     "idx_ret": -3.9
-    }
-   }
-  },
-  {
-   "market": "us",
-   "sym": "RGTI",
-   "ticker": "RGTI",
-   "name": "리게티 컴퓨팅",
-   "board": null,
-   "close": 8.53,
-   "prev_close": 7.85,
-   "change_pct": 8.66,
-   "as_of": "11/27 (금)",
-   "as_of_iso": "2026-11-27",
-   "currency": "USD",
-   "ref": "^GSPC",
-   "total": 25,
-   "stage1": false,
-   "stage2": false,
-   "obv_state": "신호 없음",
-   "wk_state": "추세 미충족",
-   "rsi_ref": 40,
-   "calc": {
-    "RSI": {
-     "score": 25,
-     "max": 25,
-     "value": 40.2,
-     "text": "RSI 40.2 · 10일 최저 27.5 (기준 40) 과매도 후 반등"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": -29.3,
-     "text": "20일 주가 -29.3% · OBV 신호 없음"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 20,
-     "value": -1.28,
-     "text": "MACD -1.28 / 시그널 -1.21 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 20,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "상대강도": {
-     "score": 0,
-     "max": 10,
-     "value": -17.4,
-     "text": "10일 -17.4% vs 지수 -3.9%",
-     "idx_ret": -3.9
-    }
-   }
-  },
-  {
-   "market": "us",
-   "sym": "RKLB",
-   "ticker": "RKLB",
-   "name": "로켓 랩",
-   "board": null,
-   "close": 50.88,
-   "prev_close": 47.02,
-   "change_pct": 8.21,
-   "as_of": "11/27 (금)",
-   "as_of_iso": "2026-11-27",
-   "currency": "USD",
-   "ref": "^GSPC",
-   "total": 25,
-   "stage1": false,
-   "stage2": false,
-   "obv_state": "신호 없음",
-   "wk_state": "추세 미충족",
-   "rsi_ref": 40,
-   "calc": {
-    "RSI": {
-     "score": 25,
-     "max": 25,
-     "value": 45.2,
-     "text": "RSI 45.2 · 10일 최저 35.6 (기준 40) 과매도 후 반등"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": -13.9,
-     "text": "20일 주가 -13.9% · OBV 신호 없음"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 20,
-     "value": -2.94,
-     "text": "MACD -2.94 / 시그널 -2.30 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 20,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "상대강도": {
-     "score": 0,
-     "max": 10,
-     "value": -20.6,
-     "text": "10일 -20.6% vs 지수 -3.9%",
-     "idx_ret": -3.9
+     "value": -8.8,
+     "text": "10일 -8.8% vs 지수 -2.9%",
+     "idx_ret": -2.9
     }
    }
   },
@@ -4544,59 +4544,6 @@
   },
   {
    "market": "kr",
-   "sym": "036930.KQ",
-   "ticker": "036930",
-   "name": "주성엔지니어링",
-   "board": "KOSDAQ",
-   "close": 166700.0,
-   "prev_close": 156900.0,
-   "change_pct": 6.25,
-   "as_of": "11/30 (월)",
-   "as_of_iso": "2026-11-30",
-   "currency": "KRW",
-   "ref": "^KQ11",
-   "total": 75,
-   "stage1": false,
-   "stage2": false,
-   "obv_state": "매집 다이버전스",
-   "wk_state": "60주선 상회",
-   "rsi_ref": 30,
-   "calc": {
-    "RSI": {
-     "score": 0,
-     "max": 25,
-     "value": 51.5,
-     "text": "RSI 51.5 · 10일 최저 38.7 (기준 30) 기준 미달·반등 없음"
-    },
-    "OBV": {
-     "score": 25,
-     "max": 25,
-     "value": -0.8,
-     "text": "20일 주가 -0.8% · 매집 다이버전스 (주가 횡보·하락 속 OBV 상승)"
-    },
-    "MACD": {
-     "score": 20,
-     "max": 20,
-     "value": -9151.86,
-     "text": "MACD -9151.86 / 시그널 -11642.49 · 0선 아래 골든크로스 (2일 전)"
-    },
-    "주봉": {
-     "score": 20,
-     "max": 20,
-     "value": null,
-     "text": "60주선 상회"
-    },
-    "상대강도": {
-     "score": 10,
-     "max": 10,
-     "value": 9.7,
-     "text": "10일 +9.7% vs 지수 +1.3%",
-     "idx_ret": 1.3
-    }
-   }
-  },
-  {
-   "market": "kr",
    "sym": "000810.KS",
    "ticker": "000810",
    "name": "삼성화재",
@@ -4696,8 +4643,8 @@
      "score": 10,
      "max": 10,
      "value": 12.9,
-     "text": "10일 +12.9% vs 지수 +1.3%",
-     "idx_ret": 1.3
+     "text": "10일 +12.9% vs 지수 +10.7%",
+     "idx_ret": 10.7
     }
    }
   },
@@ -4751,6 +4698,59 @@
      "value": 10.9,
      "text": "10일 +10.9% vs 지수 +2.4%",
      "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "kr",
+   "sym": "036930.KQ",
+   "ticker": "036930",
+   "name": "주성엔지니어링",
+   "board": "KOSDAQ",
+   "close": 166700.0,
+   "prev_close": 156900.0,
+   "change_pct": 6.25,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "ref": "^KQ11",
+   "total": 65,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "매집 다이버전스",
+   "wk_state": "60주선 상회",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 51.5,
+     "text": "RSI 51.5 · 10일 최저 38.7 (기준 30) 기준 미달·반등 없음"
+    },
+    "OBV": {
+     "score": 25,
+     "max": 25,
+     "value": -0.8,
+     "text": "20일 주가 -0.8% · 매집 다이버전스 (주가 횡보·하락 속 OBV 상승)"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -9151.86,
+     "text": "MACD -9151.86 / 시그널 -11642.49 · 0선 아래 골든크로스 (2일 전)"
+    },
+    "주봉": {
+     "score": 20,
+     "max": 20,
+     "value": null,
+     "text": "60주선 상회"
+    },
+    "상대강도": {
+     "score": 0,
+     "max": 10,
+     "value": 9.7,
+     "text": "10일 +9.7% vs 지수 +10.7%",
+     "idx_ret": 10.7
     }
    }
   },
@@ -5127,59 +5127,6 @@
   },
   {
    "market": "kr",
-   "sym": "080220.KQ",
-   "ticker": "080220",
-   "name": "제주반도체",
-   "board": "KOSDAQ",
-   "close": 55700.0,
-   "prev_close": 52100.0,
-   "change_pct": 6.91,
-   "as_of": "11/30 (월)",
-   "as_of_iso": "2026-11-30",
-   "currency": "KRW",
-   "ref": "^KQ11",
-   "total": 45,
-   "stage1": false,
-   "stage2": false,
-   "obv_state": "OBV 20일선 상회",
-   "wk_state": "추세 미충족",
-   "rsi_ref": 30,
-   "calc": {
-    "RSI": {
-     "score": 0,
-     "max": 25,
-     "value": 48.5,
-     "text": "RSI 48.5 · 10일 최저 35.6 (기준 30) 기준 미달·반등 없음"
-    },
-    "OBV": {
-     "score": 15,
-     "max": 25,
-     "value": -15.3,
-     "text": "20일 주가 -15.3% · OBV 20일선 상회 (거래량 유입)"
-    },
-    "MACD": {
-     "score": 20,
-     "max": 20,
-     "value": -4229.52,
-     "text": "MACD -4229.52 / 시그널 -4789.68 · 0선 아래 골든크로스 (2일 전)"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 20,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "상대강도": {
-     "score": 10,
-     "max": 10,
-     "value": 4.1,
-     "text": "10일 +4.1% vs 지수 +1.3%",
-     "idx_ret": 1.3
-    }
-   }
-  },
-  {
-   "market": "kr",
    "sym": "128940.KS",
    "ticker": "128940",
    "name": "한미약품",
@@ -5385,8 +5332,8 @@
      "score": 10,
      "max": 10,
      "value": 59.8,
-     "text": "10일 +59.8% vs 지수 +1.3%",
-     "idx_ret": 1.3
+     "text": "10일 +59.8% vs 지수 +10.7%",
+     "idx_ret": 10.7
     }
    }
   },
@@ -5758,6 +5705,59 @@
      "value": -1.1,
      "text": "10일 -1.1% vs 지수 +2.4%",
      "idx_ret": 2.4
+    }
+   }
+  },
+  {
+   "market": "kr",
+   "sym": "080220.KQ",
+   "ticker": "080220",
+   "name": "제주반도체",
+   "board": "KOSDAQ",
+   "close": 55700.0,
+   "prev_close": 52100.0,
+   "change_pct": 6.91,
+   "as_of": "11/30 (월)",
+   "as_of_iso": "2026-11-30",
+   "currency": "KRW",
+   "ref": "^KQ11",
+   "total": 35,
+   "stage1": false,
+   "stage2": false,
+   "obv_state": "OBV 20일선 상회",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 48.5,
+     "text": "RSI 48.5 · 10일 최저 35.6 (기준 30) 기준 미달·반등 없음"
+    },
+    "OBV": {
+     "score": 15,
+     "max": 25,
+     "value": -15.3,
+     "text": "20일 주가 -15.3% · OBV 20일선 상회 (거래량 유입)"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -4229.52,
+     "text": "MACD -4229.52 / 시그널 -4789.68 · 0선 아래 골든크로스 (2일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "상대강도": {
+     "score": 0,
+     "max": 10,
+     "value": 4.1,
+     "text": "10일 +4.1% vs 지수 +10.7%",
+     "idx_ret": 10.7
     }
    }
   },
@@ -6180,8 +6180,8 @@
      "score": 0,
      "max": 10,
      "value": 1.2,
-     "text": "10일 +1.2% vs 지수 +1.3%",
-     "idx_ret": 1.3
+     "text": "10일 +1.2% vs 지수 +10.7%",
+     "idx_ret": 10.7
     }
    }
   },
