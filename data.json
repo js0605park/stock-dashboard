@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T15:49:26+09:00",
- "generated_at_label": "2026-12-02 15:49 KST",
+ "generated_at": "2026-12-02T17:28:23+09:00",
+ "generated_at_label": "2026-12-02 17:28 KST",
  "source": "Yahoo Finance 일별/주별 시세 (장마감 종가 기준) · CNN Fear & Greed",
- "criteria": "RSI 25 · OBV 25(보조 15) · MACD 20 · 주봉 20 · 쌍바닥 10 = 100점 · 전제 20일 수익률 ≤0% + RSI·OBV · RSI 상한 1차 45/40 · 2차 50/45 (미장·미장ETF/국장·국내ETF)",
+ "criteria": "RSI 25 · OBV 25(보조 15) · MACD 20 · 주봉 20 · 쌍바닥 10 = 100점 · 전제 20일 수익률 ≤0% + RSI·OBV · RSI 상한 1차 45/40 · 2차 50/45 (미장·미장ETF/국장·국내ETF·코인)",
  "sentiment": {
   "vix": {
    "key": "vix",
@@ -71,22 +71,22 @@
     {
      "symbol": "^KS11",
      "name": "코스피",
-     "close": 5331.1,
-     "change_pct": 0.88,
+     "close": 5348.86,
+     "change_pct": 1.22,
      "as_of": "12/2 (수)",
      "as_of_iso": "2026-12-02"
     },
     {
      "symbol": "^KQ11",
      "name": "코스닥",
-     "close": 731.46,
-     "change_pct": -0.04,
+     "close": 732.2,
+     "change_pct": 0.07,
      "as_of": "12/2 (수)",
      "as_of_iso": "2026-12-02"
     }
    ],
    "summary": [
-    "코스피 +0.88% · 코스닥 -0.04% — 지수 혼조 마감",
+    "코스피 +1.22% · 코스닥 +0.07% — 지수 동반 상승 마감",
     "관심종목 37개 중 상승 25 / 하락 12, 상승 주도 LS ELECTRIC +7.4%, 삼성전기 +5.7%"
    ]
   },
@@ -136,24 +136,36 @@
     {
      "symbol": "^KS11",
      "name": "코스피",
-     "close": 5331.1,
-     "change_pct": 0.88,
+     "close": 5348.86,
+     "change_pct": 1.22,
      "as_of": "12/2 (수)",
      "as_of_iso": "2026-12-02"
     },
     {
      "symbol": "^KQ11",
      "name": "코스닥",
-     "close": 731.46,
-     "change_pct": -0.04,
+     "close": 732.2,
+     "change_pct": 0.07,
      "as_of": "12/2 (수)",
      "as_of_iso": "2026-12-02"
     }
    ],
    "summary": [
-    "코스피 +0.88% · 코스닥 -0.04% — 지수 혼조 마감",
-    "관심종목 20개 중 상승 15 / 하락 5, 상승 주도 HANARO 전력설비투자 +7.0%, SOL 미국양자컴퓨팅TOP10 +2.9%",
+    "코스피 +1.22% · 코스닥 +0.07% — 지수 동반 상승 마감",
+    "관심종목 20개 중 상승 15 / 하락 5, 상승 주도 HANARO 전력설비투자 +7.0%, SOL 미국양자컴퓨팅TOP10 +2.8%",
     "국내 ETF 20개 · 국장 규칙 (RSI<30 · 상한 40/45 · 코스피 · KRW)"
+   ]
+  },
+  "crypto": {
+   "label": "코인",
+   "count": 22,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "indices": [],
+   "summary": [
+    "비트코인 80,899,000원 -1.44% · 이더리움 2,263,000원 -1.44% — 코인 전반 하락",
+    "관심 코인 22개 중 상승 4 / 하락 16 / 보합 2, 상승 주도 볼타 +1.1%, 폴리곤에코시스템토큰 +1.0%",
+    "빗썸 원화 마켓 22개 · 국장 규칙 (RSI<30 · 상한 40/45 · KRW) · 24시간 거래(당일 진행 봉 포함)"
    ]
   }
  },
@@ -166,6 +178,7 @@
    "board": null,
    "close": 140.0,
    "prev_close": 138.48,
+   "price_dec": 2,
    "change_pct": 1.1,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -225,6 +238,7 @@
    "board": null,
    "close": 353.01,
    "prev_close": 328.4,
+   "price_dec": 2,
    "change_pct": 7.49,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -284,6 +298,7 @@
    "board": null,
    "close": 246.54,
    "prev_close": 245.24,
+   "price_dec": 2,
    "change_pct": 0.53,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -343,6 +358,7 @@
    "board": null,
    "close": 463.7,
    "prev_close": 427.78,
+   "price_dec": 2,
    "change_pct": 8.4,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -390,7 +406,7 @@
      "score": 10,
      "max": 10,
      "value": null,
-     "text": "저점 404.40 (17일 전) → 406.03 (3일 전) 차 +0.4% · 사이 반등 고점 585.30(+44.2%) · 간격 14일"
+     "text": "저점 404.4 (17일 전) → 406.03 (3일 전) 차 +0.4% · 사이 반등 고점 585.3(+44.2%) · 간격 14일"
     }
    }
   },
@@ -402,6 +418,7 @@
    "board": null,
    "close": 152.66,
    "prev_close": 145.97,
+   "price_dec": 2,
    "change_pct": 4.58,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -449,7 +466,7 @@
      "score": 10,
      "max": 10,
      "value": null,
-     "text": "저점 129.80 (17일 전) → 126.87 (6일 전) 차 +2.3% · 사이 반등 고점 161.01(+24.0%) · 간격 11일"
+     "text": "저점 129.8 (17일 전) → 126.87 (6일 전) 차 +2.3% · 사이 반등 고점 161.01(+24.0%) · 간격 11일"
     }
    }
   },
@@ -461,6 +478,7 @@
    "board": null,
    "close": 232.97,
    "prev_close": 235.24,
+   "price_dec": 2,
    "change_pct": -0.96,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -508,7 +526,7 @@
      "score": 10,
      "max": 10,
      "value": null,
-     "text": "저점 216.90 (16일 전) → 208.97 (5일 전) 차 +3.7% · 사이 반등 고점 243.46(+12.2%) · 간격 11일"
+     "text": "저점 216.9 (16일 전) → 208.97 (5일 전) 차 +3.7% · 사이 반등 고점 243.46(+12.2%) · 간격 11일"
     }
    }
   },
@@ -520,6 +538,7 @@
    "board": null,
    "close": 101.68,
    "prev_close": 98.13,
+   "price_dec": 2,
    "change_pct": 3.62,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -579,6 +598,7 @@
    "board": null,
    "close": 137.5,
    "prev_close": 137.92,
+   "price_dec": 2,
    "change_pct": -0.3,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -626,7 +646,7 @@
      "score": 10,
      "max": 10,
      "value": null,
-     "text": "저점 123.62 (17일 전) → 125.81 (4일 전) 차 +1.8% · 사이 반등 고점 143.50(+14.1%) · 간격 13일"
+     "text": "저점 123.62 (17일 전) → 125.81 (4일 전) 차 +1.8% · 사이 반등 고점 143.5(+14.1%) · 간격 13일"
     }
    }
   },
@@ -638,6 +658,7 @@
    "board": null,
    "close": 590.01,
    "prev_close": 572.28,
+   "price_dec": 2,
    "change_pct": 3.1,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -697,6 +718,7 @@
    "board": null,
    "close": 351.36,
    "prev_close": 330.46,
+   "price_dec": 2,
    "change_pct": 6.32,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -756,6 +778,7 @@
    "board": null,
    "close": 407.74,
    "prev_close": 395.68,
+   "price_dec": 2,
    "change_pct": 3.05,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -815,6 +838,7 @@
    "board": null,
    "close": 295.0,
    "prev_close": 284.44,
+   "price_dec": 2,
    "change_pct": 3.71,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -874,6 +898,7 @@
    "board": null,
    "close": 647.97,
    "prev_close": 633.47,
+   "price_dec": 2,
    "change_pct": 2.29,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -933,6 +958,7 @@
    "board": null,
    "close": 731.58,
    "prev_close": 690.46,
+   "price_dec": 2,
    "change_pct": 5.96,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -992,6 +1018,7 @@
    "board": null,
    "close": 180.55,
    "prev_close": 168.39,
+   "price_dec": 2,
    "change_pct": 7.22,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -1051,6 +1078,7 @@
    "board": null,
    "close": 41.46,
    "prev_close": 39.99,
+   "price_dec": 2,
    "change_pct": 3.68,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -1110,6 +1138,7 @@
    "board": null,
    "close": 378.32,
    "prev_close": 365.37,
+   "price_dec": 2,
    "change_pct": 3.54,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -1169,6 +1198,7 @@
    "board": null,
    "close": 213.61,
    "prev_close": 211.99,
+   "price_dec": 2,
    "change_pct": 0.76,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -1228,6 +1258,7 @@
    "board": null,
    "close": 153.67,
    "prev_close": 144.93,
+   "price_dec": 2,
    "change_pct": 6.03,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -1287,6 +1318,7 @@
    "board": null,
    "close": 61.02,
    "prev_close": 61.58,
+   "price_dec": 2,
    "change_pct": -0.91,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -1346,6 +1378,7 @@
    "board": null,
    "close": 8.8,
    "prev_close": 8.12,
+   "price_dec": 2,
    "change_pct": 8.37,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -1405,6 +1438,7 @@
    "board": null,
    "close": 162.11,
    "prev_close": 161.5,
+   "price_dec": 2,
    "change_pct": 0.38,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -1464,6 +1498,7 @@
    "board": null,
    "close": 345.56,
    "prev_close": 331.63,
+   "price_dec": 2,
    "change_pct": 4.2,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -1523,6 +1558,7 @@
    "board": null,
    "close": 48.7,
    "prev_close": 48.64,
+   "price_dec": 2,
    "change_pct": 0.12,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -1582,6 +1618,7 @@
    "board": null,
    "close": 123.09,
    "prev_close": 119.88,
+   "price_dec": 2,
    "change_pct": 2.68,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -1641,6 +1678,7 @@
    "board": null,
    "close": 12.32,
    "prev_close": 12.31,
+   "price_dec": 2,
    "change_pct": 0.08,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -1700,6 +1738,7 @@
    "board": null,
    "close": 368.25,
    "prev_close": 363.08,
+   "price_dec": 2,
    "change_pct": 1.42,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -1747,7 +1786,7 @@
      "score": 10,
      "max": 10,
      "value": null,
-     "text": "저점 352.67 (58일 전) → 341.50 (6일 전) 차 +3.2% · 사이 반등 고점 374.50(+6.2%) · 간격 52일"
+     "text": "저점 352.67 (58일 전) → 341.5 (6일 전) 차 +3.2% · 사이 반등 고점 374.5(+6.2%) · 간격 52일"
     }
    }
   },
@@ -1759,6 +1798,7 @@
    "board": null,
    "close": 85.62,
    "prev_close": 84.43,
+   "price_dec": 2,
    "change_pct": 1.41,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -1806,7 +1846,7 @@
      "score": 10,
      "max": 10,
      "value": null,
-     "text": "저점 77.00 (43일 전) → 78.71 (6일 전) 차 +2.2% · 사이 반등 고점 92.43(+17.4%) · 간격 37일"
+     "text": "저점 77 (43일 전) → 78.71 (6일 전) 차 +2.2% · 사이 반등 고점 92.43(+17.4%) · 간격 37일"
     }
    }
   },
@@ -1818,6 +1858,7 @@
    "board": null,
    "close": 207.14,
    "prev_close": 198.08,
+   "price_dec": 2,
    "change_pct": 4.57,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -1865,7 +1906,7 @@
      "score": 10,
      "max": 10,
      "value": null,
-     "text": "저점 185.20 (17일 전) → 183.27 (6일 전) 차 +1.0% · 사이 반등 고점 235.88(+27.4%) · 간격 11일"
+     "text": "저점 185.2 (17일 전) → 183.27 (6일 전) 차 +1.0% · 사이 반등 고점 235.88(+27.4%) · 간격 11일"
     }
    }
   },
@@ -1877,6 +1918,7 @@
    "board": null,
    "close": 72.42,
    "prev_close": 68.29,
+   "price_dec": 2,
    "change_pct": 6.05,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -1936,6 +1978,7 @@
    "board": null,
    "close": 397.57,
    "prev_close": 403.96,
+   "price_dec": 2,
    "change_pct": -1.58,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -1995,6 +2038,7 @@
    "board": null,
    "close": 58.19,
    "prev_close": 54.27,
+   "price_dec": 2,
    "change_pct": 7.22,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -2054,6 +2098,7 @@
    "board": null,
    "close": 200.21,
    "prev_close": 199.02,
+   "price_dec": 2,
    "change_pct": 0.6,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -2113,6 +2158,7 @@
    "board": null,
    "close": 424.46,
    "prev_close": 413.73,
+   "price_dec": 2,
    "change_pct": 2.59,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -2172,6 +2218,7 @@
    "board": null,
    "close": 66.53,
    "prev_close": 65.64,
+   "price_dec": 2,
    "change_pct": 1.36,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -2231,6 +2278,7 @@
    "board": null,
    "close": 5.84,
    "prev_close": 5.27,
+   "price_dec": 2,
    "change_pct": 10.82,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -2290,6 +2338,7 @@
    "board": null,
    "close": 145.5,
    "prev_close": 144.42,
+   "price_dec": 2,
    "change_pct": 0.75,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -2349,6 +2398,7 @@
    "board": null,
    "close": 802.72,
    "prev_close": 776.26,
+   "price_dec": 2,
    "change_pct": 3.41,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -2408,6 +2458,7 @@
    "board": null,
    "close": 118.17,
    "prev_close": 108.6,
+   "price_dec": 2,
    "change_pct": 8.81,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -2467,6 +2518,7 @@
    "board": null,
    "close": 27.89,
    "prev_close": 26.26,
+   "price_dec": 2,
    "change_pct": 6.21,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -2526,6 +2578,7 @@
    "board": null,
    "close": 416.49,
    "prev_close": 428.83,
+   "price_dec": 2,
    "change_pct": -2.88,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -2585,6 +2638,7 @@
    "board": null,
    "close": 324.11,
    "prev_close": 322.31,
+   "price_dec": 2,
    "change_pct": 0.56,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -2644,6 +2698,7 @@
    "board": null,
    "close": 580.35,
    "prev_close": 550.74,
+   "price_dec": 2,
    "change_pct": 5.38,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -2703,6 +2758,7 @@
    "board": null,
    "close": 156.67,
    "prev_close": 152.55,
+   "price_dec": 2,
    "change_pct": 2.7,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -2762,6 +2818,7 @@
    "board": null,
    "close": 5.33,
    "prev_close": 5.07,
+   "price_dec": 2,
    "change_pct": 5.13,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -2821,6 +2878,7 @@
    "board": null,
    "close": 9.92,
    "prev_close": 8.91,
+   "price_dec": 2,
    "change_pct": 11.34,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -2880,6 +2938,7 @@
    "board": null,
    "close": 25.63,
    "prev_close": 23.78,
+   "price_dec": 2,
    "change_pct": 7.78,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -2939,6 +2998,7 @@
    "board": null,
    "close": 93.87,
    "prev_close": 89.83,
+   "price_dec": 2,
    "change_pct": 4.5,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -2998,6 +3058,7 @@
    "board": null,
    "close": 257.89,
    "prev_close": 260.46,
+   "price_dec": 2,
    "change_pct": -0.99,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -3057,6 +3118,7 @@
    "board": null,
    "close": 253.43,
    "prev_close": 239.7,
+   "price_dec": 2,
    "change_pct": 5.73,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -3104,7 +3166,7 @@
      "score": 10,
      "max": 10,
      "value": null,
-     "text": "저점 239.65 (17일 전) → 235.28 (3일 전) 차 +1.8% · 사이 반등 고점 282.40(+17.8%) · 간격 14일"
+     "text": "저점 239.65 (17일 전) → 235.28 (3일 전) 차 +1.8% · 사이 반등 고점 282.4(+17.8%) · 간격 14일"
     }
    }
   },
@@ -3116,6 +3178,7 @@
    "board": null,
    "close": 299.98,
    "prev_close": 295.16,
+   "price_dec": 2,
    "change_pct": 1.63,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -3163,7 +3226,7 @@
      "score": 10,
      "max": 10,
      "value": null,
-     "text": "저점 278.99 (20일 전) → 265.29 (6일 전) 차 +4.9% · 사이 반등 고점 298.70(+7.1%) · 간격 14일"
+     "text": "저점 278.99 (20일 전) → 265.29 (6일 전) 차 +4.9% · 사이 반등 고점 298.7(+7.1%) · 간격 14일"
     }
    }
   },
@@ -3175,6 +3238,7 @@
    "board": null,
    "close": 62.54,
    "prev_close": 59.2,
+   "price_dec": 2,
    "change_pct": 5.64,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -3222,7 +3286,7 @@
      "score": 10,
      "max": 10,
      "value": null,
-     "text": "저점 52.25 (17일 전) → 51.28 (6일 전) 차 +1.9% · 사이 반등 고점 62.50(+19.6%) · 간격 11일"
+     "text": "저점 52.25 (17일 전) → 51.28 (6일 전) 차 +1.9% · 사이 반등 고점 62.5(+19.6%) · 간격 11일"
     }
    }
   },
@@ -3234,6 +3298,7 @@
    "board": null,
    "close": 599.25,
    "prev_close": 610.65,
+   "price_dec": 2,
    "change_pct": -1.87,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -3293,6 +3358,7 @@
    "board": null,
    "close": 81.49,
    "prev_close": 81.39,
+   "price_dec": 2,
    "change_pct": 0.12,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -3352,6 +3418,7 @@
    "board": null,
    "close": 351.19,
    "prev_close": 354.0,
+   "price_dec": 2,
    "change_pct": -0.79,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -3399,7 +3466,7 @@
      "score": 10,
      "max": 10,
      "value": null,
-     "text": "저점 331.90 (19일 전) → 342.56 (6일 전) 차 +3.2% · 사이 반등 고점 356.27(+4.0%) · 간격 13일"
+     "text": "저점 331.9 (19일 전) → 342.56 (6일 전) 차 +3.2% · 사이 반등 고점 356.27(+4.0%) · 간격 13일"
     }
    }
   },
@@ -3411,6 +3478,7 @@
    "board": null,
    "close": 284.83,
    "prev_close": 291.1,
+   "price_dec": 2,
    "change_pct": -2.15,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -3470,6 +3538,7 @@
    "board": null,
    "close": 262.48,
    "prev_close": 258.74,
+   "price_dec": 2,
    "change_pct": 1.45,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -3529,6 +3598,7 @@
    "board": null,
    "close": 341.86,
    "prev_close": 324.3,
+   "price_dec": 2,
    "change_pct": 5.41,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -3588,6 +3658,7 @@
    "board": null,
    "close": 337.01,
    "prev_close": 331.7,
+   "price_dec": 2,
    "change_pct": 1.6,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -3647,6 +3718,7 @@
    "board": null,
    "close": 554.95,
    "prev_close": 558.59,
+   "price_dec": 2,
    "change_pct": -0.65,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -3706,6 +3778,7 @@
    "board": null,
    "close": 652.43,
    "prev_close": 596.25,
+   "price_dec": 2,
    "change_pct": 9.42,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -3753,7 +3826,7 @@
      "score": 10,
      "max": 10,
      "value": null,
-     "text": "저점 546.43 (26일 전) → 559.03 (6일 전) 차 +2.3% · 사이 반등 고점 657.00(+17.5%) · 간격 20일"
+     "text": "저점 546.43 (26일 전) → 559.03 (6일 전) 차 +2.3% · 사이 반등 고점 657(+17.5%) · 간격 20일"
     }
    }
   },
@@ -3765,6 +3838,7 @@
    "board": null,
    "close": 83.15,
    "prev_close": 82.45,
+   "price_dec": 2,
    "change_pct": 0.85,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -3824,6 +3898,7 @@
    "board": null,
    "close": 1332.5,
    "prev_close": 1316.13,
+   "price_dec": 2,
    "change_pct": 1.24,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -3883,6 +3958,7 @@
    "board": null,
    "close": 849.02,
    "prev_close": 830.53,
+   "price_dec": 2,
    "change_pct": 2.23,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -3942,6 +4018,7 @@
    "board": null,
    "close": 174.82,
    "prev_close": 172.13,
+   "price_dec": 2,
    "change_pct": 1.56,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -4001,6 +4078,7 @@
    "board": null,
    "close": 109.23,
    "prev_close": 110.44,
+   "price_dec": 2,
    "change_pct": -1.1,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -4060,6 +4138,7 @@
    "board": null,
    "close": 3.17,
    "prev_close": 3.06,
+   "price_dec": 2,
    "change_pct": 3.59,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -4119,6 +4198,7 @@
    "board": null,
    "close": 350.6,
    "prev_close": 355.13,
+   "price_dec": 2,
    "change_pct": -1.28,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -4178,6 +4258,7 @@
    "board": null,
    "close": 466.63,
    "prev_close": 466.52,
+   "price_dec": 2,
    "change_pct": 0.02,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -4237,6 +4318,7 @@
    "board": null,
    "close": 1077.06,
    "prev_close": 1079.73,
+   "price_dec": 2,
    "change_pct": -0.25,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -4296,6 +4378,7 @@
    "board": null,
    "close": 355.28,
    "prev_close": 355.29,
+   "price_dec": 2,
    "change_pct": -0.0,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -4355,6 +4438,7 @@
    "board": null,
    "close": 302.59,
    "prev_close": 304.39,
+   "price_dec": 2,
    "change_pct": -0.59,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -4414,6 +4498,7 @@
    "board": null,
    "close": 523.75,
    "prev_close": 530.34,
+   "price_dec": 2,
    "change_pct": -1.24,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -4473,6 +4558,7 @@
    "board": null,
    "close": 1376.94,
    "prev_close": 1394.32,
+   "price_dec": 2,
    "change_pct": -1.25,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -4532,6 +4618,7 @@
    "board": null,
    "close": 661.42,
    "prev_close": 663.77,
+   "price_dec": 2,
    "change_pct": -0.35,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -4591,6 +4678,7 @@
    "board": null,
    "close": 475.46,
    "prev_close": 487.2,
+   "price_dec": 2,
    "change_pct": -2.41,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -4650,6 +4738,7 @@
    "board": null,
    "close": 676.96,
    "prev_close": 687.9,
+   "price_dec": 2,
    "change_pct": -1.59,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -4709,6 +4798,7 @@
    "board": null,
    "close": 424.97,
    "prev_close": 428.75,
+   "price_dec": 2,
    "change_pct": -0.88,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -4768,6 +4858,7 @@
    "board": null,
    "close": 127.35,
    "prev_close": 130.03,
+   "price_dec": 2,
    "change_pct": -2.06,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -4827,6 +4918,7 @@
    "board": null,
    "close": 110.76,
    "prev_close": 106.45,
+   "price_dec": 2,
    "change_pct": 4.05,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -4889,6 +4981,7 @@
    "board": null,
    "close": 93.5,
    "prev_close": 93.82,
+   "price_dec": 2,
    "change_pct": -0.34,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -4946,9 +5039,10 @@
    "ticker": "000810",
    "name": "삼성화재",
    "board": "KOSPI",
-   "close": 569000.0,
+   "close": 570000.0,
    "prev_close": 566000.0,
-   "change_pct": 0.53,
+   "price_dec": 2,
+   "change_pct": 0.71,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -4957,7 +5051,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -12.9,
+   "ret20": -12.7,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -4970,20 +5064,20 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 52.1,
-     "text": "RSI 52.1 · 10일 최저 26.2(30 미만) → 현재 52.1, 기준선 재돌파 · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 52.3,
+     "text": "RSI 52.3 · 10일 최저 26.2(30 미만) → 현재 52.3, 기준선 재돌파 · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 15,
      "max": 25,
-     "value": -12.9,
-     "text": "20일 주가 -12.9% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
+     "value": -12.7,
+     "text": "20일 주가 -12.7% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -16676.12,
-     "text": "MACD -16676.12 / 시그널 -23636.81 · 0선 아래 골든크로스 (3일 전)"
+     "value": -16596.35,
+     "text": "MACD -16596.35 / 시그널 -23620.86 · 0선 아래 골든크로스 (3일 전)"
     },
     "주봉": {
      "score": 20,
@@ -5005,9 +5099,10 @@
    "ticker": "036930",
    "name": "주성엔지니어링",
    "board": "KOSDAQ",
-   "close": 164900.0,
+   "close": 165500.0,
    "prev_close": 163700.0,
-   "change_pct": 0.73,
+   "price_dec": 2,
+   "change_pct": 1.1,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -5016,7 +5111,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -1.3,
+   "ret20": -1.0,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -5029,20 +5124,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 50.8,
-     "text": "RSI 50.8 · 10일 최저 38.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 51.0,
+     "text": "RSI 51.0 · 10일 최저 38.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 25,
      "max": 25,
-     "value": -1.3,
-     "text": "20일 주가 -1.3% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
+     "value": -1.0,
+     "text": "20일 주가 -1.0% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -6201.9,
-     "text": "MACD -6201.90 / 시그널 -9907.58 · 0선 아래 골든크로스 (4일 전)"
+     "value": -6154.04,
+     "text": "MACD -6154.04 / 시그널 -9898.01 · 0선 아래 골든크로스 (4일 전)"
     },
     "주봉": {
      "score": 20,
@@ -5064,9 +5159,10 @@
    "ticker": "035420",
    "name": "NAVER",
    "board": "KOSPI",
-   "close": 165900.0,
+   "close": 166200.0,
    "prev_close": 164600.0,
-   "change_pct": 0.79,
+   "price_dec": 2,
+   "change_pct": 0.97,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -5075,11 +5171,11 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -2.9,
+   "ret20": -2.7,
    "cap1": 40.0,
    "cap2": 45.0,
-   "cap_state": "2차 이내",
-   "block": "1차 상한 초과·추세 신호 부족",
+   "cap_state": "상한 초과",
+   "block": "RSI 상한 초과(포모 구간)",
    "obv_state": "매집 다이버전스",
    "db_state": "쌍바닥 없음",
    "wk_state": "추세 미충족",
@@ -5088,20 +5184,20 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 44.7,
-     "text": "RSI 44.7 · 10일 최저 28.1(30 미만) → 현재 44.7, 기준선 재돌파 · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 45.1,
+     "text": "RSI 45.1 · 10일 최저 28.1(30 미만) → 현재 45.1, 기준선 재돌파 · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 25,
      "max": 25,
-     "value": -2.9,
-     "text": "20일 주가 -2.9% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
+     "value": -2.7,
+     "text": "20일 주가 -2.7% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -5302.07,
-     "text": "MACD -5302.07 / 시그널 -5622.90 · 0선 아래 골든크로스 (1일 전)"
+     "value": -5278.14,
+     "text": "MACD -5278.14 / 시그널 -5618.12 · 0선 아래 골든크로스 (1일 전)"
     },
     "주봉": {
      "score": 0,
@@ -5123,9 +5219,10 @@
    "ticker": "402340",
    "name": "SK스퀘어",
    "board": "KOSPI",
-   "close": 834000.0,
+   "close": 836000.0,
    "prev_close": 805000.0,
-   "change_pct": 3.6,
+   "price_dec": 2,
+   "change_pct": 3.85,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -5134,7 +5231,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -7.2,
+   "ret20": -7.0,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -5147,20 +5244,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 55.7,
-     "text": "RSI 55.7 · 10일 최저 35.8 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 55.8,
+     "text": "RSI 55.8 · 10일 최저 35.8 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 25,
      "max": 25,
-     "value": -7.2,
-     "text": "20일 주가 -7.2% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
+     "value": -7.0,
+     "text": "20일 주가 -7.0% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -27339.68,
-     "text": "MACD -27339.68 / 시그널 -48278.20 · 0선 아래 골든크로스 (3일 전)"
+     "value": -27180.14,
+     "text": "MACD -27180.14 / 시그널 -48246.29 · 0선 아래 골든크로스 (3일 전)"
     },
     "주봉": {
      "score": 20,
@@ -5182,9 +5279,10 @@
    "ticker": "272210",
    "name": "한화시스템",
    "board": "KOSPI",
-   "close": 62100.0,
+   "close": 62200.0,
    "prev_close": 62700.0,
-   "change_pct": -0.96,
+   "price_dec": 2,
+   "change_pct": -0.8,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -5193,7 +5291,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -0.5,
+   "ret20": -0.3,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -5206,20 +5304,20 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 57.4,
-     "text": "RSI 57.4 · 10일 최저 29.7(30 미만) → 현재 57.4, 기준선 재돌파 · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 57.5,
+     "text": "RSI 57.5 · 10일 최저 29.7(30 미만) → 현재 57.5, 기준선 재돌파 · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 15,
      "max": 25,
-     "value": -0.5,
-     "text": "20일 주가 -0.5% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
+     "value": -0.3,
+     "text": "20일 주가 -0.3% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -1727.64,
-     "text": "MACD -1727.64 / 시그널 -3990.37 · 0선 아래 골든크로스 (5일 전)"
+     "value": -1719.67,
+     "text": "MACD -1719.67 / 시그널 -3988.78 · 0선 아래 골든크로스 (5일 전)"
     },
     "주봉": {
      "score": 0,
@@ -5241,9 +5339,10 @@
    "ticker": "000660",
    "name": "SK하이닉스",
    "board": "KOSPI",
-   "close": 1284000.0,
+   "close": 1291000.0,
    "prev_close": 1260000.0,
-   "change_pct": 1.9,
+   "price_dec": 2,
+   "change_pct": 2.46,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -5252,7 +5351,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -8.0,
+   "ret20": -7.5,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -5265,20 +5364,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 53.0,
-     "text": "RSI 53.0 · 10일 최저 36.1 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 53.4,
+     "text": "RSI 53.4 · 10일 최저 36.1 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 25,
      "max": 25,
-     "value": -8.0,
-     "text": "20일 주가 -8.0% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
+     "value": -7.5,
+     "text": "20일 주가 -7.5% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -48539.91,
-     "text": "MACD -48539.91 / 시그널 -77717.44 · 0선 아래 골든크로스 (4일 전)"
+     "value": -47981.5,
+     "text": "MACD -47981.50 / 시그널 -77605.76 · 0선 아래 골든크로스 (4일 전)"
     },
     "주봉": {
      "score": 0,
@@ -5302,6 +5401,7 @@
    "board": "KOSPI",
    "close": 23300.0,
    "prev_close": 22950.0,
+   "price_dec": 2,
    "change_pct": 1.53,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
@@ -5359,9 +5459,10 @@
    "ticker": "005830",
    "name": "DB손해보험",
    "board": "KOSPI",
-   "close": 161100.0,
+   "close": 161900.0,
    "prev_close": 164000.0,
-   "change_pct": -1.77,
+   "price_dec": 2,
+   "change_pct": -1.28,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -5370,7 +5471,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -7.2,
+   "ret20": -6.7,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
@@ -5383,20 +5484,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 40.8,
-     "text": "RSI 40.8 · 10일 최저 36.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 41.5,
+     "text": "RSI 41.5 · 10일 최저 36.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -7.2,
-     "text": "20일 주가 -7.2% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+     "value": -6.7,
+     "text": "20일 주가 -6.7% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -4344.25,
-     "text": "MACD -4344.25 / 시그널 -4433.38 · 0선 아래 골든크로스 (2일 전)"
+     "value": -4280.43,
+     "text": "MACD -4280.43 / 시그널 -4420.62 · 0선 아래 골든크로스 (2일 전)"
     },
     "주봉": {
      "score": 20,
@@ -5418,9 +5519,10 @@
    "ticker": "006400",
    "name": "삼성SDI",
    "board": "KOSPI",
-   "close": 462500.0,
+   "close": 464500.0,
    "prev_close": 474500.0,
-   "change_pct": -2.53,
+   "price_dec": 2,
+   "change_pct": -2.11,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -5429,7 +5531,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -15.1,
+   "ret20": -14.8,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -5442,20 +5544,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 49.2,
-     "text": "RSI 49.2 · 10일 최저 34.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 49.5,
+     "text": "RSI 49.5 · 10일 최저 34.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -15.1,
-     "text": "20일 주가 -15.1% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+     "value": -14.8,
+     "text": "20일 주가 -14.8% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -14156.31,
-     "text": "MACD -14156.31 / 시그널 -20743.19 · 0선 아래 골든크로스 (4일 전)"
+     "value": -13996.77,
+     "text": "MACD -13996.77 / 시그널 -20711.28 · 0선 아래 골든크로스 (4일 전)"
     },
     "주봉": {
      "score": 20,
@@ -5477,9 +5579,10 @@
    "ticker": "196170",
    "name": "알테오젠",
    "board": "KOSDAQ",
-   "close": 189200.0,
+   "close": 189800.0,
    "prev_close": 190800.0,
-   "change_pct": -0.84,
+   "price_dec": 2,
+   "change_pct": -0.52,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -5488,7 +5591,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -7.3,
+   "ret20": -7.0,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -5501,20 +5604,20 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 48.7,
-     "text": "RSI 48.7 · 10일 최저 27.6(30 미만) → 현재 48.7, 기준선 재돌파 · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 49.0,
+     "text": "RSI 49.0 · 10일 최저 27.6(30 미만) → 현재 49.0, 기준선 재돌파 · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 15,
      "max": 25,
-     "value": -7.3,
-     "text": "20일 주가 -7.3% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
+     "value": -7.0,
+     "text": "20일 주가 -7.0% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": -8230.58,
-     "text": "MACD -8230.58 / 시그널 -12942.64 · 골든크로스 없음"
+     "value": -8182.71,
+     "text": "MACD -8182.71 / 시그널 -12933.07 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -5536,9 +5639,10 @@
    "ticker": "316140",
    "name": "우리금융지주",
    "board": "KOSPI",
-   "close": 31600.0,
+   "close": 31500.0,
    "prev_close": 31300.0,
-   "change_pct": 0.96,
+   "price_dec": 2,
+   "change_pct": 0.64,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -5547,7 +5651,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 4.1,
+   "ret20": 3.8,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -5560,20 +5664,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 50.7,
-     "text": "RSI 50.7 · 10일 최저 40.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 49.8,
+     "text": "RSI 49.8 · 10일 최저 40.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 4.1,
-     "text": "20일 주가 +4.1% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 3.8,
+     "text": "20일 주가 +3.8% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -113.91,
-     "text": "MACD -113.91 / 시그널 -135.73 · 0선 아래 골든크로스 (1일 전)"
+     "value": -121.89,
+     "text": "MACD -121.89 / 시그널 -137.32 · 0선 아래 골든크로스 (1일 전)"
     },
     "주봉": {
      "score": 20,
@@ -5595,9 +5699,10 @@
    "ticker": "005930",
    "name": "삼성전자",
    "board": "KOSPI",
-   "close": 194400.0,
+   "close": 195500.0,
    "prev_close": 193200.0,
-   "change_pct": 0.62,
+   "price_dec": 2,
+   "change_pct": 1.19,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -5606,7 +5711,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -10.8,
+   "ret20": -10.3,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -5619,20 +5724,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 47.2,
-     "text": "RSI 47.2 · 10일 최저 32.6 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 47.8,
+     "text": "RSI 47.8 · 10일 최저 32.6 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 25,
      "max": 25,
-     "value": -10.8,
-     "text": "20일 주가 -10.8% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
+     "value": -10.3,
+     "text": "20일 주가 -10.3% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -9594.88,
-     "text": "MACD -9594.88 / 시그널 -11774.53 · 0선 아래 골든크로스 (3일 전)"
+     "value": -9507.14,
+     "text": "MACD -9507.14 / 시그널 -11756.98 · 0선 아래 골든크로스 (3일 전)"
     },
     "주봉": {
      "score": 0,
@@ -5656,6 +5761,7 @@
    "board": "KOSPI",
    "close": 995000.0,
    "prev_close": 941000.0,
+   "price_dec": 2,
    "change_pct": 5.74,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
@@ -5713,9 +5819,10 @@
    "ticker": "018260",
    "name": "삼성에스디에스",
    "board": "KOSPI",
-   "close": 215000.0,
+   "close": 216000.0,
    "prev_close": 214500.0,
-   "change_pct": 0.23,
+   "price_dec": 2,
+   "change_pct": 0.7,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -5724,7 +5831,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 5.1,
+   "ret20": 5.6,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -5737,20 +5844,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 53.0,
-     "text": "RSI 53.0 · 10일 최저 31.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 53.5,
+     "text": "RSI 53.5 · 10일 최저 31.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 5.1,
-     "text": "20일 주가 +5.1% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 5.6,
+     "text": "20일 주가 +5.6% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -2286.1,
-     "text": "MACD -2286.10 / 시그널 -2427.58 · 0선 아래 골든크로스 (1일 전)"
+     "value": -2206.33,
+     "text": "MACD -2206.33 / 시그널 -2411.63 · 0선 아래 골든크로스 (1일 전)"
     },
     "주봉": {
      "score": 20,
@@ -5772,9 +5879,10 @@
    "ticker": "267250",
    "name": "HD현대",
    "board": "KOSPI",
-   "close": 129000.0,
+   "close": 129500.0,
    "prev_close": 129700.0,
-   "change_pct": -0.54,
+   "price_dec": 2,
+   "change_pct": -0.15,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -5783,7 +5891,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -6.2,
+   "ret20": -5.9,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -5796,20 +5904,20 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 48.9,
-     "text": "RSI 48.9 · 10일 최저 21.4(30 미만) → 현재 48.9, 기준선 재돌파 · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 49.4,
+     "text": "RSI 49.4 · 10일 최저 21.4(30 미만) → 현재 49.4, 기준선 재돌파 · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 15,
      "max": 25,
-     "value": -6.2,
-     "text": "20일 주가 -6.2% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
+     "value": -5.9,
+     "text": "20일 주가 -5.9% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": -7175.95,
-     "text": "MACD -7175.95 / 시그널 -10915.32 · 골든크로스 없음"
+     "value": -7136.06,
+     "text": "MACD -7136.06 / 시그널 -10907.34 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -5831,9 +5939,10 @@
    "ticker": "015760",
    "name": "한국전력",
    "board": "KOSPI",
-   "close": 26200.0,
+   "close": 26250.0,
    "prev_close": 26750.0,
-   "change_pct": -2.06,
+   "price_dec": 2,
+   "change_pct": -1.87,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -5842,7 +5951,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -14.0,
+   "ret20": -13.8,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
@@ -5855,20 +5964,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 42.3,
-     "text": "RSI 42.3 · 10일 최저 30.8 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 42.6,
+     "text": "RSI 42.6 · 10일 최저 30.8 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 15,
      "max": 25,
-     "value": -14.0,
-     "text": "20일 주가 -14.0% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
+     "value": -13.8,
+     "text": "20일 주가 -13.8% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -868.4,
-     "text": "MACD -868.40 / 시그널 -963.35 · 0선 아래 골든크로스 (2일 전)"
+     "value": -864.41,
+     "text": "MACD -864.41 / 시그널 -962.55 · 0선 아래 골든크로스 (2일 전)"
     },
     "주봉": {
      "score": 0,
@@ -5890,9 +5999,10 @@
    "ticker": "042700",
    "name": "한미반도체",
    "board": "KOSPI",
-   "close": 175700.0,
+   "close": 176500.0,
    "prev_close": 173400.0,
-   "change_pct": 1.33,
+   "price_dec": 2,
+   "change_pct": 1.79,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -5901,7 +6011,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -5.6,
+   "ret20": -5.2,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -5914,20 +6024,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 50.2,
-     "text": "RSI 50.2 · 10일 최저 34.4 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 50.6,
+     "text": "RSI 50.6 · 10일 최저 34.4 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 15,
      "max": 25,
-     "value": -5.6,
-     "text": "20일 주가 -5.6% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
+     "value": -5.2,
+     "text": "20일 주가 -5.2% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -8270.85,
-     "text": "MACD -8270.85 / 시그널 -11481.22 · 0선 아래 골든크로스 (4일 전)"
+     "value": -8207.03,
+     "text": "MACD -8207.03 / 시그널 -11468.46 · 0선 아래 골든크로스 (4일 전)"
     },
     "주봉": {
      "score": 0,
@@ -5949,9 +6059,10 @@
    "ticker": "080220",
    "name": "제주반도체",
    "board": "KOSDAQ",
-   "close": 55700.0,
+   "close": 55900.0,
    "prev_close": 57300.0,
-   "change_pct": -2.79,
+   "price_dec": 2,
+   "change_pct": -2.44,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -5960,7 +6071,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -11.9,
+   "ret20": -11.6,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -5973,20 +6084,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 48.4,
-     "text": "RSI 48.4 · 10일 최저 35.6 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 48.7,
+     "text": "RSI 48.7 · 10일 최저 35.6 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 15,
      "max": 25,
-     "value": -11.9,
-     "text": "20일 주가 -11.9% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
+     "value": -11.6,
+     "text": "20일 주가 -11.6% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -3077.94,
-     "text": "MACD -3077.94 / 시그널 -4246.56 · 0선 아래 골든크로스 (4일 전)"
+     "value": -3061.99,
+     "text": "MACD -3061.99 / 시그널 -4243.37 · 0선 아래 골든크로스 (4일 전)"
     },
     "주봉": {
      "score": 0,
@@ -6008,9 +6119,10 @@
    "ticker": "003230",
    "name": "삼양식품",
    "board": "KOSPI",
-   "close": 1278000.0,
+   "close": 1282000.0,
    "prev_close": 1301000.0,
-   "change_pct": -1.77,
+   "price_dec": 2,
+   "change_pct": -1.46,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -6019,7 +6131,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 7.5,
+   "ret20": 7.8,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -6032,20 +6144,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 53.4,
-     "text": "RSI 53.4 · 10일 최저 46.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 53.9,
+     "text": "RSI 53.9 · 10일 최저 46.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 7.5,
-     "text": "20일 주가 +7.5% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 7.8,
+     "text": "20일 주가 +7.8% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": 23364.41,
-     "text": "MACD +23364.41 / 시그널 +17155.67 · 골든크로스 없음"
+     "value": 23683.5,
+     "text": "MACD +23683.50 / 시그널 +17219.49 · 골든크로스 없음"
     },
     "주봉": {
      "score": 20,
@@ -6067,9 +6179,10 @@
    "ticker": "033780",
    "name": "KT&G",
    "board": "KOSPI",
-   "close": 170300.0,
+   "close": 170400.0,
    "prev_close": 171500.0,
-   "change_pct": -0.7,
+   "price_dec": 2,
+   "change_pct": -0.64,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -6091,8 +6204,8 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 34.8,
-     "text": "RSI 34.8 · 10일 최저 34.8 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (1차 이내)"
+     "value": 34.9,
+     "text": "RSI 34.9 · 10일 최저 34.9 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (1차 이내)"
     },
     "OBV": {
      "score": 0,
@@ -6103,8 +6216,8 @@
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": -2821.21,
-     "text": "MACD -2821.21 / 시그널 -1668.57 · 골든크로스 없음"
+     "value": -2813.23,
+     "text": "MACD -2813.23 / 시그널 -1666.98 · 골든크로스 없음"
     },
     "주봉": {
      "score": 20,
@@ -6116,7 +6229,7 @@
      "score": 10,
      "max": 10,
      "value": null,
-     "text": "저점 171,400 (14일 전) → 170,300 (0일 전) 차 +0.6% · 사이 반등 고점 183,700(+7.2%) · 간격 14일"
+     "text": "저점 171,400 (14일 전) → 170,400 (0일 전) 차 +0.6% · 사이 반등 고점 183,700(+7.2%) · 간격 14일"
     }
    }
   },
@@ -6128,6 +6241,7 @@
    "board": "KOSPI",
    "close": 31350.0,
    "prev_close": 31000.0,
+   "price_dec": 2,
    "change_pct": 1.13,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
@@ -6181,13 +6295,14 @@
   },
   {
    "market": "kr",
-   "sym": "192820.KS",
-   "ticker": "192820",
-   "name": "코스맥스",
+   "sym": "086280.KS",
+   "ticker": "086280",
+   "name": "현대글로비스",
    "board": "KOSPI",
-   "close": 336000.0,
-   "prev_close": 327000.0,
-   "change_pct": 2.75,
+   "close": 207500.0,
+   "prev_close": 204500.0,
+   "price_dec": 2,
+   "change_pct": 1.47,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -6196,7 +6311,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 35.8,
+   "ret20": 2.7,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -6209,20 +6324,80 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 67.7,
-     "text": "RSI 67.7 · 10일 최저 56.4 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 55.1,
+     "text": "RSI 55.1 · 10일 최저 44.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 35.8,
-     "text": "20일 주가 +35.8% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 2.7,
+     "text": "20일 주가 +2.7% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": 16173.55,
-     "text": "MACD +16173.55 / 시그널 +11012.67 · 골든크로스 없음"
+     "value": 3121.1,
+     "text": "MACD +3121.10 / 시그널 +2827.75 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 20,
+     "max": 20,
+     "value": null,
+     "text": "20주선 상승 전환"
+    },
+    "쌍바닥": {
+     "score": 10,
+     "max": 10,
+     "value": null,
+     "text": "저점 196,800 (43일 전) → 190,200 (7일 전) 차 +3.4% · 사이 반등 고점 207,000(+5.2%) · 간격 36일"
+    }
+   }
+  },
+  {
+   "market": "kr",
+   "sym": "192820.KS",
+   "ticker": "192820",
+   "name": "코스맥스",
+   "board": "KOSPI",
+   "close": 335500.0,
+   "prev_close": 327000.0,
+   "price_dec": 2,
+   "change_pct": 2.6,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 30,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": 35.6,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "상한 초과",
+   "block": "20일 주가 상승(눌림 아님)",
+   "obv_state": "눌림 아님",
+   "db_state": "쌍바닥 성립",
+   "wk_state": "20주선 상승 전환",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 67.6,
+     "text": "RSI 67.6 · 10일 최저 56.4 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": 35.6,
+     "text": "20일 주가 +35.6% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 20,
+     "value": 16133.67,
+     "text": "MACD +16133.67 / 시그널 +11004.69 · 골든크로스 없음"
     },
     "주봉": {
      "score": 20,
@@ -6246,6 +6421,7 @@
    "board": "KOSDAQ",
    "close": 567000.0,
    "prev_close": 584000.0,
+   "price_dec": 2,
    "change_pct": -2.91,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
@@ -6303,9 +6479,10 @@
    "ticker": "017670",
    "name": "SK텔레콤",
    "board": "KOSPI",
-   "close": 69200.0,
+   "close": 69300.0,
    "prev_close": 67100.0,
-   "change_pct": 3.13,
+   "price_dec": 2,
+   "change_pct": 3.28,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -6314,7 +6491,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -10.6,
+   "ret20": -10.5,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
@@ -6327,20 +6504,20 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 40.7,
-     "text": "RSI 40.7 · 10일 최저 26.2(30 미만) → 현재 40.7, 기준선 재돌파 · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 40.9,
+     "text": "RSI 40.9 · 10일 최저 26.2(30 미만) → 현재 40.9, 기준선 재돌파 · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -10.6,
-     "text": "20일 주가 -10.6% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+     "value": -10.5,
+     "text": "20일 주가 -10.5% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": -3664.13,
-     "text": "MACD -3664.13 / 시그널 -3006.52 · 골든크로스 없음"
+     "value": -3656.15,
+     "text": "MACD -3656.15 / 시그널 -3004.93 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -6362,9 +6539,10 @@
    "ticker": "003490",
    "name": "대한항공",
    "board": "KOSPI",
-   "close": 30900.0,
+   "close": 30950.0,
    "prev_close": 31200.0,
-   "change_pct": -0.96,
+   "price_dec": 2,
+   "change_pct": -0.8,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -6373,7 +6551,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 4.4,
+   "ret20": 4.6,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -6386,20 +6564,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 52.6,
-     "text": "RSI 52.6 · 10일 최저 47.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 52.8,
+     "text": "RSI 52.8 · 10일 최저 47.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 4.4,
-     "text": "20일 주가 +4.4% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 4.6,
+     "text": "20일 주가 +4.6% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": 462.36,
-     "text": "MACD +462.36 / 시그널 +576.13 · 골든크로스 없음"
+     "value": 466.35,
+     "text": "MACD +466.35 / 시그널 +576.93 · 골든크로스 없음"
     },
     "주봉": {
      "score": 20,
@@ -6421,9 +6599,10 @@
    "ticker": "028050",
    "name": "삼성E&A",
    "board": "KOSPI",
-   "close": 61600.0,
+   "close": 61700.0,
    "prev_close": 60800.0,
-   "change_pct": 1.32,
+   "price_dec": 2,
+   "change_pct": 1.48,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -6432,7 +6611,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -6.0,
+   "ret20": -5.8,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -6445,20 +6624,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 52.9,
-     "text": "RSI 52.9 · 10일 최저 41.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 53.1,
+     "text": "RSI 53.1 · 10일 최저 41.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -6.0,
-     "text": "20일 주가 -6.0% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+     "value": -5.8,
+     "text": "20일 주가 -5.8% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": 627.76,
-     "text": "MACD +627.76 / 시그널 +1335.07 · 골든크로스 없음"
+     "value": 635.74,
+     "text": "MACD +635.74 / 시그널 +1336.67 · 골든크로스 없음"
     },
     "주봉": {
      "score": 20,
@@ -6480,9 +6659,10 @@
    "ticker": "067310",
    "name": "하나마이크론",
    "board": "KOSDAQ",
-   "close": 24550.0,
+   "close": 24600.0,
    "prev_close": 24450.0,
-   "change_pct": 0.41,
+   "price_dec": 2,
+   "change_pct": 0.61,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -6491,7 +6671,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -24.6,
+   "ret20": -24.4,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
@@ -6504,20 +6684,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 43.2,
-     "text": "RSI 43.2 · 10일 최저 31.9 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 43.3,
+     "text": "RSI 43.3 · 10일 최저 31.9 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -24.6,
-     "text": "20일 주가 -24.6% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+     "value": -24.4,
+     "text": "20일 주가 -24.4% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -3006.62,
-     "text": "MACD -3006.62 / 시그널 -3634.09 · 0선 아래 골든크로스 (4일 전)"
+     "value": -3002.63,
+     "text": "MACD -3002.63 / 시그널 -3633.29 · 0선 아래 골든크로스 (4일 전)"
     },
     "주봉": {
      "score": 0,
@@ -6539,9 +6719,10 @@
    "ticker": "128940",
    "name": "한미약품",
    "board": "KOSPI",
-   "close": 493000.0,
+   "close": 494000.0,
    "prev_close": 491000.0,
-   "change_pct": 0.41,
+   "price_dec": 2,
+   "change_pct": 0.61,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -6550,7 +6731,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 16.4,
+   "ret20": 16.6,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -6563,20 +6744,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 60.7,
-     "text": "RSI 60.7 · 10일 최저 44.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 61.0,
+     "text": "RSI 61.0 · 10일 최저 44.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 16.4,
-     "text": "20일 주가 +16.4% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 16.6,
+     "text": "20일 주가 +16.6% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": 13222.3,
-     "text": "MACD +13222.30 / 시그널 +8630.52 · 골든크로스 없음"
+     "value": 13302.07,
+     "text": "MACD +13302.07 / 시그널 +8646.48 · 골든크로스 없음"
     },
     "주봉": {
      "score": 20,
@@ -6600,6 +6781,7 @@
    "board": "KOSPI",
    "close": 140900.0,
    "prev_close": 137900.0,
+   "price_dec": 2,
    "change_pct": 2.18,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
@@ -6659,6 +6841,7 @@
    "board": "KOSPI",
    "close": 20250.0,
    "prev_close": 19400.0,
+   "price_dec": 2,
    "change_pct": 4.38,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
@@ -6718,6 +6901,7 @@
    "board": "KOSPI",
    "close": 151700.0,
    "prev_close": 141300.0,
+   "price_dec": 2,
    "change_pct": 7.36,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
@@ -6777,6 +6961,7 @@
    "board": "KOSPI",
    "close": 311000.0,
    "prev_close": 310000.0,
+   "price_dec": 2,
    "change_pct": 0.32,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
@@ -6836,6 +7021,7 @@
    "board": "KOSPI",
    "close": 336000.0,
    "prev_close": 343000.0,
+   "price_dec": 2,
    "change_pct": -2.04,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
@@ -6893,9 +7079,10 @@
    "ticker": "030200",
    "name": "KT",
    "board": "KOSPI",
-   "close": 43950.0,
+   "close": 44100.0,
    "prev_close": 43600.0,
-   "change_pct": 0.8,
+   "price_dec": 2,
+   "change_pct": 1.15,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -6904,7 +7091,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -10.5,
+   "ret20": -10.2,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "1차 이내",
@@ -6917,20 +7104,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 35.2,
-     "text": "RSI 35.2 · 10일 최저 30.2 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (1차 이내)"
+     "value": 36.0,
+     "text": "RSI 36.0 · 10일 최저 30.2 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (1차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -10.5,
-     "text": "20일 주가 -10.5% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+     "value": -10.2,
+     "text": "20일 주가 -10.2% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": -1564.77,
-     "text": "MACD -1564.77 / 시그널 -1119.83 · 골든크로스 없음"
+     "value": -1552.8,
+     "text": "MACD -1552.80 / 시그널 -1117.43 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -6948,71 +7135,13 @@
   },
   {
    "market": "kr",
-   "sym": "086280.KS",
-   "ticker": "086280",
-   "name": "현대글로비스",
-   "board": "KOSPI",
-   "close": 207000.0,
-   "prev_close": 204500.0,
-   "change_pct": 1.22,
-   "as_of": "12/2 (수)",
-   "as_of_iso": "2026-12-02",
-   "currency": "KRW",
-   "is_us": false,
-   "total": 10,
-   "stage": 0,
-   "stage1": false,
-   "stage2": false,
-   "ret20": 2.5,
-   "cap1": 40.0,
-   "cap2": 45.0,
-   "cap_state": "상한 초과",
-   "block": "20일 주가 상승(눌림 아님)",
-   "obv_state": "눌림 아님",
-   "db_state": "쌍바닥 성립",
-   "wk_state": "추세 미충족",
-   "rsi_ref": 30,
-   "calc": {
-    "RSI": {
-     "score": 0,
-     "max": 25,
-     "value": 54.8,
-     "text": "RSI 54.8 · 10일 최저 44.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": 2.5,
-     "text": "20일 주가 +2.5% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 20,
-     "value": 3081.21,
-     "text": "MACD +3081.21 / 시그널 +2819.77 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 20,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "쌍바닥": {
-     "score": 10,
-     "max": 10,
-     "value": null,
-     "text": "저점 196,800 (43일 전) → 190,200 (7일 전) 차 +3.4% · 사이 반등 고점 207,000(+5.2%) · 간격 36일"
-    }
-   }
-  },
-  {
-   "market": "kr",
    "sym": "207940.KS",
    "ticker": "207940",
    "name": "삼성바이오로직스",
    "board": "KOSPI",
    "close": 1305000.0,
    "prev_close": 1300000.0,
+   "price_dec": 2,
    "change_pct": 0.38,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
@@ -7070,9 +7199,10 @@
    "ticker": "267260",
    "name": "HD현대일렉트릭",
    "board": "KOSPI",
-   "close": 491000.0,
+   "close": 493000.0,
    "prev_close": 480000.0,
-   "change_pct": 2.29,
+   "price_dec": 2,
+   "change_pct": 2.71,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -7081,7 +7211,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 12.0,
+   "ret20": 12.4,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -7094,20 +7224,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 59.7,
-     "text": "RSI 59.7 · 10일 최저 36.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 60.0,
+     "text": "RSI 60.0 · 10일 최저 36.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 12.0,
-     "text": "20일 주가 +12.0% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 12.4,
+     "text": "20일 주가 +12.4% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": -9576.93,
-     "text": "MACD -9576.93 / 시그널 -28247.36 · 골든크로스 없음"
+     "value": -9417.38,
+     "text": "MACD -9417.38 / 시그널 -28215.45 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -7131,6 +7261,7 @@
    "board": "US",
    "close": 63.09,
    "prev_close": 62.22,
+   "price_dec": 2,
    "change_pct": 1.4,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -7190,6 +7321,7 @@
    "board": "US",
    "close": 275.85,
    "prev_close": 270.85,
+   "price_dec": 2,
    "change_pct": 1.85,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -7249,6 +7381,7 @@
    "board": "US",
    "close": 73.81,
    "prev_close": 71.47,
+   "price_dec": 2,
    "change_pct": 3.27,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -7308,6 +7441,7 @@
    "board": "US",
    "close": 33.43,
    "prev_close": 32.93,
+   "price_dec": 2,
    "change_pct": 1.52,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -7367,6 +7501,7 @@
    "board": "US",
    "close": 144.86,
    "prev_close": 137.91,
+   "price_dec": 2,
    "change_pct": 5.04,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -7426,6 +7561,7 @@
    "board": "US",
    "close": 108.23,
    "prev_close": 106.08,
+   "price_dec": 2,
    "change_pct": 2.03,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -7485,6 +7621,7 @@
    "board": "US",
    "close": 105.9,
    "prev_close": 103.1,
+   "price_dec": 2,
    "change_pct": 2.72,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -7544,6 +7681,7 @@
    "board": "US",
    "close": 23.82,
    "prev_close": 22.55,
+   "price_dec": 2,
    "change_pct": 5.63,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -7591,7 +7729,7 @@
      "score": 10,
      "max": 10,
      "value": null,
-     "text": "저점 21.63 (17일 전) → 20.43 (6일 전) 차 +5.5% · 사이 반등 고점 24.30(+12.3%) · 간격 11일"
+     "text": "저점 21.63 (17일 전) → 20.43 (6일 전) 차 +5.5% · 사이 반등 고점 24.3(+12.3%) · 간격 11일"
     }
    }
   },
@@ -7603,6 +7741,7 @@
    "board": "US",
    "close": 20.53,
    "prev_close": 19.82,
+   "price_dec": 2,
    "change_pct": 3.58,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -7662,6 +7801,7 @@
    "board": "US",
    "close": 56.84,
    "prev_close": 56.87,
+   "price_dec": 2,
    "change_pct": -0.05,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -7709,7 +7849,7 @@
      "score": 10,
      "max": 10,
      "value": null,
-     "text": "저점 53.40 (43일 전) → 54.57 (6일 전) 차 +2.2% · 사이 반등 고점 59.20(+8.5%) · 간격 37일"
+     "text": "저점 53.4 (43일 전) → 54.57 (6일 전) 차 +2.2% · 사이 반등 고점 59.2(+8.5%) · 간격 37일"
     }
    }
   },
@@ -7721,6 +7861,7 @@
    "board": "US",
    "close": 18.12,
    "prev_close": 17.36,
+   "price_dec": 2,
    "change_pct": 4.38,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -7780,6 +7921,7 @@
    "board": "US",
    "close": 71.24,
    "prev_close": 68.72,
+   "price_dec": 2,
    "change_pct": 3.67,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -7839,6 +7981,7 @@
    "board": "US",
    "close": 42.88,
    "prev_close": 40.93,
+   "price_dec": 2,
    "change_pct": 4.76,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -7898,6 +8041,7 @@
    "board": "US",
    "close": 127.45,
    "prev_close": 123.77,
+   "price_dec": 2,
    "change_pct": 2.97,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -7957,6 +8101,7 @@
    "board": "US",
    "close": 5.5,
    "prev_close": 5.03,
+   "price_dec": 2,
    "change_pct": 9.34,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -8016,6 +8161,7 @@
    "board": "US",
    "close": 467.13,
    "prev_close": 449.22,
+   "price_dec": 2,
    "change_pct": 3.99,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -8075,6 +8221,7 @@
    "board": "US",
    "close": 90.52,
    "prev_close": 91.21,
+   "price_dec": 2,
    "change_pct": -0.76,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -8134,6 +8281,7 @@
    "board": "US",
    "close": 43.89,
    "prev_close": 43.56,
+   "price_dec": 2,
    "change_pct": 0.76,
    "as_of": "12/1 (화)",
    "as_of_iso": "2026-12-01",
@@ -8193,6 +8341,7 @@
    "board": "KOSPI",
    "close": 35540.0,
    "prev_close": 35140.0,
+   "price_dec": 2,
    "change_pct": 1.14,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
@@ -8250,9 +8399,10 @@
    "ticker": "0023A0",
    "name": "SOL 미국양자컴퓨팅TOP10",
    "board": "KOSPI",
-   "close": 16460.0,
+   "close": 16440.0,
    "prev_close": 15990.0,
-   "change_pct": 2.94,
+   "price_dec": 2,
+   "change_pct": 2.81,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -8261,7 +8411,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -3.7,
+   "ret20": -3.8,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -8274,20 +8424,20 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 47.9,
-     "text": "RSI 47.9 · 10일 최저 26.2(30 미만) → 현재 47.9, 기준선 재돌파 · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 47.8,
+     "text": "RSI 47.8 · 10일 최저 26.2(30 미만) → 현재 47.8, 기준선 재돌파 · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 15,
      "max": 25,
-     "value": -3.7,
-     "text": "20일 주가 -3.7% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
+     "value": -3.8,
+     "text": "20일 주가 -3.8% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -943.78,
-     "text": "MACD -943.78 / 시그널 -1218.08 · 0선 아래 골든크로스 (4일 전)"
+     "value": -945.38,
+     "text": "MACD -945.38 / 시그널 -1218.40 · 0선 아래 골든크로스 (4일 전)"
     },
     "주봉": {
      "score": 0,
@@ -8309,9 +8459,10 @@
    "ticker": "456600",
    "name": "TIME 글로벌AI인공지능액티브",
    "board": "KOSPI",
-   "close": 42960.0,
+   "close": 42940.0,
    "prev_close": 42695.0,
-   "change_pct": 0.62,
+   "price_dec": 2,
+   "change_pct": 0.57,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -8320,7 +8471,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -9.0,
+   "ret20": -9.1,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
@@ -8333,20 +8484,20 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 41.3,
-     "text": "RSI 41.3 · 10일 최저 22.4(30 미만) → 현재 41.3, 기준선 재돌파 · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 41.2,
+     "text": "RSI 41.2 · 10일 최저 22.4(30 미만) → 현재 41.2, 기준선 재돌파 · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 15,
      "max": 25,
-     "value": -9.0,
-     "text": "20일 주가 -9.0% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
+     "value": -9.1,
+     "text": "20일 주가 -9.1% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -2180.85,
-     "text": "MACD -2180.85 / 시그널 -2647.16 · 0선 아래 골든크로스 (4일 전)"
+     "value": -2182.44,
+     "text": "MACD -2182.44 / 시그널 -2647.48 · 0선 아래 골든크로스 (4일 전)"
     },
     "주봉": {
      "score": 0,
@@ -8368,9 +8519,10 @@
    "ticker": "455850",
    "name": "SOL AI반도체소부장",
    "board": "KOSPI",
-   "close": 19410.0,
+   "close": 19445.0,
    "prev_close": 19160.0,
-   "change_pct": 1.3,
+   "price_dec": 2,
+   "change_pct": 1.49,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -8379,7 +8531,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -7.1,
+   "ret20": -7.0,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -8392,20 +8544,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 49.3,
-     "text": "RSI 49.3 · 10일 최저 37.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 49.4,
+     "text": "RSI 49.4 · 10일 최저 37.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 25,
      "max": 25,
-     "value": -7.1,
-     "text": "20일 주가 -7.1% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
+     "value": -7.0,
+     "text": "20일 주가 -7.0% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -1006.09,
-     "text": "MACD -1006.09 / 시그널 -1406.19 · 0선 아래 골든크로스 (4일 전)"
+     "value": -1003.29,
+     "text": "MACD -1003.29 / 시그널 -1405.63 · 0선 아래 골든크로스 (4일 전)"
     },
     "주봉": {
      "score": 0,
@@ -8427,9 +8579,10 @@
    "ticker": "457480",
    "name": "ACE 테슬라밸류체인액티브",
    "board": "KOSPI",
-   "close": 16770.0,
+   "close": 16800.0,
    "prev_close": 16580.0,
-   "change_pct": 1.15,
+   "price_dec": 2,
+   "change_pct": 1.33,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -8438,7 +8591,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -1.1,
+   "ret20": -1.0,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -8451,20 +8604,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 53.9,
-     "text": "RSI 53.9 · 10일 최저 34.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 54.2,
+     "text": "RSI 54.2 · 10일 최저 34.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 25,
      "max": 25,
-     "value": -1.1,
-     "text": "20일 주가 -1.1% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
+     "value": -1.0,
+     "text": "20일 주가 -1.0% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -221.12,
-     "text": "MACD -221.12 / 시그널 -351.23 · 0선 아래 골든크로스 (3일 전)"
+     "value": -218.73,
+     "text": "MACD -218.73 / 시그널 -350.75 · 0선 아래 골든크로스 (3일 전)"
     },
     "주봉": {
      "score": 0,
@@ -8486,9 +8639,10 @@
    "ticker": "396500",
    "name": "TIGER 반도체TOP10",
    "board": "KOSPI",
-   "close": 27690.0,
+   "close": 27755.0,
    "prev_close": 27160.0,
-   "change_pct": 1.95,
+   "price_dec": 2,
+   "change_pct": 2.19,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -8497,7 +8651,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -7.8,
+   "ret20": -7.6,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -8510,20 +8664,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 51.9,
-     "text": "RSI 51.9 · 10일 최저 35.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 52.1,
+     "text": "RSI 52.1 · 10일 최저 35.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 25,
      "max": 25,
-     "value": -7.8,
-     "text": "20일 주가 -7.8% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
+     "value": -7.6,
+     "text": "20일 주가 -7.6% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -1167.4,
-     "text": "MACD -1167.40 / 시그널 -1720.39 · 0선 아래 골든크로스 (3일 전)"
+     "value": -1162.21,
+     "text": "MACD -1162.21 / 시그널 -1719.36 · 0선 아래 골든크로스 (3일 전)"
     },
     "주봉": {
      "score": 0,
@@ -8545,9 +8699,10 @@
    "ticker": "157500",
    "name": "TIGER 증권",
    "board": "KOSPI",
-   "close": 10410.0,
+   "close": 10430.0,
    "prev_close": 10645.0,
-   "change_pct": -2.21,
+   "price_dec": 2,
+   "change_pct": -2.02,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -8556,7 +8711,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 5.6,
+   "ret20": 5.8,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -8569,20 +8724,20 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 60.3,
-     "text": "RSI 60.3 · 10일 최저 29.0(30 미만) → 현재 60.3, 기준선 재돌파 · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 60.6,
+     "text": "RSI 60.6 · 10일 최저 29.0(30 미만) → 현재 60.6, 기준선 재돌파 · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 5.6,
-     "text": "20일 주가 +5.6% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 5.8,
+     "text": "20일 주가 +5.8% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": -5.55,
-     "text": "MACD -5.55 / 시그널 -304.07 · 골든크로스 없음"
+     "value": -3.95,
+     "text": "MACD -3.95 / 시그널 -303.75 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -8604,9 +8759,10 @@
    "ticker": "277630",
    "name": "TIGER 코스피",
    "board": "KOSPI",
-   "close": 55725.0,
+   "close": 55905.0,
    "prev_close": 55285.0,
-   "change_pct": 0.8,
+   "price_dec": 2,
+   "change_pct": 1.12,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -8615,7 +8771,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -5.9,
+   "ret20": -5.6,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -8628,20 +8784,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 51.2,
-     "text": "RSI 51.2 · 10일 최저 30.9 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 51.6,
+     "text": "RSI 51.6 · 10일 최저 30.9 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 15,
      "max": 25,
-     "value": -5.9,
-     "text": "20일 주가 -5.9% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
+     "value": -5.6,
+     "text": "20일 주가 -5.6% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -1804.9,
-     "text": "MACD -1804.90 / 시그널 -2640.27 · 0선 아래 골든크로스 (4일 전)"
+     "value": -1790.54,
+     "text": "MACD -1790.54 / 시그널 -2637.39 · 0선 아래 골든크로스 (4일 전)"
     },
     "주봉": {
      "score": 0,
@@ -8663,9 +8819,10 @@
    "ticker": "442580",
    "name": "PLUS 글로벌HBM반도체",
    "board": "KOSPI",
-   "close": 70800.0,
+   "close": 71080.0,
    "prev_close": 69670.0,
-   "change_pct": 1.62,
+   "price_dec": 2,
+   "change_pct": 2.02,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -8674,7 +8831,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -13.6,
+   "ret20": -13.2,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -8687,20 +8844,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 46.7,
-     "text": "RSI 46.7 · 10일 최저 31.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 47.0,
+     "text": "RSI 47.0 · 10일 최저 31.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 15,
      "max": 25,
-     "value": -13.6,
-     "text": "20일 주가 -13.6% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
+     "value": -13.2,
+     "text": "20일 주가 -13.2% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -4481.64,
-     "text": "MACD -4481.64 / 시그널 -5514.57 · 0선 아래 골든크로스 (3일 전)"
+     "value": -4459.3,
+     "text": "MACD -4459.30 / 시그널 -5510.10 · 0선 아래 골든크로스 (3일 전)"
     },
     "주봉": {
      "score": 0,
@@ -8722,9 +8879,10 @@
    "ticker": "091170",
    "name": "KODEX 은행",
    "board": "KOSPI",
-   "close": 14360.0,
+   "close": 14400.0,
    "prev_close": 14410.0,
-   "change_pct": -0.35,
+   "price_dec": 2,
+   "change_pct": -0.07,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -8733,7 +8891,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 2.2,
+   "ret20": 2.5,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -8746,20 +8904,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 48.1,
-     "text": "RSI 48.1 · 10일 최저 37.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 48.8,
+     "text": "RSI 48.8 · 10일 최저 37.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 2.2,
-     "text": "20일 주가 +2.2% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 2.5,
+     "text": "20일 주가 +2.5% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 20,
      "max": 20,
-     "value": -134.83,
-     "text": "MACD -134.83 / 시그널 -161.71 · 0선 아래 골든크로스 (2일 전)"
+     "value": -131.64,
+     "text": "MACD -131.64 / 시그널 -161.07 · 0선 아래 골든크로스 (2일 전)"
     },
     "주봉": {
      "score": 0,
@@ -8783,6 +8941,7 @@
    "board": "KOSPI",
    "close": 12140.0,
    "prev_close": 12135.0,
+   "price_dec": 2,
    "change_pct": 0.04,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
@@ -8842,6 +9001,7 @@
    "board": "KOSPI",
    "close": 9170.0,
    "prev_close": 9145.0,
+   "price_dec": 2,
    "change_pct": 0.27,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
@@ -8899,9 +9059,10 @@
    "ticker": "411060",
    "name": "ACE KRX금현물",
    "board": "KOSPI",
-   "close": 21385.0,
+   "close": 21400.0,
    "prev_close": 21605.0,
-   "change_pct": -1.02,
+   "price_dec": 2,
+   "change_pct": -0.95,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -8910,7 +9071,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -11.8,
+   "ret20": -11.7,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "1차 이내",
@@ -8923,20 +9084,20 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 33.0,
-     "text": "RSI 33.0 · 10일 최저 22.2(30 미만) → 현재 33.0, 기준선 재돌파 · 상한 1차 40/2차 45 (1차 이내)"
+     "value": 33.1,
+     "text": "RSI 33.1 · 10일 최저 22.2(30 미만) → 현재 33.1, 기준선 재돌파 · 상한 1차 40/2차 45 (1차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -11.8,
-     "text": "20일 주가 -11.8% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+     "value": -11.7,
+     "text": "20일 주가 -11.7% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": -819.03,
-     "text": "MACD -819.03 / 시그널 -782.06 · 골든크로스 없음"
+     "value": -817.84,
+     "text": "MACD -817.84 / 시그널 -781.82 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -8958,9 +9119,10 @@
    "ticker": "466920",
    "name": "SOL 조선TOP3플러스",
    "board": "KOSPI",
-   "close": 18290.0,
+   "close": 18270.0,
    "prev_close": 18105.0,
-   "change_pct": 1.02,
+   "price_dec": 2,
+   "change_pct": 0.91,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -8969,7 +9131,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -6.3,
+   "ret20": -6.4,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -8982,20 +9144,20 @@
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 48.8,
-     "text": "RSI 48.8 · 10일 최저 24.5(30 미만) → 현재 48.8, 기준선 재돌파 · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 48.6,
+     "text": "RSI 48.6 · 10일 최저 24.5(30 미만) → 현재 48.6, 기준선 재돌파 · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -6.3,
-     "text": "20일 주가 -6.3% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+     "value": -6.4,
+     "text": "20일 주가 -6.4% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": -861.37,
-     "text": "MACD -861.37 / 시그널 -1204.41 · 골든크로스 없음"
+     "value": -862.97,
+     "text": "MACD -862.97 / 시그널 -1204.73 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -9017,9 +9179,10 @@
    "ticker": "471760",
    "name": "TIGER AI반도체핵심공정",
    "board": "KOSPI",
-   "close": 10205.0,
+   "close": 10240.0,
    "prev_close": 9985.0,
-   "change_pct": 2.2,
+   "price_dec": 2,
+   "change_pct": 2.55,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -9028,7 +9191,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -6.4,
+   "ret20": -6.1,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -9041,20 +9204,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 50.1,
-     "text": "RSI 50.1 · 10일 최저 35.1 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 50.4,
+     "text": "RSI 50.4 · 10일 최저 35.1 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 15,
      "max": 25,
-     "value": -6.4,
-     "text": "20일 주가 -6.4% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
+     "value": -6.1,
+     "text": "20일 주가 -6.1% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": -610.41,
-     "text": "MACD -610.41 / 시그널 -893.99 · 골든크로스 없음"
+     "value": -607.61,
+     "text": "MACD -607.61 / 시그널 -893.43 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -9076,9 +9239,10 @@
    "ticker": "495060",
    "name": "TIME 코리아밸류업액티브",
    "board": "KOSPI",
-   "close": 21670.0,
+   "close": 21600.0,
    "prev_close": 21440.0,
-   "change_pct": 1.07,
+   "price_dec": 2,
+   "change_pct": 0.75,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -9087,7 +9251,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -5.5,
+   "ret20": -5.8,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -9100,20 +9264,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 50.7,
-     "text": "RSI 50.7 · 10일 최저 30.2 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 50.2,
+     "text": "RSI 50.2 · 10일 최저 30.2 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 15,
      "max": 25,
-     "value": -5.5,
-     "text": "20일 주가 -5.5% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
+     "value": -5.8,
+     "text": "20일 주가 -5.8% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": -697.59,
-     "text": "MACD -697.59 / 시그널 -1007.27 · 골든크로스 없음"
+     "value": -703.17,
+     "text": "MACD -703.17 / 시그널 -1008.38 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -9137,6 +9301,7 @@
    "board": "KOSPI",
    "close": 15610.0,
    "prev_close": 15550.0,
+   "price_dec": 2,
    "change_pct": 0.39,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
@@ -9196,6 +9361,7 @@
    "board": "KOSPI",
    "close": 12455.0,
    "prev_close": 12635.0,
+   "price_dec": 2,
    "change_pct": -1.42,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
@@ -9253,9 +9419,10 @@
    "ticker": "232080",
    "name": "TIGER 코스닥150",
    "board": "KOSPI",
-   "close": 12320.0,
+   "close": 12350.0,
    "prev_close": 12360.0,
-   "change_pct": -0.32,
+   "price_dec": 2,
+   "change_pct": -0.08,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
    "currency": "KRW",
@@ -9264,7 +9431,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 2.5,
+   "ret20": 2.7,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -9277,20 +9444,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 53.9,
-     "text": "RSI 53.9 · 10일 최저 37.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 54.2,
+     "text": "RSI 54.2 · 10일 최저 37.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 2.5,
-     "text": "20일 주가 +2.5% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 2.7,
+     "text": "20일 주가 +2.7% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 20,
-     "value": -143.85,
-     "text": "MACD -143.85 / 시그널 -408.58 · 골든크로스 없음"
+     "value": -141.45,
+     "text": "MACD -141.45 / 시그널 -408.10 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -9314,6 +9481,7 @@
    "board": "KOSPI",
    "close": 32075.0,
    "prev_close": 29965.0,
+   "price_dec": 2,
    "change_pct": 7.04,
    "as_of": "12/2 (수)",
    "as_of_iso": "2026-12-02",
@@ -9362,6 +9530,1326 @@
      "max": 10,
      "value": null,
      "text": "저점 24,190 (17일 전) → 24,315 (4일 전) 차 +0.5% · 사이 반등 고점 27,750(+14.1%) · 간격 13일"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "ARB",
+   "ticker": "ARB",
+   "name": "아비트럼",
+   "board": "빗썸",
+   "close": 156.0,
+   "prev_close": 157.0,
+   "price_dec": 8,
+   "change_pct": -0.64,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 65,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -20.8,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "1차 이내",
+   "block": "OBV 신호 미충족",
+   "obv_state": "신호 없음",
+   "db_state": "쌍바닥 없음",
+   "wk_state": "20주선 상승 전환",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 37.6,
+     "text": "RSI 37.6 · 10일 최저 25.9(30 미만) → 현재 37.6, 기준선 재돌파 · 상한 1차 40/2차 45 (1차 이내)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -20.8,
+     "text": "20일 주가 -20.8% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -16.15,
+     "text": "MACD -16.15 / 시그널 -17.83 · 0선 아래 골든크로스 (2일 전)"
+    },
+    "주봉": {
+     "score": 20,
+     "max": 20,
+     "value": null,
+     "text": "20주선 상승 전환"
+    },
+    "쌍바닥": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "7거래일 이상 떨어진 두 저점(±6%) 없음"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "XLM",
+   "ticker": "XLM",
+   "name": "스텔라루멘",
+   "board": "빗썸",
+   "close": 166.0,
+   "prev_close": 170.0,
+   "price_dec": 8,
+   "change_pct": -2.35,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 55,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -14.9,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "1차 이내",
+   "block": "OBV 신호 미충족",
+   "obv_state": "신호 없음",
+   "db_state": "쌍바닥 성립",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 30.9,
+     "text": "RSI 30.9 · 10일 최저 24.9(30 미만) → 현재 30.9, 기준선 재돌파 · 상한 1차 40/2차 45 (1차 이내)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -14.9,
+     "text": "20일 주가 -14.9% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -12.27,
+     "text": "MACD -12.27 / 시그널 -13.17 · 0선 아래 골든크로스 (5일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 10,
+     "max": 10,
+     "value": null,
+     "text": "저점 166 (7일 전) → 166 (0일 전) 차 +0.0% · 사이 반등 고점 173(+4.2%) · 간격 7일"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "NEO",
+   "ticker": "NEO",
+   "name": "네오",
+   "board": "빗썸",
+   "close": 2061.0,
+   "prev_close": 2075.0,
+   "price_dec": 8,
+   "change_pct": -0.67,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 50,
+   "stage": 1,
+   "stage1": true,
+   "stage2": false,
+   "ret20": -13.0,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "1차 이내",
+   "block": null,
+   "obv_state": "OBV 20일선 상회",
+   "db_state": "쌍바닥 성립",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 38.1,
+     "text": "RSI 38.1 · 10일 최저 28.0(30 미만) → 현재 38.1, 기준선 재돌파 · 상한 1차 40/2차 45 (1차 이내)"
+    },
+    "OBV": {
+     "score": 15,
+     "max": 25,
+     "value": -13.0,
+     "text": "20일 주가 -13.0% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 20,
+     "value": -135.74,
+     "text": "MACD -135.74 / 시그널 -158.56 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 10,
+     "max": 10,
+     "value": null,
+     "text": "저점 2,048 (11일 전) → 1,996 (3일 전) 차 +2.5% · 사이 반등 고점 2,181(+6.5%) · 간격 8일"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "AVAX",
+   "ticker": "AVAX",
+   "name": "아발란체",
+   "board": "빗썸",
+   "close": 8760.0,
+   "prev_close": 8890.0,
+   "price_dec": 8,
+   "change_pct": -1.46,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 45,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -22.2,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "1차 이내",
+   "block": "OBV 신호 미충족",
+   "obv_state": "신호 없음",
+   "db_state": "쌍바닥 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 33.9,
+     "text": "RSI 33.9 · 10일 최저 28.2(30 미만) → 현재 33.9, 기준선 재돌파 · 상한 1차 40/2차 45 (1차 이내)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -22.2,
+     "text": "20일 주가 -22.2% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -693.86,
+     "text": "MACD -693.86 / 시그널 -743.15 · 0선 아래 골든크로스 (3일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "7거래일 이상 떨어진 두 저점(±6%) 없음"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "BTC",
+   "ticker": "BTC",
+   "name": "비트코인",
+   "board": "빗썸",
+   "close": 80899000.0,
+   "prev_close": 82083000.0,
+   "price_dec": 8,
+   "change_pct": -1.44,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 45,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -16.6,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "1차 이내",
+   "block": "OBV 신호 미충족",
+   "obv_state": "신호 없음",
+   "db_state": "쌍바닥 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 31.6,
+     "text": "RSI 31.6 · 10일 최저 17.6(30 미만) → 현재 31.6, 기준선 재돌파 · 상한 1차 40/2차 45 (1차 이내)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -16.6,
+     "text": "20일 주가 -16.6% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -5067405.26,
+     "text": "MACD -5067405.26 / 시그널 -5549624.14 · 0선 아래 골든크로스 (4일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "7거래일 이상 떨어진 두 저점(±6%) 없음"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "CRO",
+   "ticker": "CRO",
+   "name": "크로노스",
+   "board": "빗썸",
+   "close": 51.21,
+   "prev_close": 51.7,
+   "price_dec": 8,
+   "change_pct": -0.95,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 45,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -19.7,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "1차 이내",
+   "block": "OBV 신호 미충족",
+   "obv_state": "신호 없음",
+   "db_state": "쌍바닥 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 25.7,
+     "text": "RSI 25.7 · 10일 최저 22.3(30 미만) → 현재 25.7, 저점 대비 +3.4pt 반등 · 상한 1차 40/2차 45 (1차 이내)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -19.7,
+     "text": "20일 주가 -19.7% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -4.02,
+     "text": "MACD -4.02 / 시그널 -4.21 · 0선 아래 골든크로스 (5일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "가격대는 맞지만 두 저점 사이 반등 고점이 +4% 미만"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "ETH",
+   "ticker": "ETH",
+   "name": "이더리움",
+   "board": "빗썸",
+   "close": 2263000.0,
+   "prev_close": 2296000.0,
+   "price_dec": 8,
+   "change_pct": -1.44,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 45,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -16.7,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "1차 이내",
+   "block": "OBV 신호 미충족",
+   "obv_state": "신호 없음",
+   "db_state": "쌍바닥 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 31.7,
+     "text": "RSI 31.7 · 10일 최저 22.5(30 미만) → 현재 31.7, 기준선 재돌파 · 상한 1차 40/2차 45 (1차 이내)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -16.7,
+     "text": "20일 주가 -16.7% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -170982.8,
+     "text": "MACD -170982.80 / 시그널 -189771.80 · 0선 아래 골든크로스 (5일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "7거래일 이상 떨어진 두 저점(±6%) 없음"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "POL",
+   "ticker": "POL",
+   "name": "폴리곤에코시스템토큰",
+   "board": "빗썸",
+   "close": 102.0,
+   "prev_close": 101.0,
+   "price_dec": 8,
+   "change_pct": 0.99,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 45,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -10.5,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "1차 이내",
+   "block": "OBV 신호 미충족",
+   "obv_state": "신호 없음",
+   "db_state": "쌍바닥 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 34.5,
+     "text": "RSI 34.5 · 10일 최저 29.1(30 미만) → 현재 34.5, 기준선 재돌파 · 상한 1차 40/2차 45 (1차 이내)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -10.5,
+     "text": "20일 주가 -10.5% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -4.93,
+     "text": "MACD -4.93 / 시그널 -5.17 · 0선 아래 골든크로스 (4일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "가격대는 맞지만 두 저점 사이 반등 고점이 +4% 미만"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "SHIB",
+   "ticker": "SHIB",
+   "name": "시바이누",
+   "board": "빗썸",
+   "close": 0.0049,
+   "prev_close": 0.005,
+   "price_dec": 8,
+   "change_pct": -2.0,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 45,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -15.5,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "1차 이내",
+   "block": "OBV 신호 미충족",
+   "obv_state": "신호 없음",
+   "db_state": "쌍바닥 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 32.1,
+     "text": "RSI 32.1 · 10일 최저 23.5(30 미만) → 현재 32.1, 기준선 재돌파 · 상한 1차 40/2차 45 (1차 이내)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -15.5,
+     "text": "20일 주가 -15.5% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -0.0,
+     "text": "MACD -0.00 / 시그널 -0.00 · 0선 아래 골든크로스 (5일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "가격대는 맞지만 두 저점 사이 반등 고점이 +4% 미만"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "SUI",
+   "ticker": "SUI",
+   "name": "수이",
+   "board": "빗썸",
+   "close": 907.0,
+   "prev_close": 914.0,
+   "price_dec": 8,
+   "change_pct": -0.77,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 45,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -15.3,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "1차 이내",
+   "block": "OBV 신호 미충족",
+   "obv_state": "신호 없음",
+   "db_state": "쌍바닥 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 38.2,
+     "text": "RSI 38.2 · 10일 최저 27.8(30 미만) → 현재 38.2, 기준선 재돌파 · 상한 1차 40/2차 45 (1차 이내)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -15.3,
+     "text": "20일 주가 -15.3% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -69.02,
+     "text": "MACD -69.02 / 시그널 -78.95 · 0선 아래 골든크로스 (5일 전)"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "7거래일 이상 떨어진 두 저점(±6%) 없음"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "STX",
+   "ticker": "STX",
+   "name": "스택스",
+   "board": "빗썸",
+   "close": 356.0,
+   "prev_close": 372.0,
+   "price_dec": 8,
+   "change_pct": -4.3,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 40,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -9.0,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "상한 초과",
+   "block": "RSI 과매도 후 반등 미충족",
+   "obv_state": "신호 없음",
+   "db_state": "쌍바닥 없음",
+   "wk_state": "20주선 상승 전환",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 45.3,
+     "text": "RSI 45.3 · 10일 최저 34.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -9.0,
+     "text": "20일 주가 -9.0% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+    },
+    "MACD": {
+     "score": 20,
+     "max": 20,
+     "value": -16.43,
+     "text": "MACD -16.43 / 시그널 -20.27 · 0선 아래 골든크로스 (5일 전)"
+    },
+    "주봉": {
+     "score": 20,
+     "max": 20,
+     "value": null,
+     "text": "20주선 상승 전환"
+    },
+    "쌍바닥": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "7거래일 이상 떨어진 두 저점(±6%) 없음"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "HBAR",
+   "ticker": "HBAR",
+   "name": "헤데라",
+   "board": "빗썸",
+   "close": 68.79,
+   "prev_close": 69.85,
+   "price_dec": 8,
+   "change_pct": -1.52,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 35,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -20.9,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "1차 이내",
+   "block": "OBV 신호 미충족",
+   "obv_state": "신호 없음",
+   "db_state": "쌍바닥 성립",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 30.4,
+     "text": "RSI 30.4 · 10일 최저 21.4(30 미만) → 현재 30.4, 기준선 재돌파 · 상한 1차 40/2차 45 (1차 이내)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -20.9,
+     "text": "20일 주가 -20.9% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 20,
+     "value": -6.32,
+     "text": "MACD -6.32 / 시그널 -7.04 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 10,
+     "max": 10,
+     "value": null,
+     "text": "저점 67.45 (7일 전) → 68.79 (0일 전) 차 +2.0% · 사이 반등 고점 73.29(+6.5%) · 간격 7일"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "LINK",
+   "ticker": "LINK",
+   "name": "체인링크",
+   "board": "빗썸",
+   "close": 12050.0,
+   "prev_close": 12390.0,
+   "price_dec": 8,
+   "change_pct": -2.74,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 35,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -10.1,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "1차 이내",
+   "block": "OBV 신호 미충족",
+   "obv_state": "신호 없음",
+   "db_state": "쌍바닥 성립",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 36.4,
+     "text": "RSI 36.4 · 10일 최저 29.2(30 미만) → 현재 36.4, 기준선 재돌파 · 상한 1차 40/2차 45 (1차 이내)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -10.1,
+     "text": "20일 주가 -10.1% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 20,
+     "value": -585.13,
+     "text": "MACD -585.13 / 시그널 -711.03 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 10,
+     "max": 10,
+     "value": null,
+     "text": "저점 11,850 (11일 전) → 12,050 (0일 전) 차 +1.7% · 사이 반등 고점 12,630(+4.8%) · 간격 11일"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "SOL",
+   "ticker": "SOL",
+   "name": "솔라나",
+   "board": "빗썸",
+   "close": 98300.0,
+   "prev_close": 98900.0,
+   "price_dec": 8,
+   "change_pct": -0.61,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 35,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -10.7,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "1차 이내",
+   "block": "OBV 신호 미충족",
+   "obv_state": "신호 없음",
+   "db_state": "쌍바닥 성립",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 39.6,
+     "text": "RSI 39.6 · 10일 최저 26.5(30 미만) → 현재 39.6, 기준선 재돌파 · 상한 1차 40/2차 45 (1차 이내)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -10.7,
+     "text": "20일 주가 -10.7% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 20,
+     "value": -6090.8,
+     "text": "MACD -6090.80 / 시그널 -7554.05 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 10,
+     "max": 10,
+     "value": null,
+     "text": "저점 98,050 (16일 전) → 95,750 (2일 전) 차 +2.3% · 사이 반등 고점 104,000(+6.1%) · 간격 14일"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "A",
+   "ticker": "A",
+   "name": "볼타",
+   "board": "빗썸",
+   "close": 85.89,
+   "prev_close": 84.91,
+   "price_dec": 8,
+   "change_pct": 1.15,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 25,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -11.2,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "1차 이내",
+   "block": "RSI 과매도 후 반등 미충족",
+   "obv_state": "매집 다이버전스",
+   "db_state": "쌍바닥 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 35.7,
+     "text": "RSI 35.7 · 10일 최저 30.9 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (1차 이내)"
+    },
+    "OBV": {
+     "score": 25,
+     "max": 25,
+     "value": -11.2,
+     "text": "20일 주가 -11.2% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 20,
+     "value": -6.0,
+     "text": "MACD -6.00 / 시그널 -6.53 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "7거래일 이상 떨어진 두 저점(±6%) 없음"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "ADA",
+   "ticker": "ADA",
+   "name": "에이다",
+   "board": "빗썸",
+   "close": 201.0,
+   "prev_close": 202.0,
+   "price_dec": 8,
+   "change_pct": -0.5,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 25,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -12.2,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "1차 이내",
+   "block": "OBV 신호 미충족",
+   "obv_state": "신호 없음",
+   "db_state": "쌍바닥 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 38.6,
+     "text": "RSI 38.6 · 10일 최저 24.5(30 미만) → 현재 38.6, 기준선 재돌파 · 상한 1차 40/2차 45 (1차 이내)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -12.2,
+     "text": "20일 주가 -12.2% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 20,
+     "value": -13.66,
+     "text": "MACD -13.66 / 시그널 -16.42 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "7거래일 이상 떨어진 두 저점(±6%) 없음"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "ALGO",
+   "ticker": "ALGO",
+   "name": "알고랜드",
+   "board": "빗썸",
+   "close": 109.0,
+   "prev_close": 109.0,
+   "price_dec": 8,
+   "change_pct": 0.0,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 25,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -6.8,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "2차 이내",
+   "block": "RSI 과매도 후 반등 미충족",
+   "obv_state": "OBV 20일선 상회",
+   "db_state": "쌍바닥 성립",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 44.2,
+     "text": "RSI 44.2 · 10일 최저 33.8 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+    },
+    "OBV": {
+     "score": 15,
+     "max": 25,
+     "value": -6.8,
+     "text": "20일 주가 -6.8% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 20,
+     "value": -5.07,
+     "text": "MACD -5.07 / 시그널 -6.49 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 10,
+     "max": 10,
+     "value": null,
+     "text": "저점 103 (12일 전) → 104 (2일 전) 차 +1.0% · 사이 반등 고점 115(+10.6%) · 간격 10일"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "DOGE",
+   "ticker": "DOGE",
+   "name": "도지코인",
+   "board": "빗썸",
+   "close": 80.29,
+   "prev_close": 79.56,
+   "price_dec": 8,
+   "change_pct": 0.92,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 25,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -9.0,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "2차 이내",
+   "block": "OBV 신호 미충족",
+   "obv_state": "신호 없음",
+   "db_state": "쌍바닥 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 41.8,
+     "text": "RSI 41.8 · 10일 최저 23.3(30 미만) → 현재 41.8, 기준선 재돌파 · 상한 1차 40/2차 45 (2차 이내)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -9.0,
+     "text": "20일 주가 -9.0% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 20,
+     "value": -4.51,
+     "text": "MACD -4.51 / 시그널 -5.84 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "7거래일 이상 떨어진 두 저점(±6%) 없음"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "DOT",
+   "ticker": "DOT",
+   "name": "폴카닷",
+   "board": "빗썸",
+   "close": 898.0,
+   "prev_close": 908.0,
+   "price_dec": 8,
+   "change_pct": -1.1,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 25,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -19.5,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "1차 이내",
+   "block": "OBV 신호 미충족",
+   "obv_state": "신호 없음",
+   "db_state": "쌍바닥 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 35.3,
+     "text": "RSI 35.3 · 10일 최저 23.4(30 미만) → 현재 35.3, 기준선 재돌파 · 상한 1차 40/2차 45 (1차 이내)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -19.5,
+     "text": "20일 주가 -19.5% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 20,
+     "value": -89.78,
+     "text": "MACD -89.78 / 시그널 -102.17 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "7거래일 이상 떨어진 두 저점(±6%) 없음"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "USDT",
+   "ticker": "USDT",
+   "name": "테더",
+   "board": "빗썸",
+   "close": 1343.0,
+   "prev_close": 1343.0,
+   "price_dec": 8,
+   "change_pct": 0.0,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 25,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -0.9,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "1차 이내",
+   "block": "RSI 과매도 후 반등 미충족",
+   "obv_state": "매집 다이버전스",
+   "db_state": "쌍바닥 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 39.5,
+     "text": "RSI 39.5 · 10일 최저 39.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (1차 이내)"
+    },
+    "OBV": {
+     "score": 25,
+     "max": 25,
+     "value": -0.9,
+     "text": "20일 주가 -0.9% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 20,
+     "value": -1.67,
+     "text": "MACD -1.67 / 시그널 +0.97 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "가격대는 맞지만 두 저점 사이 반등 고점이 +4% 미만"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "XRP",
+   "ticker": "XRP",
+   "name": "엑스알피(리플)",
+   "board": "빗썸",
+   "close": 1278.0,
+   "prev_close": 1283.0,
+   "price_dec": 8,
+   "change_pct": -0.39,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 25,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -8.1,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "1차 이내",
+   "block": "OBV 신호 미충족",
+   "obv_state": "신호 없음",
+   "db_state": "쌍바닥 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 36.4,
+     "text": "RSI 36.4 · 10일 최저 27.5(30 미만) → 현재 36.4, 기준선 재돌파 · 상한 1차 40/2차 45 (1차 이내)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -8.1,
+     "text": "20일 주가 -8.1% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 20,
+     "value": -76.72,
+     "text": "MACD -76.72 / 시그널 -92.13 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "가격대는 맞지만 두 저점 사이 반등 고점이 +4% 미만"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "TRX",
+   "ticker": "TRX",
+   "name": "트론",
+   "board": "빗썸",
+   "close": 391.0,
+   "prev_close": 389.0,
+   "price_dec": 8,
+   "change_pct": 0.51,
+   "as_of": "12/2 (수)",
+   "as_of_iso": "2026-12-02",
+   "currency": "KRW",
+   "is_us": false,
+   "total": 0,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -8.4,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "1차 이내",
+   "block": "RSI 과매도 후 반등 미충족",
+   "obv_state": "신호 없음",
+   "db_state": "쌍바닥 없음",
+   "wk_state": "추세 미충족",
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 26.0,
+     "text": "RSI 26.0 · 10일 최저 23.3 → 현재 26.0 (재돌파·+3pt 반등 없음) · 상한 1차 40/2차 45 (1차 이내)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -8.4,
+     "text": "20일 주가 -8.4% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 20,
+     "value": -9.52,
+     "text": "MACD -9.52 / 시그널 -7.38 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 20,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "현재가가 두 번째 저점 아래"
     }
    }
   }
