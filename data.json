@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T08:39:25+09:00",
- "generated_at_label": "2026-12-04 08:39 KST",
+ "generated_at": "2026-12-04T08:41:08+09:00",
+ "generated_at_label": "2026-12-04 08:41 KST",
  "source": "Yahoo Finance 일별/주별 시세 (장마감 종가 기준) · 빗썸 캔들(코인, 24시간) · CNN Fear & Greed",
  "criteria": "RSI 25 · OBV 25(보조 15) · MACD 20 · 주봉 20 · 쌍바닥 10 = 100점 · 전제 20일 수익률 ≤0% + RSI·OBV · RSI 상한 1차 45/40 · 2차 50/45 (미장·미장ETF/국장·국내ETF·코인)",
  "sentiment": {
