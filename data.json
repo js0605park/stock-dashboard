@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T23:30:54+09:00",
- "generated_at_label": "2026-12-25 23:30 KST",
+ "generated_at": "2026-12-26T06:27:11+09:00",
+ "generated_at_label": "2026-12-26 06:27 KST",
  "source": "Yahoo Finance 일별/주별 시세 (장마감 종가 기준) · 빗썸 캔들(코인, 24시간) · CNN Fear & Greed",
  "criteria": "[v4.1] RSI 25 · OBV 25(보조 15) · 쌍바닥 30 · MACD 10 · 주봉 10 = 100점 · 전제 20일 수익률 ≤0% + RSI·OBV · 전 시장 RSI 상한 1차 ≤40 / 2차 ≤45 · 1차는 30주선 4단계 하락 차단, 2차는 총점 ≥70(배지 유지) · 찐바닥 특보: VIX ≥25 & RSI <30(테마주 5종목 제외)",
  "sentiment": {
@@ -8,9 +8,9 @@
    "key": "vix",
    "name": "VIX",
    "value": 14.82,
-   "change_pct": -5.48,
+   "change_pct": 0.0,
    "state": "낮은 변동성",
-   "as_of": "12/24 (목)",
+   "as_of": "12/25 (금)",
    "url": "https://finance.yahoo.com/quote/%5EVIX"
   },
   "fng": {
@@ -159,20 +159,20 @@
   "crypto": {
    "label": "코인",
    "count": 22,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
    "indices": [],
    "summary": [
-    "비트코인 66,936,000원 +1.42% · 이더리움 2,139,000원 +0.94% — 코인 혼조",
-    "관심 코인 22개 중 상승 10 / 하락 11 / 보합 1, 상승 주도 수이 +1.5%, 비트코인 +1.4%",
+    "비트코인 66,810,000원 +0.20% · 이더리움 2,130,000원 +0.38% — 코인 전반 하락",
+    "관심 코인 22개 중 상승 6 / 하락 14 / 보합 2, 상승 주도 알고랜드 +2.1%, 스텔라루멘 +0.6%",
     "빗썸 원화 마켓 22개 · 국장 규칙 (RSI<30 · 상한 40/45 · KRW) · 24시간 거래(당일 진행 봉 포함)"
    ]
   }
  },
  "holdings": {
   "label": "내 보유",
-  "as_of": "12/25 (금)",
-  "as_of_iso": "2026-12-25",
+  "as_of": "12/26 (토)",
+  "as_of_iso": "2026-12-26",
   "items": [
    {
     "sym": "ALB",
@@ -252,13 +252,13 @@
     "buy_price": 2010.0,
     "buy_close": 1956.0,
     "entry_signal": "1차 바닥 초입",
-    "close": 1916.0,
-    "prev_close": 1928.0,
-    "change_pct": -0.62,
-    "as_of": "12/25 (금)",
-    "as_of_iso": "2026-12-25",
-    "return_pct": -4.68,
-    "return_abs": -94.0,
+    "close": 1879.0,
+    "prev_close": 1893.0,
+    "change_pct": -0.74,
+    "as_of": "12/26 (토)",
+    "as_of_iso": "2026-12-26",
+    "return_pct": -6.52,
+    "return_abs": -131.0,
     "total": 30,
     "stage": 0,
     "stage1": false,
@@ -268,27 +268,27 @@
     "cap1": 40.0,
     "cap2": 45.0,
     "block": "20일 주가 상승(눌림 아님)",
-    "rsi": 50.1,
-    "ret20": 15.9,
+    "rsi": 47.5,
+    "ret20": 6.2,
     "is_us": false,
     "calc": {
      "RSI": {
       "score": 0,
       "max": 25,
-      "value": 50.1,
-      "text": "RSI 50.1 · 10일 최저 34.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+      "value": 47.5,
+      "text": "RSI 47.5 · 10일 최저 39.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
      },
      "OBV": {
       "score": 0,
       "max": 25,
-      "value": 15.9,
-      "text": "20일 주가 +15.9% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+      "value": 6.2,
+      "text": "20일 주가 +6.2% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
      },
      "MACD": {
       "score": 0,
       "max": 10,
-      "value": -48.281863,
-      "text": "MACD -48.28 / 시그널 -78.92 · 골든크로스 없음"
+      "value": -44.651506,
+      "text": "MACD -44.65 / 시그널 -72.36 · 골든크로스 없음"
      },
      "주봉": {
       "score": 0,
@@ -300,7 +300,7 @@
       "score": 30,
       "max": 30,
       "value": null,
-      "text": "저점 1,653 (20일 전) → 1,728 (10일 전) 차 +4.5% · 사이 반등 고점 1,892(+9.5%) · 간격 10일"
+      "text": "저점 1,653 (21일 전) → 1,728 (11일 전) 차 +4.5% · 사이 반등 고점 1,892(+9.5%) · 간격 10일"
      }
     },
     "buy_score": 70.0,
@@ -375,7 +375,7 @@
   ],
   "closed": [],
   "summary": [
-   "보유 중 3종목 (평균 -8.81%) · 매도 완료 0건",
+   "보유 중 3종목 (평균 -9.42%) · 매도 완료 0건",
    "수익 0 / 손실 3 · 최고 앨버말 -2.88% · 최저 퀀텀스케이프 -18.87%"
   ]
  },
@@ -10525,16 +10525,16 @@
   },
   {
    "market": "crypto",
-   "sym": "STX",
-   "ticker": "STX",
-   "name": "스택스",
+   "sym": "ARB",
+   "ticker": "ARB",
+   "name": "아비트럼",
    "board": "빗썸",
-   "close": 252.0,
-   "prev_close": 250.0,
+   "close": 143.0,
+   "prev_close": 144.0,
    "price_dec": 8,
-   "change_pct": 0.8,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
+   "change_pct": -0.69,
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
    "currency": "KRW",
    "is_us": false,
    "deep_bottom": null,
@@ -10543,36 +10543,36 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 2.0,
+   "ret20": -8.9,
    "cap1": 40.0,
    "cap2": 45.0,
-   "cap_state": "2차 이내",
-   "block": "20일 주가 상승(눌림 아님)",
-   "obv_state": "눌림 아님",
+   "cap_state": "상한 초과",
+   "block": "RSI 과매도 후 반등 미충족",
+   "obv_state": "매집 다이버전스",
    "db_state": "쌍바닥 성립",
    "wk_state": "20주선 상승 전환",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -3.88,
-   "dd52": -56.2,
+   "wk30_slope": -2.05,
+   "dd52": -54.5,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
-     "score": 25,
-     "max": 25,
-     "value": 40.5,
-     "text": "RSI 40.5 · 10일 최저 30.0(30 미만) → 현재 40.5, 기준선 재돌파 · 상한 1차 40/2차 45 (2차 이내)"
-    },
-    "OBV": {
      "score": 0,
      "max": 25,
-     "value": 2.0,
-     "text": "20일 주가 +2.0% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 47.0,
+     "text": "RSI 47.0 · 10일 최저 42.2 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+    },
+    "OBV": {
+     "score": 25,
+     "max": 25,
+     "value": -8.9,
+     "text": "20일 주가 -8.9% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -22.685552,
-     "text": "MACD -22.69 / 시그널 -26.01 · 골든크로스 없음"
+     "value": -4.202552,
+     "text": "MACD -4.2 / 시그널 -6.47 · 골든크로스 없음"
     },
     "주봉": {
      "score": 10,
@@ -10584,7 +10584,72 @@
      "score": 30,
      "max": 30,
      "value": null,
-     "text": "저점 247 (20일 전) → 240 (3일 전) 차 +2.8% · 사이 반등 고점 293(+18.6%) · 간격 17일"
+     "text": "저점 133 (11일 전) → 136 (4일 전) 차 +2.3% · 사이 반등 고점 155(+14.0%) · 간격 7일"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "STX",
+   "ticker": "STX",
+   "name": "스택스",
+   "board": "빗썸",
+   "close": 249.0,
+   "prev_close": 251.0,
+   "price_dec": 8,
+   "change_pct": -0.8,
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
+   "currency": "KRW",
+   "is_us": false,
+   "deep_bottom": null,
+   "deep_bottom_label": null,
+   "total": 65,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -11.1,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "1차 이내",
+   "block": "RSI 과매도 후 반등 미충족",
+   "obv_state": "매집 다이버전스",
+   "db_state": "쌍바닥 성립",
+   "wk_state": "20주선 상승 전환",
+   "wk30_phase": "4단계 하락",
+   "wk30_slope": -3.9,
+   "dd52": -56.8,
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 39.6,
+     "text": "RSI 39.6 · 10일 최저 34.9 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (1차 이내)"
+    },
+    "OBV": {
+     "score": 25,
+     "max": 25,
+     "value": -11.1,
+     "text": "20일 주가 -11.1% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 10,
+     "value": -21.591091,
+     "text": "MACD -21.59 / 시그널 -25.14 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 10,
+     "max": 10,
+     "value": null,
+     "text": "20주선 상승 전환"
+    },
+    "쌍바닥": {
+     "score": 30,
+     "max": 30,
+     "value": null,
+     "text": "저점 247 (21일 전) → 240 (4일 전) 차 +2.8% · 사이 반등 고점 293(+18.6%) · 간격 17일"
     }
    }
   },
@@ -10594,12 +10659,12 @@
    "ticker": "ALGO",
    "name": "알고랜드",
    "board": "빗썸",
-   "close": 145.0,
-   "prev_close": 149.0,
+   "close": 146.0,
+   "prev_close": 143.0,
    "price_dec": 8,
-   "change_pct": -2.68,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
+   "change_pct": 2.1,
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
    "currency": "KRW",
    "is_us": false,
    "deep_bottom": null,
@@ -10608,7 +10673,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -7.1,
+   "ret20": -16.1,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -10617,27 +10682,27 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "20주선 상승 전환",
    "wk30_phase": "3단계 천장",
-   "wk30_slope": -2.88,
-   "dd52": -24.9,
+   "wk30_slope": -2.85,
+   "dd52": -24.4,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 56.8,
-     "text": "RSI 56.8 · 10일 최저 49.6 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 57.1,
+     "text": "RSI 57.1 · 10일 최저 52.8 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 15,
      "max": 25,
-     "value": -7.1,
-     "text": "20일 주가 -7.1% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
+     "value": -16.1,
+     "text": "20일 주가 -16.1% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": 5.114126,
-     "text": "MACD +5.11 / 시그널 +4.38 · 골든크로스 없음"
+     "value": 5.076892,
+     "text": "MACD +5.08 / 시그널 +4.49 · 골든크로스 없음"
     },
     "주봉": {
      "score": 10,
@@ -10649,527 +10714,7 @@
      "score": 30,
      "max": 30,
      "value": null,
-     "text": "저점 125 (53일 전) → 125 (12일 전) 차 +0.0% · 사이 반등 고점 174(+39.2%) · 간격 41일"
-    }
-   }
-  },
-  {
-   "market": "crypto",
-   "sym": "BTC",
-   "ticker": "BTC",
-   "name": "비트코인",
-   "board": "빗썸",
-   "close": 66936000.0,
-   "prev_close": 66000000.0,
-   "price_dec": 8,
-   "change_pct": 1.42,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
-   "currency": "KRW",
-   "is_us": false,
-   "deep_bottom": null,
-   "deep_bottom_label": null,
-   "total": 55,
-   "stage": 0,
-   "stage1": false,
-   "stage2": false,
-   "ret20": 13.0,
-   "cap1": 40.0,
-   "cap2": 45.0,
-   "cap_state": "상한 초과",
-   "block": "20일 주가 상승(눌림 아님)",
-   "obv_state": "눌림 아님",
-   "db_state": "쌍바닥 성립",
-   "wk_state": "추세 미충족",
-   "wk30_phase": "4단계 하락",
-   "wk30_slope": -6.58,
-   "dd52": -44.4,
-   "rsi_ref": 30,
-   "calc": {
-    "RSI": {
-     "score": 25,
-     "max": 25,
-     "value": 47.9,
-     "text": "RSI 47.9 · 10일 최저 29.0(30 미만) → 현재 47.9, 기준선 재돌파 · 상한 1차 40/2차 45 (상한 초과)"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": 13.0,
-     "text": "20일 주가 +13.0% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 10,
-     "value": -3578748.139376,
-     "text": "MACD -3,578,748 / 시그널 -5,072,962 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 10,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "쌍바닥": {
-     "score": 30,
-     "max": 30,
-     "value": null,
-     "text": "저점 59,229,000 (20일 전) → 59,660,000 (9일 전) 차 +0.7% · 사이 반등 고점 68,011,000(+14.0%) · 간격 11일"
-    }
-   }
-  },
-  {
-   "market": "crypto",
-   "sym": "LINK",
-   "ticker": "LINK",
-   "name": "체인링크",
-   "board": "빗썸",
-   "close": 10660.0,
-   "prev_close": 10690.0,
-   "price_dec": 8,
-   "change_pct": -0.28,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
-   "currency": "KRW",
-   "is_us": false,
-   "deep_bottom": null,
-   "deep_bottom_label": null,
-   "total": 55,
-   "stage": 0,
-   "stage1": false,
-   "stage2": false,
-   "ret20": 8.6,
-   "cap1": 40.0,
-   "cap2": 45.0,
-   "cap_state": "상한 초과",
-   "block": "20일 주가 상승(눌림 아님)",
-   "obv_state": "눌림 아님",
-   "db_state": "쌍바닥 성립",
-   "wk_state": "추세 미충족",
-   "wk30_phase": "4단계 하락",
-   "wk30_slope": -3.78,
-   "dd52": -47.8,
-   "rsi_ref": 30,
-   "calc": {
-    "RSI": {
-     "score": 25,
-     "max": 25,
-     "value": 48.4,
-     "text": "RSI 48.4 · 10일 최저 29.1(30 미만) → 현재 48.4, 기준선 재돌파 · 상한 1차 40/2차 45 (상한 초과)"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": 8.6,
-     "text": "20일 주가 +8.6% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 10,
-     "value": -321.790183,
-     "text": "MACD -321.79 / 시그널 -522.09 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 10,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "쌍바닥": {
-     "score": 30,
-     "max": 30,
-     "value": null,
-     "text": "저점 9,815 (20일 전) → 10,280 (3일 전) 차 +4.7% · 사이 반등 고점 10,790(+5.0%) · 간격 17일"
-    }
-   }
-  },
-  {
-   "market": "crypto",
-   "sym": "XRP",
-   "ticker": "XRP",
-   "name": "엑스알피(리플)",
-   "board": "빗썸",
-   "close": 1108.0,
-   "prev_close": 1093.0,
-   "price_dec": 8,
-   "change_pct": 1.37,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
-   "currency": "KRW",
-   "is_us": false,
-   "deep_bottom": null,
-   "deep_bottom_label": null,
-   "total": 55,
-   "stage": 0,
-   "stage1": false,
-   "stage2": false,
-   "ret20": 11.1,
-   "cap1": 40.0,
-   "cap2": 45.0,
-   "cap_state": "상한 초과",
-   "block": "20일 주가 상승(눌림 아님)",
-   "obv_state": "눌림 아님",
-   "db_state": "쌍바닥 성립",
-   "wk_state": "추세 미충족",
-   "wk30_phase": "4단계 하락",
-   "wk30_slope": -7.49,
-   "dd52": -49.1,
-   "rsi_ref": 30,
-   "calc": {
-    "RSI": {
-     "score": 25,
-     "max": 25,
-     "value": 49.3,
-     "text": "RSI 49.3 · 10일 최저 29.8(30 미만) → 현재 49.3, 기준선 재돌파 · 상한 1차 40/2차 45 (상한 초과)"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": 11.1,
-     "text": "20일 주가 +11.1% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 10,
-     "value": -46.986385,
-     "text": "MACD -46.99 / 시그널 -66.62 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 10,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "쌍바닥": {
-     "score": 30,
-     "max": 30,
-     "value": null,
-     "text": "저점 997 (20일 전) → 1,009 (3일 전) 차 +1.2% · 사이 반등 고점 1,116(+10.6%) · 간격 17일"
-    }
-   }
-  },
-  {
-   "market": "crypto",
-   "sym": "POL",
-   "ticker": "POL",
-   "name": "폴리곤에코시스템토큰",
-   "board": "빗썸",
-   "close": 77.44,
-   "prev_close": 77.58,
-   "price_dec": 8,
-   "change_pct": -0.18,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
-   "currency": "KRW",
-   "is_us": false,
-   "deep_bottom": null,
-   "deep_bottom_label": null,
-   "total": 50,
-   "stage": 0,
-   "stage1": false,
-   "stage2": false,
-   "ret20": -2.8,
-   "cap1": 40.0,
-   "cap2": 45.0,
-   "cap_state": "1차 이내",
-   "block": "30주선 4단계 하락(1차 차단)",
-   "obv_state": "매집 다이버전스",
-   "db_state": "쌍바닥 없음",
-   "wk_state": "추세 미충족",
-   "wk30_phase": "4단계 하락",
-   "wk30_slope": -6.14,
-   "dd52": -52.8,
-   "rsi_ref": 30,
-   "calc": {
-    "RSI": {
-     "score": 25,
-     "max": 25,
-     "value": 35.4,
-     "text": "RSI 35.4 · 10일 최저 25.7(30 미만) → 현재 35.4, 기준선 재돌파 · 상한 1차 40/2차 45 (1차 이내)"
-    },
-    "OBV": {
-     "score": 25,
-     "max": 25,
-     "value": -2.8,
-     "text": "20일 주가 -2.8% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 10,
-     "value": -5.791866,
-     "text": "MACD -5.79 / 시그널 -6.45 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 10,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "쌍바닥": {
-     "score": 0,
-     "max": 30,
-     "value": null,
-     "text": "현재가가 두 번째 저점 아래"
-    }
-   }
-  },
-  {
-   "market": "crypto",
-   "sym": "ARB",
-   "ticker": "ARB",
-   "name": "아비트럼",
-   "board": "빗썸",
-   "close": 145.0,
-   "prev_close": 149.0,
-   "price_dec": 8,
-   "change_pct": -2.68,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
-   "currency": "KRW",
-   "is_us": false,
-   "deep_bottom": null,
-   "deep_bottom_label": null,
-   "total": 40,
-   "stage": 0,
-   "stage1": false,
-   "stage2": false,
-   "ret20": 9.8,
-   "cap1": 40.0,
-   "cap2": 45.0,
-   "cap_state": "상한 초과",
-   "block": "20일 주가 상승(눌림 아님)",
-   "obv_state": "눌림 아님",
-   "db_state": "쌍바닥 성립",
-   "wk_state": "20주선 상승 전환",
-   "wk30_phase": "4단계 하락",
-   "wk30_slope": -2.02,
-   "dd52": -53.8,
-   "rsi_ref": 30,
-   "calc": {
-    "RSI": {
-     "score": 0,
-     "max": 25,
-     "value": 48.1,
-     "text": "RSI 48.1 · 10일 최저 38.6 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": 9.8,
-     "text": "20일 주가 +9.8% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 10,
-     "value": -4.467211,
-     "text": "MACD -4.47 / 시그널 -7.02 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 10,
-     "max": 10,
-     "value": null,
-     "text": "20주선 상승 전환"
-    },
-    "쌍바닥": {
-     "score": 30,
-     "max": 30,
-     "value": null,
-     "text": "저점 133 (10일 전) → 136 (3일 전) 차 +2.3% · 사이 반등 고점 155(+14.0%) · 간격 7일"
-    }
-   }
-  },
-  {
-   "market": "crypto",
-   "sym": "A",
-   "ticker": "A",
-   "name": "볼타",
-   "board": "빗썸",
-   "close": 76.79,
-   "prev_close": 76.88,
-   "price_dec": 8,
-   "change_pct": -0.12,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
-   "currency": "KRW",
-   "is_us": false,
-   "deep_bottom": null,
-   "deep_bottom_label": null,
-   "total": 30,
-   "stage": 0,
-   "stage1": false,
-   "stage2": false,
-   "ret20": 17.2,
-   "cap1": 40.0,
-   "cap2": 45.0,
-   "cap_state": "상한 초과",
-   "block": "20일 주가 상승(눌림 아님)",
-   "obv_state": "눌림 아님",
-   "db_state": "쌍바닥 성립",
-   "wk_state": "추세 미충족",
-   "wk30_phase": "4단계 하락",
-   "wk30_slope": -6.16,
-   "dd52": -48.8,
-   "rsi_ref": 30,
-   "calc": {
-    "RSI": {
-     "score": 0,
-     "max": 25,
-     "value": 47.7,
-     "text": "RSI 47.7 · 10일 최저 37.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": 17.2,
-     "text": "20일 주가 +17.2% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 10,
-     "value": -2.517127,
-     "text": "MACD -2.52 / 시그널 -3.73 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 10,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "쌍바닥": {
-     "score": 30,
-     "max": 30,
-     "value": null,
-     "text": "저점 71.05 (13일 전) → 72.78 (3일 전) 차 +2.4% · 사이 반등 고점 79.59(+9.4%) · 간격 10일"
-    }
-   }
-  },
-  {
-   "market": "crypto",
-   "sym": "ADA",
-   "ticker": "ADA",
-   "name": "에이다",
-   "board": "빗썸",
-   "close": 176.0,
-   "prev_close": 177.0,
-   "price_dec": 8,
-   "change_pct": -0.56,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
-   "currency": "KRW",
-   "is_us": false,
-   "deep_bottom": null,
-   "deep_bottom_label": null,
-   "total": 30,
-   "stage": 0,
-   "stage1": false,
-   "stage2": false,
-   "ret20": 8.0,
-   "cap1": 40.0,
-   "cap2": 45.0,
-   "cap_state": "상한 초과",
-   "block": "20일 주가 상승(눌림 아님)",
-   "obv_state": "눌림 아님",
-   "db_state": "쌍바닥 성립",
-   "wk_state": "추세 미충족",
-   "wk30_phase": "4단계 하락",
-   "wk30_slope": -9.45,
-   "dd52": -57.3,
-   "rsi_ref": 30,
-   "calc": {
-    "RSI": {
-     "score": 0,
-     "max": 25,
-     "value": 46.3,
-     "text": "RSI 46.3 · 10일 최저 31.4 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": 8.0,
-     "text": "20일 주가 +8.0% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 10,
-     "value": -6.37931,
-     "text": "MACD -6.38 / 시그널 -8.94 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 10,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "쌍바닥": {
-     "score": 30,
-     "max": 30,
-     "value": null,
-     "text": "저점 166 (14일 전) → 168 (3일 전) 차 +1.2% · 사이 반등 고점 181(+7.7%) · 간격 11일"
-    }
-   }
-  },
-  {
-   "market": "crypto",
-   "sym": "AVAX",
-   "ticker": "AVAX",
-   "name": "아발란체",
-   "board": "빗썸",
-   "close": 8025.0,
-   "prev_close": 8070.0,
-   "price_dec": 8,
-   "change_pct": -0.56,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
-   "currency": "KRW",
-   "is_us": false,
-   "deep_bottom": null,
-   "deep_bottom_label": null,
-   "total": 30,
-   "stage": 0,
-   "stage1": false,
-   "stage2": false,
-   "ret20": 11.5,
-   "cap1": 40.0,
-   "cap2": 45.0,
-   "cap_state": "상한 초과",
-   "block": "20일 주가 상승(눌림 아님)",
-   "obv_state": "눌림 아님",
-   "db_state": "쌍바닥 성립",
-   "wk_state": "추세 미충족",
-   "wk30_phase": "4단계 하락",
-   "wk30_slope": -7.07,
-   "dd52": -48.7,
-   "rsi_ref": 30,
-   "calc": {
-    "RSI": {
-     "score": 0,
-     "max": 25,
-     "value": 46.9,
-     "text": "RSI 46.9 · 10일 최저 36.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": 11.5,
-     "text": "20일 주가 +11.5% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 10,
-     "value": -265.167692,
-     "text": "MACD -265.17 / 시그널 -375.67 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 10,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "쌍바닥": {
-     "score": 30,
-     "max": 30,
-     "value": null,
-     "text": "저점 7,510 (14일 전) → 7,615 (2일 전) 차 +1.4% · 사이 반등 고점 8,300(+9.0%) · 간격 12일"
+     "text": "저점 125 (54일 전) → 125 (13일 전) 차 +0.0% · 사이 반등 고점 174(+39.2%) · 간격 41일"
     }
    }
   },
@@ -11179,50 +10724,50 @@
    "ticker": "CRO",
    "name": "크로노스",
    "board": "빗썸",
-   "close": 44.35,
-   "prev_close": 44.65,
+   "close": 44.18,
+   "prev_close": 44.35,
    "price_dec": 8,
-   "change_pct": -0.67,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
+   "change_pct": -0.38,
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
    "currency": "KRW",
    "is_us": false,
    "deep_bottom": null,
    "deep_bottom_label": null,
-   "total": 30,
+   "total": 55,
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 4.0,
+   "ret20": -4.2,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
-   "block": "20일 주가 상승(눌림 아님)",
-   "obv_state": "눌림 아님",
+   "block": "RSI 과매도 후 반등 미충족",
+   "obv_state": "매집 다이버전스",
    "db_state": "쌍바닥 성립",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -9.74,
-   "dd52": -62.4,
+   "wk30_slope": -9.75,
+   "dd52": -62.6,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 41.0,
-     "text": "RSI 41.0 · 10일 최저 35.9 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 40.7,
+     "text": "RSI 40.7 · 10일 최저 35.9 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
-     "score": 0,
+     "score": 25,
      "max": 25,
-     "value": 4.0,
-     "text": "20일 주가 +4.0% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": -4.2,
+     "text": "20일 주가 -4.2% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -2.397599,
-     "text": "MACD -2.4 / 시그널 -2.75 · 골든크로스 없음"
+     "value": -2.285157,
+     "text": "MACD -2.29 / 시그널 -2.66 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -11234,60 +10779,60 @@
      "score": 30,
      "max": 30,
      "value": null,
-     "text": "저점 42.66 (20일 전) → 42.75 (3일 전) 차 +0.2% · 사이 반등 고점 48.41(+13.2%) · 간격 17일"
+     "text": "저점 42.66 (21일 전) → 42.75 (4일 전) 차 +0.2% · 사이 반등 고점 48.41(+13.2%) · 간격 17일"
     }
    }
   },
   {
    "market": "crypto",
-   "sym": "DOGE",
-   "ticker": "DOGE",
-   "name": "도지코인",
+   "sym": "XLM",
+   "ticker": "XLM",
+   "name": "스텔라루멘",
    "board": "빗썸",
-   "close": 68.17,
-   "prev_close": 68.16,
+   "close": 160.0,
+   "prev_close": 159.0,
    "price_dec": 8,
-   "change_pct": 0.01,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
+   "change_pct": 0.63,
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
    "currency": "KRW",
    "is_us": false,
    "deep_bottom": null,
    "deep_bottom_label": null,
-   "total": 30,
+   "total": 55,
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 14.1,
+   "ret20": -1.8,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
-   "block": "20일 주가 상승(눌림 아님)",
-   "obv_state": "눌림 아님",
+   "block": "RSI 과매도 후 반등 미충족",
+   "obv_state": "매집 다이버전스",
    "db_state": "쌍바닥 성립",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -10.35,
-   "dd52": -60.1,
+   "wk30_slope": -5.4,
+   "dd52": -57.3,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 48.8,
-     "text": "RSI 48.8 · 10일 최저 30.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 46.5,
+     "text": "RSI 46.5 · 10일 최저 36.4 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
-     "score": 0,
+     "score": 25,
      "max": 25,
-     "value": 14.1,
-     "text": "20일 주가 +14.1% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": -1.8,
+     "text": "20일 주가 -1.8% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -2.495217,
-     "text": "MACD -2.5 / 시그널 -3.82 · 골든크로스 없음"
+     "value": -4.584425,
+     "text": "MACD -4.58 / 시그널 -5.75 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -11299,332 +10844,7 @@
      "score": 30,
      "max": 30,
      "value": null,
-     "text": "저점 62.52 (14일 전) → 64.42 (3일 전) 차 +3.0% · 사이 반등 고점 67.52(+4.8%) · 간격 11일"
-    }
-   }
-  },
-  {
-   "market": "crypto",
-   "sym": "DOT",
-   "ticker": "DOT",
-   "name": "폴카닷",
-   "board": "빗썸",
-   "close": 773.0,
-   "prev_close": 766.0,
-   "price_dec": 8,
-   "change_pct": 0.91,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
-   "currency": "KRW",
-   "is_us": false,
-   "deep_bottom": null,
-   "deep_bottom_label": null,
-   "total": 30,
-   "stage": 0,
-   "stage1": false,
-   "stage2": false,
-   "ret20": 15.0,
-   "cap1": 40.0,
-   "cap2": 45.0,
-   "cap_state": "상한 초과",
-   "block": "20일 주가 상승(눌림 아님)",
-   "obv_state": "눌림 아님",
-   "db_state": "쌍바닥 성립",
-   "wk_state": "추세 미충족",
-   "wk30_phase": "4단계 하락",
-   "wk30_slope": -10.82,
-   "dd52": -61.9,
-   "rsi_ref": 30,
-   "calc": {
-    "RSI": {
-     "score": 0,
-     "max": 25,
-     "value": 45.8,
-     "text": "RSI 45.8 · 10일 최저 34.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": 15.0,
-     "text": "20일 주가 +15.0% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 10,
-     "value": -36.134058,
-     "text": "MACD -36.13 / 시그널 -49.6 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 10,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "쌍바닥": {
-     "score": 30,
-     "max": 30,
-     "value": null,
-     "text": "저점 672 (20일 전) → 712 (3일 전) 차 +6.0% · 사이 반등 고점 801(+12.5%) · 간격 17일"
-    }
-   }
-  },
-  {
-   "market": "crypto",
-   "sym": "ETH",
-   "ticker": "ETH",
-   "name": "이더리움",
-   "board": "빗썸",
-   "close": 2139000.0,
-   "prev_close": 2119000.0,
-   "price_dec": 8,
-   "change_pct": 0.94,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
-   "currency": "KRW",
-   "is_us": false,
-   "deep_bottom": null,
-   "deep_bottom_label": null,
-   "total": 30,
-   "stage": 0,
-   "stage1": false,
-   "stage2": false,
-   "ret20": 18.4,
-   "cap1": 40.0,
-   "cap2": 45.0,
-   "cap_state": "상한 초과",
-   "block": "20일 주가 상승(눌림 아님)",
-   "obv_state": "눌림 아님",
-   "db_state": "쌍바닥 성립",
-   "wk_state": "추세 미충족",
-   "wk30_phase": "4단계 하락",
-   "wk30_slope": -5.19,
-   "dd52": -42.1,
-   "rsi_ref": 30,
-   "calc": {
-    "RSI": {
-     "score": 0,
-     "max": 25,
-     "value": 52.2,
-     "text": "RSI 52.2 · 10일 최저 31.8 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": 18.4,
-     "text": "20일 주가 +18.4% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 10,
-     "value": -50612.792461,
-     "text": "MACD -50,613 / 시그널 -92,617 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 10,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "쌍바닥": {
-     "score": 30,
-     "max": 30,
-     "value": null,
-     "text": "저점 1,807,000 (20일 전) → 1,839,000 (9일 전) 차 +1.8% · 사이 반등 고점 2,045,000(+11.2%) · 간격 11일"
-    }
-   }
-  },
-  {
-   "market": "crypto",
-   "sym": "HBAR",
-   "ticker": "HBAR",
-   "name": "헤데라",
-   "board": "빗썸",
-   "close": 64.22,
-   "prev_close": 64.35,
-   "price_dec": 8,
-   "change_pct": -0.2,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
-   "currency": "KRW",
-   "is_us": false,
-   "deep_bottom": null,
-   "deep_bottom_label": null,
-   "total": 30,
-   "stage": 0,
-   "stage1": false,
-   "stage2": false,
-   "ret20": 4.5,
-   "cap1": 40.0,
-   "cap2": 45.0,
-   "cap_state": "상한 초과",
-   "block": "20일 주가 상승(눌림 아님)",
-   "obv_state": "눌림 아님",
-   "db_state": "쌍바닥 성립",
-   "wk_state": "추세 미충족",
-   "wk30_phase": "4단계 하락",
-   "wk30_slope": -8.72,
-   "dd52": -60.1,
-   "rsi_ref": 30,
-   "calc": {
-    "RSI": {
-     "score": 0,
-     "max": 25,
-     "value": 45.3,
-     "text": "RSI 45.3 · 10일 최저 32.2 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": 4.5,
-     "text": "20일 주가 +4.5% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 10,
-     "value": -2.713135,
-     "text": "MACD -2.71 / 시그널 -3.47 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 10,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "쌍바닥": {
-     "score": 30,
-     "max": 30,
-     "value": null,
-     "text": "저점 61.07 (9일 전) → 60.25 (2일 전) 차 +1.3% · 사이 반등 고점 65.33(+7.0%) · 간격 7일"
-    }
-   }
-  },
-  {
-   "market": "crypto",
-   "sym": "NEO",
-   "ticker": "NEO",
-   "name": "네오",
-   "board": "빗썸",
-   "close": 1916.0,
-   "prev_close": 1928.0,
-   "price_dec": 8,
-   "change_pct": -0.62,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
-   "currency": "KRW",
-   "is_us": false,
-   "deep_bottom": null,
-   "deep_bottom_label": null,
-   "total": 30,
-   "stage": 0,
-   "stage1": false,
-   "stage2": false,
-   "ret20": 15.9,
-   "cap1": 40.0,
-   "cap2": 45.0,
-   "cap_state": "상한 초과",
-   "block": "20일 주가 상승(눌림 아님)",
-   "obv_state": "눌림 아님",
-   "db_state": "쌍바닥 성립",
-   "wk_state": "추세 미충족",
-   "wk30_phase": "4단계 하락",
-   "wk30_slope": -10.58,
-   "dd52": -60.0,
-   "rsi_ref": 30,
-   "calc": {
-    "RSI": {
-     "score": 0,
-     "max": 25,
-     "value": 50.1,
-     "text": "RSI 50.1 · 10일 최저 34.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": 15.9,
-     "text": "20일 주가 +15.9% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 10,
-     "value": -48.281863,
-     "text": "MACD -48.28 / 시그널 -78.92 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 10,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "쌍바닥": {
-     "score": 30,
-     "max": 30,
-     "value": null,
-     "text": "저점 1,653 (20일 전) → 1,728 (10일 전) 차 +4.5% · 사이 반등 고점 1,892(+9.5%) · 간격 10일"
-    }
-   }
-  },
-  {
-   "market": "crypto",
-   "sym": "SHIB",
-   "ticker": "SHIB",
-   "name": "시바이누",
-   "board": "빗썸",
-   "close": 0.0043,
-   "prev_close": 0.0044,
-   "price_dec": 8,
-   "change_pct": -2.27,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
-   "currency": "KRW",
-   "is_us": false,
-   "deep_bottom": null,
-   "deep_bottom_label": null,
-   "total": 30,
-   "stage": 0,
-   "stage1": false,
-   "stage2": false,
-   "ret20": 7.5,
-   "cap1": 40.0,
-   "cap2": 45.0,
-   "cap_state": "2차 이내",
-   "block": "20일 주가 상승(눌림 아님)",
-   "obv_state": "눌림 아님",
-   "db_state": "쌍바닥 성립",
-   "wk_state": "추세 미충족",
-   "wk30_phase": "4단계 하락",
-   "wk30_slope": -8.17,
-   "dd52": -55.7,
-   "rsi_ref": 30,
-   "calc": {
-    "RSI": {
-     "score": 0,
-     "max": 25,
-     "value": 40.3,
-     "text": "RSI 40.3 · 10일 최저 37.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": 7.5,
-     "text": "20일 주가 +7.5% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 10,
-     "value": -0.000172,
-     "text": "MACD -0.000172 / 시그널 -0.000209 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 10,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "쌍바닥": {
-     "score": 30,
-     "max": 30,
-     "value": null,
-     "text": "저점 0.0043 (10일 전) → 0.0043 (0일 전) 차 +0.0% · 사이 반등 고점 0.0045(+4.7%) · 간격 10일"
+     "text": "저점 146 (21일 전) → 150 (5일 전) 차 +2.7% · 사이 반등 고점 169(+12.7%) · 간격 16일"
     }
    }
   },
@@ -11634,12 +10854,532 @@
    "ticker": "SOL",
    "name": "솔라나",
    "board": "빗썸",
-   "close": 82900.0,
-   "prev_close": 82200.0,
+   "close": 82250.0,
+   "prev_close": 82300.0,
    "price_dec": 8,
-   "change_pct": 0.85,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
+   "change_pct": -0.06,
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
+   "currency": "KRW",
+   "is_us": false,
+   "deep_bottom": null,
+   "deep_bottom_label": null,
+   "total": 45,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -2.0,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "상한 초과",
+   "block": "RSI 과매도 후 반등 미충족",
+   "obv_state": "OBV 20일선 상회",
+   "db_state": "쌍바닥 성립",
+   "wk_state": "추세 미충족",
+   "wk30_phase": "4단계 하락",
+   "wk30_slope": -5.1,
+   "dd52": -50.3,
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 46.9,
+     "text": "RSI 46.9 · 10일 최저 35.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+    },
+    "OBV": {
+     "score": 15,
+     "max": 25,
+     "value": -2.0,
+     "text": "20일 주가 -2.0% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 10,
+     "value": -3246.114203,
+     "text": "MACD -3,246 / 시그널 -4,857 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 30,
+     "max": 30,
+     "value": null,
+     "text": "저점 76,200 (21일 전) → 78,150 (4일 전) 차 +2.6% · 사이 반등 고점 84,550(+8.2%) · 간격 17일"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "SUI",
+   "ticker": "SUI",
+   "name": "수이",
+   "board": "빗썸",
+   "close": 785.0,
+   "prev_close": 789.0,
+   "price_dec": 8,
+   "change_pct": -0.51,
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
+   "currency": "KRW",
+   "is_us": false,
+   "deep_bottom": null,
+   "deep_bottom_label": null,
+   "total": 45,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -3.4,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "2차 이내",
+   "block": "RSI 과매도 후 반등 미충족",
+   "obv_state": "OBV 20일선 상회",
+   "db_state": "쌍바닥 성립",
+   "wk_state": "추세 미충족",
+   "wk30_phase": "4단계 하락",
+   "wk30_slope": -8.23,
+   "dd52": -57.9,
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 44.9,
+     "text": "RSI 44.9 · 10일 최저 39.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+    },
+    "OBV": {
+     "score": 15,
+     "max": 25,
+     "value": -3.4,
+     "text": "20일 주가 -3.4% · 20일 주가 ≤0% 속 OBV 20일선 상회 (거래량 유입)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 10,
+     "value": -31.832131,
+     "text": "MACD -31.83 / 시그널 -42.83 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 30,
+     "max": 30,
+     "value": null,
+     "text": "저점 745 (21일 전) → 752 (4일 전) 차 +0.9% · 사이 반등 고점 822(+9.3%) · 간격 17일"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "A",
+   "ticker": "A",
+   "name": "볼타",
+   "board": "빗썸",
+   "close": 76.69,
+   "prev_close": 76.7,
+   "price_dec": 8,
+   "change_pct": -0.01,
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
+   "currency": "KRW",
+   "is_us": false,
+   "deep_bottom": null,
+   "deep_bottom_label": null,
+   "total": 30,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": 7.8,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "상한 초과",
+   "block": "20일 주가 상승(눌림 아님)",
+   "obv_state": "눌림 아님",
+   "db_state": "쌍바닥 성립",
+   "wk_state": "추세 미충족",
+   "wk30_phase": "4단계 하락",
+   "wk30_slope": -6.16,
+   "dd52": -48.9,
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 47.5,
+     "text": "RSI 47.5 · 10일 최저 41.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": 7.8,
+     "text": "20일 주가 +7.8% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 10,
+     "value": -2.231938,
+     "text": "MACD -2.23 / 시그널 -3.43 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 30,
+     "max": 30,
+     "value": null,
+     "text": "저점 71.05 (14일 전) → 72.78 (4일 전) 차 +2.4% · 사이 반등 고점 79.59(+9.4%) · 간격 10일"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "ADA",
+   "ticker": "ADA",
+   "name": "에이다",
+   "board": "빗썸",
+   "close": 175.0,
+   "prev_close": 175.0,
+   "price_dec": 8,
+   "change_pct": 0.0,
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
+   "currency": "KRW",
+   "is_us": false,
+   "deep_bottom": null,
+   "deep_bottom_label": null,
+   "total": 30,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": 1.2,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "상한 초과",
+   "block": "20일 주가 상승(눌림 아님)",
+   "obv_state": "눌림 아님",
+   "db_state": "쌍바닥 성립",
+   "wk_state": "추세 미충족",
+   "wk30_phase": "4단계 하락",
+   "wk30_slope": -9.46,
+   "dd52": -57.5,
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 45.6,
+     "text": "RSI 45.6 · 10일 최저 39.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": 1.2,
+     "text": "20일 주가 +1.2% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 10,
+     "value": -5.863733,
+     "text": "MACD -5.86 / 시그널 -8.34 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 30,
+     "max": 30,
+     "value": null,
+     "text": "저점 166 (15일 전) → 168 (4일 전) 차 +1.2% · 사이 반등 고점 181(+7.7%) · 간격 11일"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "AVAX",
+   "ticker": "AVAX",
+   "name": "아발란체",
+   "board": "빗썸",
+   "close": 7970.0,
+   "prev_close": 7985.0,
+   "price_dec": 8,
+   "change_pct": -0.19,
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
+   "currency": "KRW",
+   "is_us": false,
+   "deep_bottom": null,
+   "deep_bottom_label": null,
+   "total": 30,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": 3.4,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "상한 초과",
+   "block": "20일 주가 상승(눌림 아님)",
+   "obv_state": "눌림 아님",
+   "db_state": "쌍바닥 성립",
+   "wk_state": "추세 미충족",
+   "wk30_phase": "4단계 하락",
+   "wk30_slope": -7.09,
+   "dd52": -49.0,
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 46.1,
+     "text": "RSI 46.1 · 10일 최저 39.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": 3.4,
+     "text": "20일 주가 +3.4% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 10,
+     "value": -243.735275,
+     "text": "MACD -243.74 / 시그널 -349.79 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 30,
+     "max": 30,
+     "value": null,
+     "text": "저점 7,510 (15일 전) → 7,615 (3일 전) 차 +1.4% · 사이 반등 고점 8,300(+9.0%) · 간격 12일"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "BTC",
+   "ticker": "BTC",
+   "name": "비트코인",
+   "board": "빗썸",
+   "close": 66810000.0,
+   "prev_close": 66676000.0,
+   "price_dec": 8,
+   "change_pct": 0.2,
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
+   "currency": "KRW",
+   "is_us": false,
+   "deep_bottom": null,
+   "deep_bottom_label": null,
+   "total": 30,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": 5.8,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "상한 초과",
+   "block": "20일 주가 상승(눌림 아님)",
+   "obv_state": "눌림 아님",
+   "db_state": "쌍바닥 성립",
+   "wk_state": "추세 미충족",
+   "wk30_phase": "4단계 하락",
+   "wk30_slope": -6.59,
+   "dd52": -44.5,
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 47.7,
+     "text": "RSI 47.7 · 10일 최저 33.2 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": 5.8,
+     "text": "20일 주가 +5.8% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 10,
+     "value": -3113022.653027,
+     "text": "MACD -3,113,023 / 시그널 -4,684,292 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 30,
+     "max": 30,
+     "value": null,
+     "text": "저점 59,229,000 (21일 전) → 59,660,000 (10일 전) 차 +0.7% · 사이 반등 고점 68,011,000(+14.0%) · 간격 11일"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "DOGE",
+   "ticker": "DOGE",
+   "name": "도지코인",
+   "board": "빗썸",
+   "close": 67.28,
+   "prev_close": 67.57,
+   "price_dec": 8,
+   "change_pct": -0.43,
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
+   "currency": "KRW",
+   "is_us": false,
+   "deep_bottom": null,
+   "deep_bottom_label": null,
+   "total": 30,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": 1.5,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "상한 초과",
+   "block": "20일 주가 상승(눌림 아님)",
+   "obv_state": "눌림 아님",
+   "db_state": "쌍바닥 성립",
+   "wk_state": "추세 미충족",
+   "wk30_phase": "4단계 하락",
+   "wk30_slope": -10.38,
+   "dd52": -60.7,
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 47.3,
+     "text": "RSI 47.3 · 10일 최저 37.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": 1.5,
+     "text": "20일 주가 +1.5% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 10,
+     "value": -2.248527,
+     "text": "MACD -2.25 / 시그널 -3.51 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 30,
+     "max": 30,
+     "value": null,
+     "text": "저점 62.52 (15일 전) → 64.42 (4일 전) 차 +3.0% · 사이 반등 고점 67.52(+4.8%) · 간격 11일"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "DOT",
+   "ticker": "DOT",
+   "name": "폴카닷",
+   "board": "빗썸",
+   "close": 751.0,
+   "prev_close": 766.0,
+   "price_dec": 8,
+   "change_pct": -1.96,
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
+   "currency": "KRW",
+   "is_us": false,
+   "deep_bottom": null,
+   "deep_bottom_label": null,
+   "total": 30,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": 3.3,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "2차 이내",
+   "block": "20일 주가 상승(눌림 아님)",
+   "obv_state": "눌림 아님",
+   "db_state": "쌍바닥 성립",
+   "wk_state": "추세 미충족",
+   "wk30_phase": "4단계 하락",
+   "wk30_slope": -10.87,
+   "dd52": -63.0,
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 42.8,
+     "text": "RSI 42.8 · 10일 최저 36.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": 3.3,
+     "text": "20일 주가 +3.3% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 10,
+     "value": -34.707124,
+     "text": "MACD -34.71 / 시그널 -46.71 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 30,
+     "max": 30,
+     "value": null,
+     "text": "저점 672 (21일 전) → 712 (4일 전) 차 +6.0% · 사이 반등 고점 801(+12.5%) · 간격 17일"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "ETH",
+   "ticker": "ETH",
+   "name": "이더리움",
+   "board": "빗썸",
+   "close": 2130000.0,
+   "prev_close": 2122000.0,
+   "price_dec": 8,
+   "change_pct": 0.38,
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
    "currency": "KRW",
    "is_us": false,
    "deep_bottom": null,
@@ -11657,15 +11397,15 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -5.09,
-   "dd52": -49.9,
+   "wk30_slope": -5.2,
+   "dd52": -42.4,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 47.8,
-     "text": "RSI 47.8 · 10일 최저 32.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 51.8,
+     "text": "RSI 51.8 · 10일 최저 42.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
@@ -11676,8 +11416,8 @@
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -3631.340417,
-     "text": "MACD -3,631 / 시그널 -5,250 · 골든크로스 없음"
+     "value": -41196.298251,
+     "text": "MACD -41,196 / 시그널 -82,550 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -11689,22 +11429,22 @@
      "score": 30,
      "max": 30,
      "value": null,
-     "text": "저점 76,200 (20일 전) → 78,150 (3일 전) 차 +2.6% · 사이 반등 고점 84,550(+8.2%) · 간격 17일"
+     "text": "저점 1,807,000 (21일 전) → 1,839,000 (10일 전) 차 +1.8% · 사이 반등 고점 2,045,000(+11.2%) · 간격 11일"
     }
    }
   },
   {
    "market": "crypto",
-   "sym": "SUI",
-   "ticker": "SUI",
-   "name": "수이",
+   "sym": "HBAR",
+   "ticker": "HBAR",
+   "name": "헤데라",
    "board": "빗썸",
-   "close": 798.0,
-   "prev_close": 786.0,
+   "close": 63.6,
+   "prev_close": 63.65,
    "price_dec": 8,
-   "change_pct": 1.53,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
+   "change_pct": -0.08,
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
    "currency": "KRW",
    "is_us": false,
    "deep_bottom": null,
@@ -11713,36 +11453,36 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 7.1,
+   "ret20": -7.7,
    "cap1": 40.0,
    "cap2": 45.0,
-   "cap_state": "상한 초과",
-   "block": "20일 주가 상승(눌림 아님)",
-   "obv_state": "눌림 아님",
+   "cap_state": "2차 이내",
+   "block": "RSI 과매도 후 반등 미충족",
+   "obv_state": "신호 없음",
    "db_state": "쌍바닥 성립",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -8.19,
-   "dd52": -57.2,
+   "wk30_slope": -8.74,
+   "dd52": -60.5,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 46.8,
-     "text": "RSI 46.8 · 10일 최저 31.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 44.1,
+     "text": "RSI 44.1 · 10일 최저 35.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 7.1,
-     "text": "20일 주가 +7.1% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": -7.7,
+     "text": "20일 주가 -7.7% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -34.019354,
-     "text": "MACD -34.02 / 시그널 -45.44 · 골든크로스 없음"
+     "value": -2.523149,
+     "text": "MACD -2.52 / 시그널 -3.28 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -11754,22 +11494,217 @@
      "score": 30,
      "max": 30,
      "value": null,
-     "text": "저점 745 (20일 전) → 752 (3일 전) 차 +0.9% · 사이 반등 고점 822(+9.3%) · 간격 17일"
+     "text": "저점 61.07 (10일 전) → 60.25 (3일 전) 차 +1.3% · 사이 반등 고점 65.33(+7.0%) · 간격 7일"
     }
    }
   },
   {
    "market": "crypto",
-   "sym": "XLM",
-   "ticker": "XLM",
-   "name": "스텔라루멘",
+   "sym": "LINK",
+   "ticker": "LINK",
+   "name": "체인링크",
    "board": "빗썸",
-   "close": 161.0,
-   "prev_close": 161.0,
+   "close": 10590.0,
+   "prev_close": 10600.0,
+   "price_dec": 8,
+   "change_pct": -0.09,
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
+   "currency": "KRW",
+   "is_us": false,
+   "deep_bottom": null,
+   "deep_bottom_label": null,
+   "total": 30,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": 2.4,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "상한 초과",
+   "block": "20일 주가 상승(눌림 아님)",
+   "obv_state": "눌림 아님",
+   "db_state": "쌍바닥 성립",
+   "wk_state": "추세 미충족",
+   "wk30_phase": "4단계 하락",
+   "wk30_slope": -3.79,
+   "dd52": -48.1,
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 47.5,
+     "text": "RSI 47.5 · 10일 최저 42.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": 2.4,
+     "text": "20일 주가 +2.4% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 10,
+     "value": -287.565632,
+     "text": "MACD -287.57 / 시그널 -475.95 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 30,
+     "max": 30,
+     "value": null,
+     "text": "저점 9,815 (21일 전) → 10,280 (4일 전) 차 +4.7% · 사이 반등 고점 10,790(+5.0%) · 간격 17일"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "NEO",
+   "ticker": "NEO",
+   "name": "네오",
+   "board": "빗썸",
+   "close": 1879.0,
+   "prev_close": 1893.0,
+   "price_dec": 8,
+   "change_pct": -0.74,
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
+   "currency": "KRW",
+   "is_us": false,
+   "deep_bottom": null,
+   "deep_bottom_label": null,
+   "total": 30,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": 6.2,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "상한 초과",
+   "block": "20일 주가 상승(눌림 아님)",
+   "obv_state": "눌림 아님",
+   "db_state": "쌍바닥 성립",
+   "wk_state": "추세 미충족",
+   "wk30_phase": "4단계 하락",
+   "wk30_slope": -10.62,
+   "dd52": -60.8,
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 47.5,
+     "text": "RSI 47.5 · 10일 최저 39.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": 6.2,
+     "text": "20일 주가 +6.2% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 10,
+     "value": -44.651506,
+     "text": "MACD -44.65 / 시그널 -72.36 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 30,
+     "max": 30,
+     "value": null,
+     "text": "저점 1,653 (21일 전) → 1,728 (11일 전) 차 +4.5% · 사이 반등 고점 1,892(+9.5%) · 간격 10일"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "SHIB",
+   "ticker": "SHIB",
+   "name": "시바이누",
+   "board": "빗썸",
+   "close": 0.0043,
+   "prev_close": 0.0044,
+   "price_dec": 8,
+   "change_pct": -2.27,
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
+   "currency": "KRW",
+   "is_us": false,
+   "deep_bottom": null,
+   "deep_bottom_label": null,
+   "total": 30,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -4.4,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "2차 이내",
+   "block": "RSI 과매도 후 반등 미충족",
+   "obv_state": "신호 없음",
+   "db_state": "쌍바닥 성립",
+   "wk_state": "추세 미충족",
+   "wk30_phase": "4단계 하락",
+   "wk30_slope": -8.17,
+   "dd52": -55.7,
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 40.1,
+     "text": "RSI 40.1 · 10일 최저 39.1 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -4.4,
+     "text": "20일 주가 -4.4% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 10,
+     "value": -0.000159,
+     "text": "MACD -0.000159 / 시그널 -0.000198 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 30,
+     "max": 30,
+     "value": null,
+     "text": "저점 0.0043 (11일 전) → 0.0043 (0일 전) 차 +0.0% · 사이 반등 고점 0.0045(+4.7%) · 간격 11일"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "XRP",
+   "ticker": "XRP",
+   "name": "엑스알피(리플)",
+   "board": "빗썸",
+   "close": 1097.0,
+   "prev_close": 1097.0,
    "price_dec": 8,
    "change_pct": 0.0,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
    "currency": "KRW",
    "is_us": false,
    "deep_bottom": null,
@@ -11778,7 +11713,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 10.3,
+   "ret20": 3.6,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -11787,27 +11722,27 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -5.38,
-   "dd52": -57.1,
+   "wk30_slope": -7.51,
+   "dd52": -49.6,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 47.1,
-     "text": "RSI 47.1 · 10일 최저 36.4 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 48.0,
+     "text": "RSI 48.0 · 10일 최저 35.8 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 10.3,
-     "text": "20일 주가 +10.3% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 3.6,
+     "text": "20일 주가 +3.6% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -4.924137,
-     "text": "MACD -4.92 / 시그널 -6 · 골든크로스 없음"
+     "value": -41.394335,
+     "text": "MACD -41.39 / 시그널 -61.71 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -11819,7 +11754,72 @@
      "score": 30,
      "max": 30,
      "value": null,
-     "text": "저점 146 (20일 전) → 150 (4일 전) 차 +2.7% · 사이 반등 고점 169(+12.7%) · 간격 16일"
+     "text": "저점 997 (21일 전) → 1,009 (4일 전) 차 +1.2% · 사이 반등 고점 1,116(+10.6%) · 간격 17일"
+    }
+   }
+  },
+  {
+   "market": "crypto",
+   "sym": "POL",
+   "ticker": "POL",
+   "name": "폴리곤에코시스템토큰",
+   "board": "빗썸",
+   "close": 76.52,
+   "prev_close": 77.09,
+   "price_dec": 8,
+   "change_pct": -0.74,
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
+   "currency": "KRW",
+   "is_us": false,
+   "deep_bottom": null,
+   "deep_bottom_label": null,
+   "total": 25,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -10.0,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "1차 이내",
+   "block": "OBV 신호 미충족",
+   "obv_state": "신호 없음",
+   "db_state": "쌍바닥 없음",
+   "wk_state": "추세 미충족",
+   "wk30_phase": "4단계 하락",
+   "wk30_slope": -6.16,
+   "dd52": -53.3,
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 25,
+     "max": 25,
+     "value": 34.2,
+     "text": "RSI 34.2 · 10일 최저 25.7(30 미만) → 현재 34.2, 기준선 재돌파 · 상한 1차 40/2차 45 (1차 이내)"
+    },
+    "OBV": {
+     "score": 0,
+     "max": 25,
+     "value": -10.0,
+     "text": "20일 주가 -10.0% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 10,
+     "value": -5.591928,
+     "text": "MACD -5.59 / 시그널 -6.28 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 0,
+     "max": 30,
+     "value": null,
+     "text": "현재가가 두 번째 저점 아래"
     }
    }
   },
@@ -11833,8 +11833,8 @@
    "prev_close": 385.0,
    "price_dec": 8,
    "change_pct": 0.26,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
    "currency": "KRW",
    "is_us": false,
    "deep_bottom": null,
@@ -11843,7 +11843,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 9.7,
+   "ret20": 7.2,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -11859,20 +11859,20 @@
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 51.3,
-     "text": "RSI 51.3 · 10일 최저 43.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 51.4,
+     "text": "RSI 51.4 · 10일 최저 43.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 9.7,
-     "text": "20일 주가 +9.7% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 7.2,
+     "text": "20일 주가 +7.2% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -3.073509,
-     "text": "MACD -3.07 / 시그널 -6.07 · 골든크로스 없음"
+     "value": -2.538761,
+     "text": "MACD -2.54 / 시그널 -5.38 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -11894,12 +11894,12 @@
    "ticker": "USDT",
    "name": "테더",
    "board": "빗썸",
-   "close": 1348.0,
+   "close": 1349.0,
    "prev_close": 1347.0,
    "price_dec": 8,
-   "change_pct": 0.07,
-   "as_of": "12/25 (금)",
-   "as_of_iso": "2026-12-25",
+   "change_pct": 0.15,
+   "as_of": "12/26 (토)",
+   "as_of_iso": "2026-12-26",
    "currency": "KRW",
    "is_us": false,
    "deep_bottom": null,
@@ -11908,36 +11908,36 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -2.3,
+   "ret20": -1.7,
    "cap1": 40.0,
    "cap2": 45.0,
-   "cap_state": "2차 이내",
+   "cap_state": "상한 초과",
    "block": "RSI 과매도 후 반등 미충족",
    "obv_state": "신호 없음",
    "db_state": "쌍바닥 없음",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
    "wk30_slope": -1.19,
-   "dd52": -11.7,
+   "dd52": -11.6,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 45.0,
-     "text": "RSI 45.0 · 10일 최저 44.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 45.8,
+     "text": "RSI 45.8 · 10일 최저 44.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -2.3,
-     "text": "20일 주가 -2.3% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+     "value": -1.7,
+     "text": "20일 주가 -1.7% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -1.4891,
-     "text": "MACD -1.49 / 시그널 -0.578 · 골든크로스 없음"
+     "value": -1.841129,
+     "text": "MACD -1.84 / 시그널 -0.843 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
