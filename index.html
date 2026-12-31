@@ -731,6 +731,8 @@ body{overscroll-behavior-y:none;min-height:100vh}
 
 /* ============ 보유 탭 PIN 잠금 (4자리 PIN 소프트 잠금) ============ */
 .holdbh{position:relative}
+.holdbh h2{white-space:nowrap;flex:0 0 auto}
+.holdbh.haslock{padding-right:78px}
 .holdbh .lockbtn{position:absolute;right:0;top:50%;transform:translateY(-50%);display:inline-flex;align-items:center;gap:4px;height:32px;padding:0 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--dim);font-size:12.5px;font-weight:750;cursor:pointer}
 .holdbh .lockbtn svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .holdbh .lockbtn:active{transform:translateY(-50%) scale(.95)}
@@ -1290,7 +1292,7 @@ function pinGate(){return (D&&D.holdings_pin)||null}
 function pinToken(){const g=pinGate();return g&&g.hash?String(g.hash).slice(0,16):''}
 function syncHoldPin(){holdOpen=!!(pinToken()&&store.get(PINKEY,'')===pinToken())}
 function holdLockBrief(){
-  return '<div class="bh"><h2>내 보유</h2><span>잠금 상태 · 4자리 PIN을 입력하면 열려요</span></div>';
+  return '<div class="bh holdbh"><h2>내 보유</h2><span>잠금 상태 · PIN으로 열기</span></div>';
 }
 function pinCardHTML(){
   const keys=['1','2','3','4','5','6','7','8','9','clear','0','back'];
@@ -1410,7 +1412,7 @@ function holdBrief(){
   items.forEach(h=>{if(!best||h.return_pct>best.return_pct)best=h;if(!worst||h.return_pct<worst.return_pct)worst=h});
   const tot=items.length+0||1;
   const up=items.filter(h=>h.return_pct>0.005).length, dn=items.filter(h=>h.return_pct<-0.005).length;
-  return '<div class="bh holdbh"><h2>내 보유</h2>'+
+  return '<div class="bh holdbh haslock"><h2>내 보유</h2>'+
     '<button type="button" class="lockbtn press" id="holdLockBtn" aria-label="보유 탭 다시 잠금"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="3"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>잠금</button>'+
     '<span>'+esc(H.as_of||'')+' 종가 기준</span></div>'+
     '<div class="hstats">'+
