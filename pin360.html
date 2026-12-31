@@ -8,7 +8,7 @@
 var p=new URLSearchParams(location.search),h='';
 try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}
 var fr=document.getElementById('fr');
-fr.src='./index.html'+(h?'#'+encodeURIComponent(h):'');
+fr.src='./index.html?v='+Date.now()+(h?'#'+encodeURIComponent(h):'');
 fr.addEventListener('load',function(){
   try{
     var want=p.get('t');
