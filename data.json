@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T11:40:48+09:00",
- "generated_at_label": "2026-12-31 11:40 KST",
+ "generated_at": "2026-12-31T13:11:49+09:00",
+ "generated_at_label": "2026-12-31 13:11 KST",
  "source": "Yahoo Finance 일별/주별 시세 (장마감 종가 기준) · 빗썸 캔들(코인, 24시간) · CNN Fear & Greed",
- "criteria": "[v4.1] RSI 25 · OBV 25(보조 15) · 쌍바닥 30 · MACD 10 · 주봉 10 = 100점 · 전제 20일 수익률 ≤0% + RSI·OBV · 전 시장 RSI 상한 1차 ≤40 / 2차 ≤45 · 1차는 30주선 4단계 하락 차단, 2차는 총점 ≥70(배지 유지) · 찐바닥 특보: VIX ≥25 & RSI <30(테마주 5종목 제외)",
+ "criteria": "[v4.1] RSI 25 · OBV 25(보조 15) · 쌍바닥 30 · MACD 10 · 주봉 10 = 100점 · 전제 20일 수익률 ≤0% + RSI·OBV · 전 시장 RSI 상한 1차 ≤40 / 2차 ≤45 · 1차는 30주선 4단계 하락 차단, 2차는 총점 ≥70(배지 유지) · 찐바닥 특보: VIX ≥25 & RSI <30(테마주 5종목 제외) · CMF+ 보조 배지: CMF(20) > 0.05 (점수 미반영)",
  "sentiment": {
   "vix": {
    "key": "vix",
@@ -2066,7 +2066,7 @@
     {
      "symbol": "^DJI",
      "name": "다우존스",
-     "close": 49962.51,
+     "close": 49962.5,
      "change_pct": -0.98,
      "as_of": "12/30 (수)",
      "as_of_iso": "2026-12-30"
@@ -2130,7 +2130,7 @@
     {
      "symbol": "^DJI",
      "name": "다우존스",
-     "close": 49962.51,
+     "close": 49962.5,
      "change_pct": -0.98,
      "as_of": "12/30 (수)",
      "as_of_iso": "2026-12-30"
@@ -2194,8 +2194,8 @@
    "as_of_iso": "2026-12-31",
    "indices": [],
    "summary": [
-    "비트코인 68,416,000원 +3.70% · 이더리움 2,208,000원 +3.52% — 코인 전반 상승",
-    "관심 코인 22개 중 상승 18 / 하락 2 / 보합 2, 상승 주도 비트코인 +3.7%, 체인링크 +3.5%",
+    "비트코인 68,766,000원 +4.23% · 이더리움 2,210,000원 +3.61% — 코인 전반 상승",
+    "관심 코인 22개 중 상승 17 / 하락 2 / 보합 3, 상승 주도 비트코인 +4.2%, 아비트럼 +3.9%",
     "빗썸 원화 마켓 22개 · 국장 규칙 (RSI<30 · 상한 40/45 · KRW) · 24시간 거래(당일 진행 봉 포함)"
    ]
   }
@@ -2217,13 +2217,13 @@
     "buy_price": 2010.0,
     "buy_close": 1956.0,
     "entry_signal": "1차 바닥 초입",
-    "close": 1797.0,
+    "close": 1799.0,
     "prev_close": 1825.0,
-    "change_pct": -1.53,
+    "change_pct": -1.42,
     "as_of": "12/31 (목)",
     "as_of_iso": "2026-12-31",
-    "return_pct": -10.6,
-    "return_abs": -213.0,
+    "return_pct": -10.5,
+    "return_abs": -211.0,
     "total": 30,
     "stage": 0,
     "stage1": false,
@@ -2233,27 +2233,29 @@
     "cap1": 40.0,
     "cap2": 45.0,
     "block": "RSI 과매도 후 반등 미충족",
-    "rsi": 41.7,
-    "ret20": -1.2,
+    "rsi": 41.8,
+    "ret20": -1.0,
+    "cmf": -0.149,
+    "cmf_ok": false,
     "is_us": false,
     "calc": {
      "RSI": {
       "score": 0,
       "max": 25,
-      "value": 41.7,
-      "text": "RSI 41.7 · 10일 최저 40.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+      "value": 41.8,
+      "text": "RSI 41.8 · 10일 최저 40.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
      },
      "OBV": {
       "score": 0,
       "max": 25,
-      "value": -1.2,
-      "text": "20일 주가 -1.2% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+      "value": -1.0,
+      "text": "20일 주가 -1.0% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
      },
      "MACD": {
       "score": 0,
       "max": 10,
-      "value": -40.686812,
-      "text": "MACD -40.69 / 시그널 -51.1 · 골든크로스 없음"
+      "value": -40.527268,
+      "text": "MACD -40.53 / 시그널 -51.07 · 골든크로스 없음"
      },
      "주봉": {
       "score": 0,
@@ -2265,7 +2267,7 @@
       "score": 30,
       "max": 30,
       "value": null,
-      "text": "저점 1,783 (10일 전) → 1,797 (0일 전) 차 +0.8% · 사이 반등 고점 1,928(+7.3%) · 간격 10일"
+      "text": "저점 1,783 (10일 전) → 1,799 (0일 전) 차 +0.9% · 사이 반등 고점 1,928(+7.2%) · 간격 10일"
      }
     },
     "buy_score": 70.0,
@@ -2274,8 +2276,8 @@
   ],
   "closed": [],
   "summary": [
-   "보유 중 1종목 (평균 -10.60%) · 매도 완료 0건",
-   "수익 0 / 손실 1 · 최고 네오 -10.60% · 최저 네오 -10.60%"
+   "보유 중 1종목 (평균 -10.50%) · 매도 완료 0건",
+   "수익 0 / 손실 1 · 최고 네오 -10.50% · 최저 네오 -10.50%"
   ]
  },
  "stocks": [
@@ -2310,6 +2312,8 @@
    "wk30_phase": "3단계 천장",
    "wk30_slope": -0.21,
    "dd52": -7.4,
+   "cmf": -0.161,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -2375,6 +2379,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 1.47,
    "dd52": -5.2,
+   "cmf": 0.1,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -2440,6 +2446,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -1.55,
    "dd52": -27.9,
+   "cmf": -0.028,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -2505,6 +2513,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 0.89,
    "dd52": -5.4,
+   "cmf": -0.045,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -2570,6 +2580,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -0.07,
    "dd52": -15.6,
+   "cmf": -0.021,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -2635,6 +2647,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -4.66,
    "dd52": -42.9,
+   "cmf": 0.104,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -2700,6 +2714,8 @@
    "wk30_phase": "1단계 횡보",
    "wk30_slope": 1.1,
    "dd52": -12.3,
+   "cmf": 0.032,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -2765,6 +2781,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -4.37,
    "dd52": -56.1,
+   "cmf": -0.361,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -2830,6 +2848,8 @@
    "wk30_phase": "3단계 천장",
    "wk30_slope": -0.39,
    "dd52": -13.6,
+   "cmf": 0.183,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -2895,6 +2915,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 1.94,
    "dd52": -10.2,
+   "cmf": -0.042,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -2960,6 +2982,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 1.46,
    "dd52": -9.5,
+   "cmf": 0.02,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -3025,6 +3049,8 @@
    "wk30_phase": "1단계 횡보",
    "wk30_slope": 1.19,
    "dd52": -16.8,
+   "cmf": -0.004,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -3090,6 +3116,8 @@
    "wk30_phase": "3단계 천장",
    "wk30_slope": 0.49,
    "dd52": -8.1,
+   "cmf": -0.064,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -3155,6 +3183,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 0.86,
    "dd52": -13.6,
+   "cmf": 0.075,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -3220,6 +3250,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -9.74,
    "dd52": -63.1,
+   "cmf": -0.183,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -3285,6 +3317,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -1.15,
    "dd52": -33.2,
+   "cmf": -0.136,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -3350,6 +3384,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -5.84,
    "dd52": -51.2,
+   "cmf": -0.051,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -3415,6 +3451,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -2.08,
    "dd52": -28.0,
+   "cmf": 0.047,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -3480,6 +3518,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -3.52,
    "dd52": -29.9,
+   "cmf": -0.009,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -3545,6 +3585,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -1.21,
    "dd52": -58.8,
+   "cmf": -0.097,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -3610,6 +3652,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -2.82,
    "dd52": -28.1,
+   "cmf": -0.183,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -3675,6 +3719,8 @@
    "wk30_phase": "1단계 횡보",
    "wk30_slope": 0.44,
    "dd52": -31.7,
+   "cmf": -0.042,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -3740,6 +3786,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -13.23,
    "dd52": -77.7,
+   "cmf": -0.062,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -3805,6 +3853,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -11.93,
    "dd52": -64.4,
+   "cmf": -0.119,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -3870,6 +3920,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -1.61,
    "dd52": -19.6,
+   "cmf": 0.071,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -3935,6 +3987,8 @@
    "wk30_phase": "1단계 횡보",
    "wk30_slope": 0.61,
    "dd52": -17.8,
+   "cmf": -0.158,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -4000,6 +4054,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -9.07,
    "dd52": -70.7,
+   "cmf": 0.183,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -4065,6 +4121,8 @@
    "wk30_phase": "3단계 천장",
    "wk30_slope": -0.87,
    "dd52": -14.7,
+   "cmf": 0.044,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -4130,6 +4188,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -1.52,
    "dd52": -19.9,
+   "cmf": -0.139,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -4195,6 +4255,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -6.62,
    "dd52": -52.0,
+   "cmf": -0.02,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -4260,6 +4322,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -0.18,
    "dd52": -18.6,
+   "cmf": -0.004,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -4325,6 +4389,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -4.98,
    "dd52": -59.7,
+   "cmf": 0.139,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -4390,6 +4456,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -5.33,
    "dd52": -46.1,
+   "cmf": -0.062,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -4455,6 +4523,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -3.02,
    "dd52": -30.3,
+   "cmf": -0.083,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -4520,6 +4590,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -8.05,
    "dd52": -59.9,
+   "cmf": 0.209,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -4585,6 +4657,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -0.14,
    "dd52": -27.2,
+   "cmf": 0.215,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -4650,6 +4724,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 0.8,
    "dd52": -4.3,
+   "cmf": 0.09,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -4715,6 +4791,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 5.8,
    "dd52": -2.4,
+   "cmf": -0.038,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -4780,6 +4858,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -0.49,
    "dd52": -38.9,
+   "cmf": 0.148,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -4845,6 +4925,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 5.54,
    "dd52": 0.0,
+   "cmf": 0.116,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -4910,6 +4992,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 1.09,
    "dd52": -3.3,
+   "cmf": 0.134,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -4975,6 +5059,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 1.12,
    "dd52": -7.8,
+   "cmf": 0.104,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -5040,6 +5126,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 1.3,
    "dd52": -1.9,
+   "cmf": 0.181,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -5105,6 +5193,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 0.65,
    "dd52": -28.8,
+   "cmf": 0.022,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -5170,6 +5260,8 @@
    "wk30_phase": "3단계 천장",
    "wk30_slope": 0.16,
    "dd52": -27.5,
+   "cmf": 0.086,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -5235,6 +5327,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 2.44,
    "dd52": -9.3,
+   "cmf": -0.108,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -5300,6 +5394,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -2.23,
    "dd52": -42.5,
+   "cmf": 0.079,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -5365,6 +5461,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 5.84,
    "dd52": 0.0,
+   "cmf": 0.226,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -5430,6 +5528,8 @@
    "wk30_phase": "3단계 천장",
    "wk30_slope": -0.9,
    "dd52": -14.8,
+   "cmf": 0.032,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -5495,6 +5595,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 1.87,
    "dd52": -7.2,
+   "cmf": 0.095,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -5560,6 +5662,8 @@
    "wk30_phase": "데이터 부족",
    "wk30_slope": null,
    "dd52": -28.6,
+   "cmf": 0.129,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -5625,6 +5729,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 4.1,
    "dd52": -1.0,
+   "cmf": 0.043,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -5690,6 +5796,8 @@
    "wk30_phase": "1단계 횡보",
    "wk30_slope": -0.92,
    "dd52": -20.9,
+   "cmf": 0.101,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -5755,6 +5863,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -1.69,
    "dd52": -42.5,
+   "cmf": -0.151,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -5820,6 +5930,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 2.48,
    "dd52": -7.2,
+   "cmf": -0.03,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -5885,6 +5997,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -2.49,
    "dd52": -31.3,
+   "cmf": 0.173,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -5950,6 +6064,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -4.82,
    "dd52": -42.6,
+   "cmf": 0.188,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -6015,6 +6131,8 @@
    "wk30_phase": "3단계 천장",
    "wk30_slope": 0.07,
    "dd52": -26.0,
+   "cmf": 0.12,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -6080,6 +6198,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -3.13,
    "dd52": -28.7,
+   "cmf": 0.011,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -6145,6 +6265,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -17.66,
    "dd52": -81.3,
+   "cmf": 0.124,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -6210,6 +6332,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -2.26,
    "dd52": -31.3,
+   "cmf": 0.047,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -6275,6 +6399,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -6.66,
    "dd52": -59.2,
+   "cmf": 0.198,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -6340,6 +6466,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -9.32,
    "dd52": -52.9,
+   "cmf": 0.002,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -6405,6 +6533,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -4.67,
    "dd52": -54.5,
+   "cmf": 0.07,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -6470,6 +6600,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -6.48,
    "dd52": -59.4,
+   "cmf": 0.188,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -6535,6 +6667,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -3.95,
    "dd52": -42.2,
+   "cmf": 0.054,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -6600,6 +6734,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -7.87,
    "dd52": -50.3,
+   "cmf": 0.077,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -6665,6 +6801,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -8.1,
    "dd52": -54.3,
+   "cmf": 0.061,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -6730,6 +6868,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -13.58,
    "dd52": -71.8,
+   "cmf": -0.133,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -6795,6 +6935,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -9.04,
    "dd52": -58.3,
+   "cmf": -0.0,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -6860,6 +7002,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -10.45,
    "dd52": -61.3,
+   "cmf": -0.045,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -6925,6 +7069,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -4.83,
    "dd52": -48.0,
+   "cmf": 0.119,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -6990,6 +7136,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -2.23,
    "dd52": -29.7,
+   "cmf": -0.046,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -7055,6 +7203,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 3.49,
    "dd52": -2.8,
+   "cmf": 0.031,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -7120,6 +7270,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 4.24,
    "dd52": -2.6,
+   "cmf": 0.018,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -7185,6 +7337,8 @@
    "wk30_phase": "3단계 천장",
    "wk30_slope": -1.39,
    "dd52": -28.6,
+   "cmf": 0.076,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -7250,6 +7404,8 @@
    "wk30_phase": "3단계 천장",
    "wk30_slope": -0.48,
    "dd52": -18.2,
+   "cmf": 0.167,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -7315,6 +7471,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 1.66,
    "dd52": 0.0,
+   "cmf": 0.201,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -7380,6 +7538,8 @@
    "wk30_phase": "3단계 천장",
    "wk30_slope": 0.32,
    "dd52": -13.3,
+   "cmf": -0.087,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -7445,6 +7605,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 2.2,
    "dd52": -6.3,
+   "cmf": 0.242,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -7510,6 +7672,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 4.18,
    "dd52": -1.3,
+   "cmf": 0.015,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -7575,6 +7739,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 0.65,
    "dd52": -23.5,
+   "cmf": 0.171,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -7640,6 +7806,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 9.03,
    "dd52": 0.0,
+   "cmf": 0.016,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -7705,6 +7873,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 5.57,
    "dd52": -0.7,
+   "cmf": 0.092,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -7770,6 +7940,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 10.87,
    "dd52": 0.0,
+   "cmf": -0.001,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -7828,6 +8000,8 @@
    "listed_days": 28,
    "new_listing_note": "상장 초기 28거래일 · 데이터 누적 후 지표 산출",
    "ret20": 38.5,
+   "cmf": 0.337,
+   "cmf_ok": true,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "데이터 부족",
@@ -7903,6 +8077,8 @@
    "wk30_phase": "1단계 횡보",
    "wk30_slope": 0.45,
    "dd52": -17.0,
+   "cmf": -0.176,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -7968,6 +8144,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -4.24,
    "dd52": -45.3,
+   "cmf": 0.18,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -8033,6 +8211,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -4.51,
    "dd52": -50.1,
+   "cmf": 0.252,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -8098,6 +8278,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -5.37,
    "dd52": -46.0,
+   "cmf": -0.149,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -8163,6 +8345,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -5.25,
    "dd52": -49.0,
+   "cmf": -0.133,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -8228,6 +8412,8 @@
    "wk30_phase": "1단계 횡보",
    "wk30_slope": -0.46,
    "dd52": -26.5,
+   "cmf": -0.138,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -8293,6 +8479,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -7.4,
    "dd52": -61.5,
+   "cmf": -0.24,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -8358,6 +8546,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -7.8,
    "dd52": -60.9,
+   "cmf": -0.118,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -8423,6 +8613,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -6.89,
    "dd52": -65.3,
+   "cmf": -0.254,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -8488,6 +8680,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -3.94,
    "dd52": -33.5,
+   "cmf": -0.059,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -8553,6 +8747,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -4.6,
    "dd52": -52.3,
+   "cmf": -0.073,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -8618,6 +8814,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -0.59,
    "dd52": -17.3,
+   "cmf": 0.068,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -8683,6 +8881,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 2.59,
    "dd52": -0.6,
+   "cmf": 0.279,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -8748,6 +8948,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -4.02,
    "dd52": -50.5,
+   "cmf": -0.018,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -8813,6 +9015,8 @@
    "wk30_phase": "3단계 천장",
    "wk30_slope": 0.29,
    "dd52": -21.3,
+   "cmf": 0.135,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -8878,6 +9082,8 @@
    "wk30_phase": "3단계 천장",
    "wk30_slope": -0.32,
    "dd52": -27.9,
+   "cmf": -0.104,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -8943,6 +9149,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 4.74,
    "dd52": -23.0,
+   "cmf": -0.024,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -9008,6 +9216,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 1.35,
    "dd52": -19.0,
+   "cmf": 0.282,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -9073,6 +9283,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -1.83,
    "dd52": -18.2,
+   "cmf": 0.071,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -9138,6 +9350,8 @@
    "wk30_phase": "3단계 천장",
    "wk30_slope": -4.03,
    "dd52": -36.9,
+   "cmf": -0.121,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -9203,6 +9417,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -10.92,
    "dd52": -70.3,
+   "cmf": 0.092,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -9268,6 +9484,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -7.07,
    "dd52": -51.4,
+   "cmf": -0.196,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -9333,6 +9551,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -6.09,
    "dd52": -50.8,
+   "cmf": 0.087,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -9398,6 +9618,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -5.89,
    "dd52": -51.1,
+   "cmf": -0.132,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -9463,6 +9685,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -4.78,
    "dd52": -59.9,
+   "cmf": 0.03,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -9528,6 +9752,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -4.38,
    "dd52": -40.5,
+   "cmf": 0.103,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -9593,6 +9819,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -1.93,
    "dd52": -31.8,
+   "cmf": -0.162,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -9658,6 +9886,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -8.51,
    "dd52": -60.4,
+   "cmf": 0.068,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -9723,6 +9953,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -8.16,
    "dd52": -59.9,
+   "cmf": -0.072,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -9788,6 +10020,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -9.05,
    "dd52": -62.9,
+   "cmf": -0.088,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -9853,6 +10087,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -9.51,
    "dd52": -59.5,
+   "cmf": 0.034,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -9918,6 +10154,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -3.77,
    "dd52": -34.8,
+   "cmf": -0.163,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -9983,6 +10221,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -11.68,
    "dd52": -62.3,
+   "cmf": 0.076,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -10048,6 +10288,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -6.72,
    "dd52": -54.5,
+   "cmf": -0.109,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -10113,6 +10355,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 1.57,
    "dd52": -9.7,
+   "cmf": -0.171,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -10178,6 +10422,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 2.16,
    "dd52": -13.6,
+   "cmf": 0.092,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -10243,6 +10489,8 @@
    "wk30_phase": "3단계 천장",
    "wk30_slope": -6.74,
    "dd52": -39.8,
+   "cmf": 0.174,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -10308,6 +10556,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 3.06,
    "dd52": -17.7,
+   "cmf": 0.074,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -10373,6 +10623,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 4.97,
    "dd52": -5.7,
+   "cmf": -0.097,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -10438,6 +10690,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 3.0,
    "dd52": -1.8,
+   "cmf": 0.223,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -10503,6 +10757,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 9.18,
    "dd52": -7.0,
+   "cmf": 0.117,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -10568,6 +10824,8 @@
    "wk30_phase": "3단계 천장",
    "wk30_slope": -4.75,
    "dd52": -50.0,
+   "cmf": 0.069,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -10633,6 +10891,8 @@
    "wk30_phase": "1단계 횡보",
    "wk30_slope": -0.93,
    "dd52": -28.2,
+   "cmf": -0.199,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -10698,6 +10958,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -16.81,
    "dd52": -76.8,
+   "cmf": 0.028,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -10763,6 +11025,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -7.81,
    "dd52": -49.5,
+   "cmf": 0.081,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -10828,6 +11092,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -6.96,
    "dd52": -51.5,
+   "cmf": 0.097,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -10893,6 +11159,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -0.23,
    "dd52": -6.3,
+   "cmf": 0.167,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -10958,6 +11226,8 @@
    "wk30_phase": "1단계 횡보",
    "wk30_slope": 0.76,
    "dd52": -6.4,
+   "cmf": -0.097,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -11023,6 +11293,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -0.87,
    "dd52": -11.8,
+   "cmf": 0.095,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -11088,6 +11360,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -1.03,
    "dd52": -17.2,
+   "cmf": 0.189,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -11153,6 +11427,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 0.9,
    "dd52": -10.5,
+   "cmf": -0.07,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -11218,6 +11494,8 @@
    "wk30_phase": "데이터 부족",
    "wk30_slope": null,
    "dd52": -42.6,
+   "cmf": 0.449,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -11283,6 +11561,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -3.8,
    "dd52": -31.9,
+   "cmf": 0.047,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -11348,6 +11628,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -3.21,
    "dd52": -27.6,
+   "cmf": 0.031,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -11413,6 +11695,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -0.27,
    "dd52": -8.1,
+   "cmf": -0.067,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -11478,6 +11762,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -2.59,
    "dd52": -25.3,
+   "cmf": 0.048,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -11543,6 +11829,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -0.32,
    "dd52": -10.2,
+   "cmf": 0.111,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -11608,6 +11896,8 @@
    "wk30_phase": "1단계 횡보",
    "wk30_slope": -0.46,
    "dd52": -9.9,
+   "cmf": -0.074,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -11673,6 +11963,8 @@
    "wk30_phase": "2단계 상승",
    "wk30_slope": 0.67,
    "dd52": -4.9,
+   "cmf": -0.142,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -11738,6 +12030,8 @@
    "wk30_phase": "1단계 횡보",
    "wk30_slope": -0.22,
    "dd52": -19.5,
+   "cmf": 0.122,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -11803,6 +12097,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -2.98,
    "dd52": -30.0,
+   "cmf": 0.259,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -11868,6 +12164,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -4.87,
    "dd52": -53.3,
+   "cmf": 0.212,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -11933,6 +12231,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -8.32,
    "dd52": -52.5,
+   "cmf": -0.073,
+   "cmf_ok": false,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -11998,6 +12298,8 @@
    "wk30_phase": "데이터 부족",
    "wk30_slope": null,
    "dd52": -85.3,
+   "cmf": 0.18,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -12063,6 +12365,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -3.45,
    "dd52": -34.6,
+   "cmf": 0.169,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -12128,6 +12432,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -3.51,
    "dd52": -36.9,
+   "cmf": 0.134,
+   "cmf_ok": true,
    "rsi_ref": 40,
    "calc": {
     "RSI": {
@@ -12193,6 +12499,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -1.38,
    "dd52": -21.3,
+   "cmf": 0.024,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -12258,6 +12566,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -5.73,
    "dd52": -42.2,
+   "cmf": -0.253,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -12323,6 +12633,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -9.12,
    "dd52": -55.7,
+   "cmf": -0.21,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -12388,6 +12700,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -6.99,
    "dd52": -47.3,
+   "cmf": -0.071,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -12453,6 +12767,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -5.5,
    "dd52": -35.5,
+   "cmf": -0.019,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -12518,6 +12834,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -10.06,
    "dd52": -58.3,
+   "cmf": -0.006,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -12583,6 +12901,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -7.32,
    "dd52": -50.2,
+   "cmf": -0.32,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -12648,6 +12968,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -2.25,
    "dd52": -29.8,
+   "cmf": -0.271,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -12713,6 +13035,8 @@
    "wk30_phase": "3단계 천장",
    "wk30_slope": -4.86,
    "dd52": -38.4,
+   "cmf": -0.003,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -12778,6 +13102,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -9.41,
    "dd52": -51.3,
+   "cmf": 0.049,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -12843,6 +13169,8 @@
    "wk30_phase": "3단계 천장",
    "wk30_slope": -0.61,
    "dd52": -16.3,
+   "cmf": 0.134,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -12908,6 +13236,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -7.79,
    "dd52": -54.1,
+   "cmf": -0.028,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -12973,6 +13303,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -5.96,
    "dd52": -40.3,
+   "cmf": 0.042,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -13038,6 +13370,8 @@
    "wk30_phase": "1단계 횡보",
    "wk30_slope": -0.91,
    "dd52": -17.1,
+   "cmf": -0.005,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -13103,6 +13437,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -4.06,
    "dd52": -43.7,
+   "cmf": -0.152,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -13168,6 +13504,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -5.54,
    "dd52": -40.1,
+   "cmf": -0.059,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -13233,6 +13571,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -6.5,
    "dd52": -56.3,
+   "cmf": -0.179,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -13298,6 +13638,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -5.38,
    "dd52": -41.2,
+   "cmf": -0.09,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -13363,6 +13705,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -8.66,
    "dd52": -53.8,
+   "cmf": -0.01,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -13428,6 +13772,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -7.45,
    "dd52": -55.0,
+   "cmf": 0.13,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -13468,10 +13814,10 @@
    "ticker": "STX",
    "name": "스택스",
    "board": "빗썸",
-   "close": 247.0,
+   "close": 248.0,
    "prev_close": 239.0,
    "price_dec": 8,
-   "change_pct": 3.35,
+   "change_pct": 3.77,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -13482,7 +13828,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -6.8,
+   "ret20": -6.4,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
@@ -13491,27 +13837,29 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "20주선 상승 전환",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -3.27,
-   "dd52": -57.1,
+   "wk30_slope": -3.26,
+   "dd52": -56.9,
+   "cmf": -0.015,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 42.1,
-     "text": "RSI 42.1 · 10일 최저 35.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 42.5,
+     "text": "RSI 42.5 · 10일 최저 35.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 25,
      "max": 25,
-     "value": -6.8,
-     "text": "20일 주가 -6.8% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
+     "value": -6.4,
+     "text": "20일 주가 -6.4% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -18.201371,
-     "text": "MACD -18.2 / 시그널 -21.56 · 골든크로스 없음"
+     "value": -18.121599,
+     "text": "MACD -18.12 / 시그널 -21.55 · 골든크로스 없음"
     },
     "주봉": {
      "score": 10,
@@ -13533,10 +13881,10 @@
    "ticker": "CRO",
    "name": "크로노스",
    "board": "빗썸",
-   "close": 43.12,
+   "close": 42.92,
    "prev_close": 42.16,
    "price_dec": 8,
-   "change_pct": 2.28,
+   "change_pct": 1.8,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -13547,7 +13895,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -5.8,
+   "ret20": -6.2,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
@@ -13556,27 +13904,29 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -9.46,
-   "dd52": -63.5,
+   "wk30_slope": -9.47,
+   "dd52": -63.6,
+   "cmf": -0.295,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 41.0,
-     "text": "RSI 41.0 · 10일 최저 35.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 40.2,
+     "text": "RSI 40.2 · 10일 최저 35.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 25,
      "max": 25,
-     "value": -5.8,
-     "text": "20일 주가 -5.8% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
+     "value": -6.2,
+     "text": "20일 주가 -6.2% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -2.133918,
-     "text": "MACD -2.13 / 시그널 -2.36 · 골든크로스 없음"
+     "value": -2.149872,
+     "text": "MACD -2.15 / 시그널 -2.36 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -13598,10 +13948,10 @@
    "ticker": "POL",
    "name": "폴리곤에코시스템토큰",
    "board": "빗썸",
-   "close": 77.43,
+   "close": 77.45,
    "prev_close": 75.66,
    "price_dec": 8,
-   "change_pct": 2.34,
+   "change_pct": 2.37,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -13612,7 +13962,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -7.3,
+   "ret20": -7.2,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
@@ -13623,24 +13973,26 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -5.64,
    "dd52": -52.8,
+   "cmf": -0.052,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 40.2,
-     "text": "RSI 40.2 · 10일 최저 25.7(30 미만) → 현재 40.2, 기준선 재돌파 · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 40.3,
+     "text": "RSI 40.3 · 10일 최저 25.7(30 미만) → 현재 40.3, 기준선 재돌파 · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -7.3,
-     "text": "20일 주가 -7.3% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+     "value": -7.2,
+     "text": "20일 주가 -7.2% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -4.483354,
+     "value": -4.481759,
      "text": "MACD -4.48 / 시그널 -5.36 · 골든크로스 없음"
     },
     "주봉": {
@@ -13663,10 +14015,10 @@
    "ticker": "ALGO",
    "name": "알고랜드",
    "board": "빗썸",
-   "close": 163.0,
+   "close": 161.0,
    "prev_close": 161.0,
    "price_dec": 8,
-   "change_pct": 1.24,
+   "change_pct": 0.0,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -13677,7 +14029,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 22.6,
+   "ret20": 21.1,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -13686,27 +14038,29 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "20주선 상승 전환",
    "wk30_phase": "3단계 천장",
-   "wk30_slope": -2.09,
-   "dd52": -15.5,
+   "wk30_slope": -2.13,
+   "dd52": -16.6,
+   "cmf": -0.126,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 65.4,
-     "text": "RSI 65.4 · 10일 최저 52.8 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 64.5,
+     "text": "RSI 64.5 · 10일 최저 52.8 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 22.6,
-     "text": "20일 주가 +22.6% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 21.1,
+     "text": "20일 주가 +21.1% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": 6.720334,
-     "text": "MACD +6.72 / 시그널 +5.13 · 골든크로스 없음"
+     "value": 6.56079,
+     "text": "MACD +6.56 / 시그널 +5.1 · 골든크로스 없음"
     },
     "주봉": {
      "score": 10,
@@ -13728,10 +14082,10 @@
    "ticker": "ARB",
    "name": "아비트럼",
    "board": "빗썸",
-   "close": 134.0,
+   "close": 135.0,
    "prev_close": 130.0,
    "price_dec": 8,
-   "change_pct": 3.08,
+   "change_pct": 3.85,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -13742,7 +14096,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 3.9,
+   "ret20": 4.7,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
@@ -13751,27 +14105,29 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "20주선 상승 전환",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -0.98,
-   "dd52": -57.3,
+   "wk30_slope": -0.96,
+   "dd52": -57.0,
+   "cmf": -0.043,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 43.3,
-     "text": "RSI 43.3 · 10일 최저 39.9 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 44.0,
+     "text": "RSI 44.0 · 10일 최저 39.9 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 3.9,
-     "text": "20일 주가 +3.9% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 4.7,
+     "text": "20일 주가 +4.7% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -5.510127,
-     "text": "MACD -5.51 / 시그널 -5.65 · 골든크로스 없음"
+     "value": -5.430355,
+     "text": "MACD -5.43 / 시그널 -5.64 · 골든크로스 없음"
     },
     "주봉": {
      "score": 10,
@@ -13793,10 +14149,10 @@
    "ticker": "A",
    "name": "볼타",
    "board": "빗썸",
-   "close": 75.47,
+   "close": 75.52,
    "prev_close": 74.13,
    "price_dec": 8,
-   "change_pct": 1.81,
+   "change_pct": 1.88,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -13807,7 +14163,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 4.9,
+   "ret20": 5.0,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -13818,24 +14174,26 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -4.68,
    "dd52": -49.7,
+   "cmf": -0.086,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 47.6,
-     "text": "RSI 47.6 · 10일 최저 39.1 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 47.7,
+     "text": "RSI 47.7 · 10일 최저 39.1 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 4.9,
-     "text": "20일 주가 +4.9% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 5.0,
+     "text": "20일 주가 +5.0% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -1.892999,
+     "value": -1.88901,
      "text": "MACD -1.89 / 시그널 -2.51 · 골든크로스 없음"
     },
     "주봉": {
@@ -13858,10 +14216,10 @@
    "ticker": "ADA",
    "name": "에이다",
    "board": "빗썸",
-   "close": 173.0,
+   "close": 175.0,
    "prev_close": 170.0,
    "price_dec": 8,
-   "change_pct": 1.76,
+   "change_pct": 2.94,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -13872,7 +14230,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 4.2,
+   "ret20": 5.4,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -13881,27 +14239,29 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -7.83,
-   "dd52": -58.0,
+   "wk30_slope": -7.81,
+   "dd52": -57.5,
+   "cmf": -0.055,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 46.5,
-     "text": "RSI 46.5 · 10일 최저 39.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 48.3,
+     "text": "RSI 48.3 · 10일 최저 39.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 4.2,
-     "text": "20일 주가 +4.2% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 5.4,
+     "text": "20일 주가 +5.4% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -5.028234,
-     "text": "MACD -5.03 / 시그널 -6.51 · 골든크로스 없음"
+     "value": -4.86869,
+     "text": "MACD -4.87 / 시그널 -6.47 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -13923,10 +14283,10 @@
    "ticker": "AVAX",
    "name": "아발란체",
    "board": "빗썸",
-   "close": 7720.0,
+   "close": 7700.0,
    "prev_close": 7590.0,
    "price_dec": 8,
-   "change_pct": 1.71,
+   "change_pct": 1.45,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -13937,7 +14297,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 2.8,
+   "ret20": 2.5,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
@@ -13946,27 +14306,29 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -5.9,
-   "dd52": -50.6,
+   "wk30_slope": -5.91,
+   "dd52": -50.7,
+   "cmf": -0.126,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 44.4,
-     "text": "RSI 44.4 · 10일 최저 39.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 44.0,
+     "text": "RSI 44.0 · 10일 최저 39.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 2.8,
-     "text": "20일 주가 +2.8% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 2.5,
+     "text": "20일 주가 +2.5% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -241.222342,
-     "text": "MACD -241.22 / 시그널 -285.94 · 골든크로스 없음"
+     "value": -242.817784,
+     "text": "MACD -242.82 / 시그널 -286.26 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -13988,10 +14350,10 @@
    "ticker": "DOGE",
    "name": "도지코인",
    "board": "빗썸",
-   "close": 64.17,
+   "close": 64.63,
    "prev_close": 63.04,
    "price_dec": 8,
-   "change_pct": 1.79,
+   "change_pct": 2.52,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -14002,7 +14364,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 2.6,
+   "ret20": 3.4,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
@@ -14011,27 +14373,29 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -9.86,
-   "dd52": -62.5,
+   "wk30_slope": -9.85,
+   "dd52": -62.2,
+   "cmf": -0.113,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 43.5,
-     "text": "RSI 43.5 · 10일 최저 39.4 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 44.5,
+     "text": "RSI 44.5 · 10일 최저 39.4 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 2.6,
-     "text": "20일 주가 +2.6% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 3.4,
+     "text": "20일 주가 +3.4% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -2.167488,
-     "text": "MACD -2.17 / 시그널 -2.65 · 골든크로스 없음"
+     "value": -2.130793,
+     "text": "MACD -2.13 / 시그널 -2.65 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -14053,10 +14417,10 @@
    "ticker": "DOT",
    "name": "폴카닷",
    "board": "빗썸",
-   "close": 739.0,
+   "close": 741.0,
    "prev_close": 724.0,
    "price_dec": 8,
-   "change_pct": 2.07,
+   "change_pct": 2.35,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -14067,7 +14431,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 0.1,
+   "ret20": 0.4,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
@@ -14077,26 +14441,28 @@
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
    "wk30_slope": -9.94,
-   "dd52": -63.5,
+   "dd52": -63.4,
+   "cmf": -0.013,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 44.5,
-     "text": "RSI 44.5 · 10일 최저 36.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 44.8,
+     "text": "RSI 44.8 · 10일 최저 36.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 0.1,
-     "text": "20일 주가 +0.1% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 0.4,
+     "text": "20일 주가 +0.4% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -33.363042,
-     "text": "MACD -33.36 / 시그널 -39.6 · 골든크로스 없음"
+     "value": -33.203498,
+     "text": "MACD -33.2 / 시그널 -39.57 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -14118,10 +14484,10 @@
    "ticker": "HBAR",
    "name": "헤데라",
    "board": "빗썸",
-   "close": 61.94,
+   "close": 62.1,
    "prev_close": 61.26,
    "price_dec": 8,
-   "change_pct": 1.11,
+   "change_pct": 1.37,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -14132,7 +14498,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -1.1,
+   "ret20": -0.9,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
@@ -14141,27 +14507,29 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -8.6,
-   "dd52": -61.5,
+   "wk30_slope": -8.59,
+   "dd52": -61.4,
+   "cmf": -0.106,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 42.2,
-     "text": "RSI 42.2 · 10일 최저 35.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 42.7,
+     "text": "RSI 42.7 · 10일 최저 35.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -1.1,
-     "text": "20일 주가 -1.1% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+     "value": -0.9,
+     "text": "20일 주가 -0.9% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -2.138287,
-     "text": "MACD -2.14 / 시그널 -2.6 · 골든크로스 없음"
+     "value": -2.125523,
+     "text": "MACD -2.13 / 시그널 -2.6 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -14208,6 +14576,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -2.89,
    "dd52": -48.4,
+   "cmf": 0.032,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -14248,10 +14618,10 @@
    "ticker": "NEO",
    "name": "네오",
    "board": "빗썸",
-   "close": 1797.0,
+   "close": 1799.0,
    "prev_close": 1825.0,
    "price_dec": 8,
-   "change_pct": -1.53,
+   "change_pct": -1.42,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -14262,7 +14632,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -1.2,
+   "ret20": -1.0,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
@@ -14273,25 +14643,27 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -9.41,
    "dd52": -62.5,
+   "cmf": -0.149,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 41.7,
-     "text": "RSI 41.7 · 10일 최저 40.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 41.8,
+     "text": "RSI 41.8 · 10일 최저 40.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -1.2,
-     "text": "20일 주가 -1.2% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+     "value": -1.0,
+     "text": "20일 주가 -1.0% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -40.686812,
-     "text": "MACD -40.69 / 시그널 -51.1 · 골든크로스 없음"
+     "value": -40.527268,
+     "text": "MACD -40.53 / 시그널 -51.07 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -14303,7 +14675,7 @@
      "score": 30,
      "max": 30,
      "value": null,
-     "text": "저점 1,783 (10일 전) → 1,797 (0일 전) 차 +0.8% · 사이 반등 고점 1,928(+7.3%) · 간격 10일"
+     "text": "저점 1,783 (10일 전) → 1,799 (0일 전) 차 +0.9% · 사이 반등 고점 1,928(+7.2%) · 간격 10일"
     }
    }
   },
@@ -14338,6 +14710,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -7.31,
    "dd52": -56.7,
+   "cmf": 0.367,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -14378,10 +14752,10 @@
    "ticker": "SOL",
    "name": "솔라나",
    "board": "빗썸",
-   "close": 82450.0,
+   "close": 82200.0,
    "prev_close": 81300.0,
    "price_dec": 8,
-   "change_pct": 1.41,
+   "change_pct": 1.11,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -14392,7 +14766,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 8.3,
+   "ret20": 7.9,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -14401,27 +14775,29 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -4.16,
-   "dd52": -50.2,
+   "wk30_slope": -4.17,
+   "dd52": -50.3,
+   "cmf": 0.078,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 48.6,
-     "text": "RSI 48.6 · 10일 최저 40.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 48.1,
+     "text": "RSI 48.1 · 10일 최저 40.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 8.3,
-     "text": "20일 주가 +8.3% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 7.9,
+     "text": "20일 주가 +7.9% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -2038.580253,
-     "text": "MACD -2,039 / 시그널 -3,257 · 골든크로스 없음"
+     "value": -2058.523273,
+     "text": "MACD -2,059 / 시그널 -3,261 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -14443,10 +14819,10 @@
    "ticker": "SUI",
    "name": "수이",
    "board": "빗썸",
-   "close": 766.0,
+   "close": 773.0,
    "prev_close": 754.0,
    "price_dec": 8,
-   "change_pct": 1.59,
+   "change_pct": 2.52,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -14457,36 +14833,38 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 0.1,
+   "ret20": 1.0,
    "cap1": 40.0,
    "cap2": 45.0,
-   "cap_state": "2차 이내",
+   "cap_state": "상한 초과",
    "block": "20일 주가 상승(눌림 아님)",
    "obv_state": "눌림 아님",
    "db_state": "쌍바닥 성립",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -7.02,
-   "dd52": -58.9,
+   "wk30_slope": -7.0,
+   "dd52": -58.6,
+   "cmf": -0.057,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 44.4,
-     "text": "RSI 44.4 · 10일 최저 39.4 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 45.7,
+     "text": "RSI 45.7 · 10일 최저 39.4 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 0.1,
-     "text": "20일 주가 +0.1% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 1.0,
+     "text": "20일 주가 +1.0% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -28.16949,
-     "text": "MACD -28.17 / 시그널 -34.44 · 골든크로스 없음"
+     "value": -27.611086,
+     "text": "MACD -27.61 / 시그널 -34.33 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -14508,10 +14886,10 @@
    "ticker": "XLM",
    "name": "스텔라루멘",
    "board": "빗썸",
-   "close": 148.0,
+   "close": 149.0,
    "prev_close": 148.0,
    "price_dec": 8,
-   "change_pct": 0.0,
+   "change_pct": 0.68,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -14522,7 +14900,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -8.6,
+   "ret20": -8.0,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "1차 이내",
@@ -14531,27 +14909,29 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -6.6,
-   "dd52": -60.5,
+   "wk30_slope": -6.59,
+   "dd52": -60.3,
+   "cmf": -0.2,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 37.3,
-     "text": "RSI 37.3 · 10일 최저 37.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (1차 이내)"
+     "value": 38.6,
+     "text": "RSI 38.6 · 10일 최저 37.3 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (1차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -8.6,
-     "text": "20일 주가 -8.6% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+     "value": -8.0,
+     "text": "20일 주가 -8.0% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -5.563674,
-     "text": "MACD -5.56 / 시그널 -5.44 · 골든크로스 없음"
+     "value": -5.483901,
+     "text": "MACD -5.48 / 시그널 -5.43 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -14563,7 +14943,7 @@
      "score": 30,
      "max": 30,
      "value": null,
-     "text": "저점 150 (10일 전) → 148 (0일 전) 차 +1.3% · 사이 반등 고점 161(+7.3%) · 간격 10일"
+     "text": "저점 150 (10일 전) → 148 (1일 전) 차 +1.3% · 사이 반등 고점 161(+7.3%) · 간격 9일"
     }
    }
   },
@@ -14598,6 +14978,8 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -6.98,
    "dd52": -52.5,
+   "cmf": -0.104,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
@@ -14638,10 +15020,10 @@
    "ticker": "BTC",
    "name": "비트코인",
    "board": "빗썸",
-   "close": 68416000.0,
+   "close": 68766000.0,
    "prev_close": 65978000.0,
    "price_dec": 8,
-   "change_pct": 3.7,
+   "change_pct": 4.23,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -14652,7 +15034,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 10.2,
+   "ret20": 10.8,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -14661,27 +15043,29 @@
    "db_state": "쌍바닥 없음",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -5.68,
-   "dd52": -43.2,
+   "wk30_slope": -5.67,
+   "dd52": -42.9,
+   "cmf": 0.024,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 52.2,
-     "text": "RSI 52.2 · 10일 최저 37.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 52.9,
+     "text": "RSI 52.9 · 10일 최저 37.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 10.2,
-     "text": "20일 주가 +10.2% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 10.8,
+     "text": "20일 주가 +10.8% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -1582600.73787,
-     "text": "MACD -1,582,601 / 시그널 -2,924,707 · 골든크로스 없음"
+     "value": -1554680.50995,
+     "text": "MACD -1,554,681 / 시그널 -2,919,123 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -14703,10 +15087,10 @@
    "ticker": "ETH",
    "name": "이더리움",
    "board": "빗썸",
-   "close": 2208000.0,
+   "close": 2210000.0,
    "prev_close": 2133000.0,
    "price_dec": 8,
-   "change_pct": 3.52,
+   "change_pct": 3.61,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -14717,7 +15101,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 14.9,
+   "ret20": 15.0,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -14727,26 +15111,28 @@
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
    "wk30_slope": -3.89,
-   "dd52": -40.3,
+   "dd52": -40.2,
+   "cmf": -0.052,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 56.9,
-     "text": "RSI 56.9 · 10일 최저 43.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 57.0,
+     "text": "RSI 57.0 · 10일 최저 43.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 14.9,
-     "text": "20일 주가 +14.9% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 15.0,
+     "text": "20일 주가 +15.0% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -6827.541506,
-     "text": "MACD -6,828 / 시그널 -39,880 · 골든크로스 없음"
+     "value": -6667.997346,
+     "text": "MACD -6,668 / 시그널 -39,848 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -14768,10 +15154,10 @@
    "ticker": "TRX",
    "name": "트론",
    "board": "빗썸",
-   "close": 386.0,
+   "close": 385.0,
    "prev_close": 385.0,
    "price_dec": 8,
-   "change_pct": 0.26,
+   "change_pct": 0.0,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -14782,7 +15168,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 5.8,
+   "ret20": 5.5,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -14791,27 +15177,29 @@
    "db_state": "쌍바닥 없음",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -4.06,
-   "dd52": -30.6,
+   "wk30_slope": -4.07,
+   "dd52": -30.8,
+   "cmf": 0.214,
+   "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 51.1,
-     "text": "RSI 51.1 · 10일 최저 43.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 49.9,
+     "text": "RSI 49.9 · 10일 최저 43.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 5.8,
-     "text": "20일 주가 +5.8% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 5.5,
+     "text": "20일 주가 +5.5% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -0.842298,
-     "text": "MACD -0.842 / 시그널 -2.62 · 골든크로스 없음"
+     "value": -0.92207,
+     "text": "MACD -0.922 / 시그널 -2.63 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -14833,10 +15221,10 @@
    "ticker": "USDT",
    "name": "테더",
    "board": "빗썸",
-   "close": 1343.0,
+   "close": 1342.0,
    "prev_close": 1345.0,
    "price_dec": 8,
-   "change_pct": -0.15,
+   "change_pct": -0.22,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -14847,7 +15235,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -1.1,
+   "ret20": -1.2,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
@@ -14857,26 +15245,28 @@
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
    "wk30_slope": -1.37,
-   "dd52": -12.0,
+   "dd52": -12.1,
+   "cmf": -0.031,
+   "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 41.8,
-     "text": "RSI 41.8 · 10일 최저 41.8 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 41.1,
+     "text": "RSI 41.1 · 10일 최저 41.1 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -1.1,
-     "text": "20일 주가 -1.1% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+     "value": -1.2,
+     "text": "20일 주가 -1.2% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -3.096481,
-     "text": "MACD -3.1 / 시그널 -2.02 · 골든크로스 없음"
+     "value": -3.176253,
+     "text": "MACD -3.18 / 시그널 -2.04 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
