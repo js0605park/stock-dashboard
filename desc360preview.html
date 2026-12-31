@@ -11,8 +11,9 @@ var fr=document.getElementById('fr');
 fr.src='./index.html'+(k?'#'+encodeURIComponent(k):'');
 fr.addEventListener('load',function(){
   try{
-    if(p.get('t')==='dark' && fr.contentWindow.localStorage.getItem('tt-theme')!=='dark'){
-      fr.contentWindow.localStorage.setItem('tt-theme','dark');
+    var want=p.get('t');
+    if(want && fr.contentWindow.localStorage.getItem('tt-theme')!==want){
+      fr.contentWindow.localStorage.setItem('tt-theme',want);
       fr.contentWindow.location.reload();
     }
   }catch(e){}
