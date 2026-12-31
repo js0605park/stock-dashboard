@@ -1,22 +1,18 @@
 {
- "generated_at": "2026-12-31T15:41:37+09:00",
- "generated_at_label": "2026-12-31 15:41 KST",
+ "generated_at": "2026-12-31T17:35:41+09:00",
+ "generated_at_label": "2026-12-31 17:35 KST",
  "source": "Yahoo Finance 일별/주별 시세 (장마감 종가 기준) · 빗썸 캔들(코인, 24시간) · CNN Fear & Greed · 밸류에이션 PER·포워드 PER·PBR·PEG: Yahoo Finance(미장) / 네이버 금융(국장)",
  "criteria": "[v4.1] RSI 25 · OBV 25(보조 15) · 쌍바닥 30 · MACD 10 · 주봉 10 = 100점 · 전제 20일 수익률 ≤0% + RSI·OBV · 전 시장 RSI 상한 1차 ≤40 / 2차 ≤45 · 1차는 30주선 4단계 하락 차단, 2차는 총점 ≥70(배지 유지) · 찐바닥 특보: VIX ≥25 & RSI <30(테마주 5종목 제외) · CMF+ 보조 배지: CMF(20) > 0.05 (점수 미반영)",
  "sentiment": {
   "vix": {
    "key": "vix",
    "name": "VIX",
-   "value": 16.82,
-   "change_pct": 8.17,
+   "value": 17.65,
+   "change_pct": 4.93,
    "state": "변동성 보통",
-   "as_of": "12/30 (수)",
+   "as_of": "12/31 (목)",
    "url": "https://finance.yahoo.com/quote/%5EVIX",
    "series": [
-    [
-     "2025-12-30",
-     14.33
-    ],
     [
      "2025-12-31",
      14.95
@@ -1032,11 +1028,15 @@
     [
      "2026-12-30",
      16.82
+    ],
+    [
+     "2026-12-31",
+     17.65
     ]
    ],
    "gt25_days": 25,
    "gt25_events": 10,
-   "pct_rank": 39
+   "pct_rank": 52
   },
   "fng": {
    "key": "fng",
@@ -2198,8 +2198,8 @@
    "as_of_iso": "2026-12-31",
    "indices": [],
    "summary": [
-    "비트코인 68,632,000원 +4.02% · 이더리움 2,213,000원 +3.75% — 코인 전반 상승",
-    "관심 코인 22개 중 상승 17 / 하락 3 / 보합 2, 상승 주도 스택스 +4.6%, 비트코인 +4.0%",
+    "비트코인 68,563,000원 +3.92% · 이더리움 2,200,000원 +3.14% — 코인 전반 상승",
+    "관심 코인 22개 중 상승 17 / 하락 4 / 보합 1, 상승 주도 스택스 +4.6%, 비트코인 +3.9%",
     "빗썸 원화 마켓 22개 · 국장 규칙 (RSI<30 · 상한 40/45 · KRW) · 24시간 거래(당일 진행 봉 포함)"
    ]
   }
@@ -2239,7 +2239,7 @@
     "block": "20일 주가 상승(눌림 아님)",
     "rsi": 44.2,
     "ret20": 0.6,
-    "cmf": -0.11,
+    "cmf": -0.103,
     "cmf_ok": false,
     "per": null,
     "per_fwd": null,
@@ -2367,7 +2367,27 @@
    "per": 33.24,
    "per_fwd": 25.89,
    "pbr": 5.9,
-   "peg": 1.95
+   "peg": 1.95,
+   "news": [
+    {
+     "t": "Bloom Energy's Cash, Not Its Price, Is The Warning",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/bloom-energys-cash-not-price-150013426.html",
+     "s": "Trefis",
+     "d": "12/31"
+    },
+    {
+     "t": "Stanley Druckenmiller, George Soros and 10 Other Big Funds Sold Linde Last Quarter, While 13 Bought. Who’s Right?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stanley-druckenmiller-george-soros-10-180622314.html",
+     "s": "TIKR",
+     "d": "12/30"
+    },
+    {
+     "t": "Bernstein Adjusts Price Target on Linde to $585 From $569",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/bernstein-adjusts-price-target-linde-104537038.html",
+     "s": "MT Newswires",
+     "d": "12/22"
+    }
+   ]
   },
   {
    "market": "us",
@@ -2439,7 +2459,27 @@
    "per": 37.86,
    "per_fwd": 32.16,
    "pbr": 44.08,
-   "peg": 3.88
+   "peg": 3.88,
+   "news": [
+    {
+     "t": "Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 — Calls It ‘Probably The Most Underestimated’ Large Cap",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-says-msft-could-040937880.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    },
+    {
+     "t": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-picking-stocks-decades-000719157.html",
+     "s": "24/7 Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT,…",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-third-235120943.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -2511,7 +2551,27 @@
    "per": 11.15,
    "per_fwd": 9.07,
    "pbr": 1.19,
-   "peg": 2.43
+   "peg": 2.43,
+   "news": [
+    {
+     "t": "Moderna Stock (MRNA): Here’s Why BofA and UBS Remain Cautious",
+     "u": "https://finance.yahoo.com/healthcare/articles/moderna-stock-mrna-why-bofa-201914240.html",
+     "s": "TipRanks",
+     "d": "12/31"
+    },
+    {
+     "t": "The Final Frontier: Bank of America Says Buy These 2 Space Stocks",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/final-frontier-bank-america-says-191527360.html",
+     "s": "TipRanks",
+     "d": "12/31"
+    },
+    {
+     "t": "Oklo Is Down 5% Today and 73% This Year as NuScale and Other Nuclear Stocks Slide. Can OKLO Stock Hit $25 by 2027?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/oklo-down-5-today-73-185332604.html",
+     "s": "24/7 Wall St.",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -2583,7 +2643,27 @@
    "per": 47.09,
    "per_fwd": 42.05,
    "pbr": 19.6,
-   "peg": 3.57
+   "peg": 3.57,
+   "news": [
+    {
+     "t": "3 Great Companies on My Watch List for 2027, and the Stock Price I'd Want for Each",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/3-great-companies-watch-list-224401127.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "New Year’s Day 2027: What’s open & what’s closed?",
+     "u": "https://finance.yahoo.com/small-business/articles/day-2027-open-closed-223942726.html",
+     "s": "TheStreet",
+     "d": "12/31"
+    },
+    {
+     "t": "Costco (COST) Stock May Look Fully Priced Following Tariff Refund Price Cuts",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-stock-may-look-220641552.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -2655,7 +2735,27 @@
    "per": 12.93,
    "per_fwd": 12.04,
    "pbr": 2.33,
-   "peg": 1.52
+   "peg": 1.52,
+   "news": [
+    {
+     "t": "JPMorgan CEO Jamie Dimon warns ‘someone’s gonna get hurt’ as one debt triggers big risk for retirees",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-ceo-jamie-dimon-warns-030300408.html",
+     "s": "TheStreet",
+     "d": "12/31"
+    },
+    {
+     "t": "6th Palm Beach CorpGov Forum: Complete 15 Panel Coverage",
+     "u": "https://finance.yahoo.com/technology/ai/articles/6th-palm-beach-corpgov-forum-214209238.html",
+     "s": "CorpGov.com",
+     "d": "12/31"
+    },
+    {
+     "t": "SI-BONE To Present at J.P. Morgan 45th Annual Healthcare Conference on January 13, 2027",
+     "u": "https://finance.yahoo.com/healthcare/articles/si-bone-present-j-p-210900026.html",
+     "s": "GlobeNewswire",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -2727,7 +2827,27 @@
    "per": 14.68,
    "per_fwd": 8.21,
    "pbr": 12.33,
-   "peg": 0.15
+   "peg": 0.15,
+   "news": [
+    {
+     "t": "Procter & Gamble Is the Top Consumer Stock in Vanguard's High Dividend Yield ETF. Is It a Buy for 2027?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-top-consumer-stock-075002220.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick.",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-down-25-vanguards-062301550.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/cash-bribes-restricted-nvidia-chips-061321451.html",
+     "s": "Benzinga",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -2799,7 +2919,27 @@
    "per": 33.8,
    "per_fwd": 20.97,
    "pbr": 11.21,
-   "peg": 1.09
+   "peg": 1.09,
+   "news": [
+    {
+     "t": "Want $1,000 In Passive Income? Invest $50,000 In Each of These 2 AI Infrastructure Dividend Stocks",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/want-1-000-passive-income-141746437.html",
+     "s": "24/7 Wall St.",
+     "d": "12/29"
+    },
+    {
+     "t": "Which corners of tech sector look best positioned to outperform in 2027?",
+     "u": "https://finance.yahoo.com/technology/articles/corners-tech-sector-look-best-131737512.html",
+     "s": "Investing.com",
+     "d": "12/29"
+    },
+    {
+     "t": "VRT Rides on Strong AI Infrastructure Demand: Can It Beat APH & SMCI?",
+     "u": "https://finance.yahoo.com/technology/ai/articles/vrt-rides-strong-ai-infrastructure-152900856.html",
+     "s": "Zacks",
+     "d": "12/29"
+    }
+   ]
   },
   {
    "market": "us",
@@ -2871,7 +3011,27 @@
    "per": 153.0,
    "per_fwd": 29.6,
    "pbr": 5.7,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Symbotic Inc. (SYM) Falls More Steeply Than Broader Market: What Investors Need to Know",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/symbotic-inc-sym-falls-more-220005710.html",
+     "s": "Zacks",
+     "d": "12/30"
+    },
+    {
+     "t": "Walmart Is “Basically Now a Tech Company,” Says Marissa Mayer. Its 3% Net Margin Doesn’t Look Like One Yet",
+     "u": "https://finance.yahoo.com/technology/articles/walmart-basically-now-tech-company-055037700.html",
+     "s": "TIKR",
+     "d": "12/29"
+    },
+    {
+     "t": "Amazon Is “One of the Most Underappreciated Robotics Plays.” Goldman’s Cost Math Says Retail Margins Have Room to Run",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/amazon-one-most-underappreciated-robotics-122907035.html",
+     "s": "TIKR",
+     "d": "12/27"
+    }
+   ]
   },
   {
    "market": "us",
@@ -2943,7 +3103,27 @@
    "per": 37.23,
    "per_fwd": 24.39,
    "pbr": 13.68,
-   "peg": 50.84
+   "peg": 50.84,
+   "news": [
+    {
+     "t": "Texas Instruments (TXN) Stock Looks Overvalued On Future Cash Flow",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-txn-stock-looks-160531972.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "Opinion: Chips Grow “6 to 10 Percent Above Nominal GDP With Higher Margins,” per Adam Parker. Time to Buy Nvidia?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/opinion-chips-grow-6-10-135054425.html",
+     "s": "TIKR",
+     "d": "12/30"
+    },
+    {
+     "t": "The Worry For Texas Instruments Holders Is The Price",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/worry-texas-instruments-holders-price-124511845.html",
+     "s": "Trefis",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "us",
@@ -3015,7 +3195,27 @@
    "per": 14.58,
    "per_fwd": 12.5,
    "pbr": 2.48,
-   "peg": 0.64
+   "peg": 0.64,
+   "news": [
+    {
+     "t": "These 3 Energy Stocks Keep Raising Their Dividends and One Did It Twice in 2026",
+     "u": "https://finance.yahoo.com/energy/articles/3-energy-stocks-keep-raising-194746063.html",
+     "s": "24/7 Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "ConocoPhillips (COP) Stock Looks Cheap As Its 116% Five Year Run Continues",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/conocophillips-cop-stock-looks-cheap-151044218.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next",
+     "u": "https://finance.yahoo.com/markets/commodities/articles/crude-oil-prices-today-driving-145459878.html",
+     "s": "24/7 Wall St.",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "us",
@@ -3087,7 +3287,27 @@
    "per": 15.65,
    "per_fwd": 13.11,
    "pbr": 2.14,
-   "peg": 0.73
+   "peg": 0.73,
+   "news": [
+    {
+     "t": "Should Chevron (CVX) Stock Watch Its Venezuela Bet More Closely?",
+     "u": "https://finance.yahoo.com/energy/articles/chevron-cvx-stock-watch-venezuela-060820756.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
+     "u": "https://finance.yahoo.com/energy/articles/exxon-chevron-could-rewrite-iraq-000000964.html",
+     "s": "Oilprice.com",
+     "d": "12/31"
+    },
+    {
+     "t": "Better Dividend Stock: AT&T vs. Chevron",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-t-vs-183736826.html",
+     "s": "TIKR",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -3159,7 +3379,27 @@
    "per": 24.12,
    "per_fwd": 19.04,
    "pbr": 7.3,
-   "peg": 1.46
+   "peg": 1.46,
+   "news": [
+    {
+     "t": "IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down — So Why Are Investors Still Worried?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/iren-co-ceo-touts-microsoft-052948807.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    },
+    {
+     "t": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trad…",
+     "u": "https://finance.yahoo.com/technology/ai/articles/amd-could-steal-spotlight-nvidia-044331662.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    },
+    {
+     "t": "Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 — Calls It ‘Probably The Most Underestimated’ Large Cap",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-says-msft-could-040937880.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -3231,7 +3471,27 @@
    "per": 47.06,
    "per_fwd": 38.21,
    "pbr": 9.75,
-   "peg": 2.12
+   "peg": 2.12,
+   "news": [
+    {
+     "t": "New Year’s Day 2027: What’s open & what’s closed?",
+     "u": "https://finance.yahoo.com/small-business/articles/day-2027-open-closed-223942726.html",
+     "s": "TheStreet",
+     "d": "12/31"
+    },
+    {
+     "t": "Why Walmart (WMT) Dipped More Than Broader Market Today",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/why-walmart-wmt-dipped-more-214504696.html",
+     "s": "Zacks",
+     "d": "12/31"
+    },
+    {
+     "t": "Is Walmart Stock Really That Expensive?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/walmart-stock-really-expensive-194300090.html",
+     "s": "Trefis",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -3303,7 +3563,27 @@
    "per": 16.65,
    "per_fwd": 13.29,
    "pbr": 2.48,
-   "peg": 0.31
+   "peg": 0.31,
+   "news": [
+    {
+     "t": "Should Chevron (CVX) Stock Watch Its Venezuela Bet More Closely?",
+     "u": "https://finance.yahoo.com/energy/articles/chevron-cvx-stock-watch-venezuela-060820756.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
+     "u": "https://finance.yahoo.com/energy/articles/exxon-chevron-could-rewrite-iraq-000000964.html",
+     "s": "Oilprice.com",
+     "d": "12/31"
+    },
+    {
+     "t": "Exxon Mobil’s (XOM) Guyana Expansion and Permian Growth Are Drawing Hedge Fund Interest",
+     "u": "https://finance.yahoo.com/energy/articles/exxon-mobil-xom-guyana-expansion-202200630.html",
+     "s": "Insider Monkey",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -3375,7 +3655,27 @@
    "per": 19.64,
    "per_fwd": 13.01,
    "pbr": 1.13,
-   "peg": 1.15
+   "peg": 1.15,
+   "news": [
+    {
+     "t": "The Bill Still Facing Air Products' Dividend",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/bill-still-facing-air-products-121539666.html",
+     "s": "Trefis",
+     "d": "12/30"
+    },
+    {
+     "t": "Albemarle (ALB) Registers a Bigger Fall Than the Market: Important Facts to Note",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/albemarle-alb-registers-bigger-fall-215003041.html",
+     "s": "Zacks",
+     "d": "12/30"
+    },
+    {
+     "t": "Here is What to Know Beyond Why Albemarle Corporation (ALB) is a Trending Stock",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-albemarle-corporation-130004785.html",
+     "s": "Zacks",
+     "d": "12/29"
+    }
+   ]
   },
   {
    "market": "us",
@@ -3447,7 +3747,27 @@
    "per": 15.92,
    "per_fwd": 12.0,
    "pbr": -10.52,
-   "peg": 0.18
+   "peg": 0.18,
+   "news": [
+    {
+     "t": "Booking Holdings (BKNG) Revenue Beat Raised Interest, Is The 54% Undervaluation Case Convincing?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/booking-holdings-bkng-revenue-beat-220644989.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "Booking Holdings (BKNG) Registers a Bigger Fall Than the Market: Important Facts to Note",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/booking-holdings-bkng-registers-bigger-220005102.html",
+     "s": "Zacks",
+     "d": "12/31"
+    },
+    {
+     "t": "Bill Ackman Says Stocks Are “Stupid Cheap.” 5 Undervalued Stocks With Massive Upside According to Wall Street",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/bill-ackman-says-stocks-stupid-202828213.html",
+     "s": "Insider Monkey",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -3519,7 +3839,27 @@
    "per": 99.21,
    "per_fwd": 39.06,
    "pbr": 5.54,
-   "peg": 1.68
+   "peg": 1.68,
+   "news": [
+    {
+     "t": "Cameco Is Down 51% From Its January High. What Will It Take to Get Back to $135?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/cameco-down-51-january-high-172443093.html",
+     "s": "TIKR",
+     "d": "12/31"
+    },
+    {
+     "t": "Cameco (CCJ) Registers a Bigger Fall Than the Market: Important Facts to Note",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/cameco-ccj-registers-bigger-fall-215003800.html",
+     "s": "Zacks",
+     "d": "12/30"
+    },
+    {
+     "t": "Uranium Energy's March Report Could Decide The Stock",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/uranium-energys-march-report-could-150504335.html",
+     "s": "Trefis",
+     "d": "12/29"
+    }
+   ]
   },
   {
    "market": "us",
@@ -3591,7 +3931,27 @@
    "per": 33.08,
    "per_fwd": 20.24,
    "pbr": 6.13,
-   "peg": 2.34
+   "peg": 2.34,
+   "news": [
+    {
+     "t": "3 AI Infrastructure Stocks for Rising Data Center Power Demand",
+     "u": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-rising-011015067.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "What Is Eaton (ETN) Signaling With Its NeoCore Power Platform Launch?",
+     "u": "https://finance.yahoo.com/technology/articles/eaton-etn-signaling-neocore-power-231206820.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "Eaton vs. Corning: Which Stock Is a Better Buy for 2027?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/eaton-vs-corning-stock-better-211556082.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -3663,7 +4023,27 @@
    "per": 14.74,
    "per_fwd": 18.24,
    "pbr": 5.26,
-   "peg": 0.5
+   "peg": 0.5,
+   "news": [
+    {
+     "t": "Should You Sell Alphabet Stock After an Attacker Copied Code From 2 Gemini Models?",
+     "u": "https://finance.yahoo.com/technology/ai/articles/sell-alphabet-stock-attacker-copied-042802653.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "Google to Appeal as California’s Crackdown on Addictive Social Media Features Clears Legal Hurdle: Report (UPDATED)",
+     "u": "https://finance.yahoo.com/media-advertising/articles/google-appeal-california-crackdown-addictive-041834230.html",
+     "s": "Benzinga",
+     "d": "12/31"
+    },
+    {
+     "t": "Gen Digital (GEN) Breaks New Ground With Shares at an All-Time High",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/gen-digital-gen-breaks-ground-040644184.html",
+     "s": "Insider Monkey",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -3735,7 +4115,27 @@
    "per": 15.69,
    "per_fwd": 10.65,
    "pbr": 4.0,
-   "peg": 0.86
+   "peg": 0.86,
+   "news": [
+    {
+     "t": "CrowdStrike and Datadog surge as SaaSpocalypse 2.0 leaves Salesforce and ServiceNow in the dust: Chart of the Day",
+     "u": "https://finance.yahoo.com/markets/article/crowdstrike-and-datadog-surge-as-saaspocalypse-20-leaves-salesforce-and-servicenow-in-the-dust-chart-of-the-day-160133356.html",
+     "s": "Yahoo Finance",
+     "d": "12/31"
+    },
+    {
+     "t": "Should AI Spending Pressure Require Action From Intuit Stock Investors?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/ai-spending-pressure-require-action-180729119.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "Intuit vs. Synopsys: Which Tech Company Has the Better Revenue Trend?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/intuit-vs-synopsys-tech-company-164903001.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -3807,7 +4207,27 @@
    "per": 13.03,
    "per_fwd": 12.1,
    "pbr": 2.4,
-   "peg": 1.33
+   "peg": 1.33,
+   "news": [
+    {
+     "t": "Here's Why Morgan Stanley (MS) Fell More Than Broader Market",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/heres-why-morgan-stanley-ms-215003674.html",
+     "s": "Zacks",
+     "d": "12/31"
+    },
+    {
+     "t": "5 Mega-Cap Stocks Hedge Funds Are Piling Into Ahead of 2027",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/5-mega-cap-stocks-hedge-202533337.html",
+     "s": "Insider Monkey",
+     "d": "12/31"
+    },
+    {
+     "t": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/10-treasury-yield-above-5-181739881.html",
+     "s": "24/7 Wall St.",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -3879,7 +4299,27 @@
    "per": 16.01,
    "per_fwd": 12.22,
    "pbr": 4.32,
-   "peg": 0.13
+   "peg": 0.13,
+   "news": [
+    {
+     "t": "3 Fintech Stocks to Buy That More Than Doubled in 2023 After the 2022 Crash",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/3-fintech-stocks-buy-more-180002141.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "Nu Holdings vs. Chime: Which Fintech Stock Is the Better Bet for 2027?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-vs-chime-fintech-142200962.html",
+     "s": "Zacks",
+     "d": "12/30"
+    },
+    {
+     "t": "MercadoLibre Is Down 36% From Its January High. What Will It Take to Get Back to $2,300?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/mercadolibre-down-36-january-high-132048476.html",
+     "s": "TIKR",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "us",
@@ -3951,7 +4391,27 @@
    "per": null,
    "per_fwd": -3.96,
    "pbr": 1.58,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "3 Things Every QuantumScape Investor Needs to Know Before Its Next Earnings Report",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/3-things-every-quantumscape-investor-182002263.html",
+     "s": "Motley Fool",
+     "d": "12/30"
+    },
+    {
+     "t": "The ever-longer race to build the ‘holy grail’ of batteries is heating up, and little-known QuantumScape is betting on…",
+     "u": "https://finance.yahoo.com/technology/articles/ever-longer-race-build-holy-080500347.html",
+     "s": "Fortune",
+     "d": "12/27"
+    },
+    {
+     "t": "QuantumScape vs. Solid Power: Which Battery Stock Is Less Risky?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/quantumscape-vs-solid-power-battery-211301762.html",
+     "s": "Motley Fool",
+     "d": "12/26"
+    }
+   ]
   },
   {
    "market": "us",
@@ -4023,7 +4483,27 @@
    "per": null,
    "per_fwd": 746.86,
    "pbr": 5.89,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "SpaceX Shoots For The Moon In 2026’s Final Weekly Space Race — SPCX Slips But Beats ECHO, RDW, RKLB, FLY, LUNR And ASTS",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/spacex-shoots-moon-2026-final-050922485.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    },
+    {
+     "t": "The Final Frontier: Bank of America Says Buy These 2 Space Stocks",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/final-frontier-bank-america-says-191527360.html",
+     "s": "TipRanks",
+     "d": "12/31"
+    },
+    {
+     "t": "Not Good: UBS’s Bullish SpaceX Model Shows “Only a 14% Pre-Tax” Return on Capital in 2030, per Jim Chanos",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/not-good-ubs-bullish-spacex-191233631.html",
+     "s": "TIKR",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -4095,7 +4575,27 @@
    "per": 31.74,
    "per_fwd": 23.81,
    "pbr": 12.31,
-   "peg": 20.07
+   "peg": 20.07,
+   "news": [
+    {
+     "t": "Rockwell Automation (ROK) Positioned at the Intersection of U.S. Reshoring and AI Automation",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/rockwell-automation-rok-positioned-intersection-155900652.html",
+     "s": "Insider Monkey",
+     "d": "12/31"
+    },
+    {
+     "t": "Is Emerson Stock Really Expensive At About $164?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/emerson-stock-really-expensive-164-180507113.html",
+     "s": "Trefis",
+     "d": "12/29"
+    },
+    {
+     "t": "Rockwell Automation’s Improving Earnings Tell Only Half the Story for Jim Cramer",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/rockwell-automation-improving-earnings-tell-034648208.html",
+     "s": "Insider Monkey",
+     "d": "12/25"
+    }
+   ]
   },
   {
    "market": "us",
@@ -4167,7 +4667,27 @@
    "per": 15.98,
    "per_fwd": 12.09,
    "pbr": 3.57,
-   "peg": 0.94
+   "peg": 0.94,
+   "news": [
+    {
+     "t": "Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027.",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/schwabs-dividend-etf-beating-p-052401899.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "A Bank Of America Recovery Once Took 13 Years",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/bank-america-recovery-once-took-184505135.html",
+     "s": "Trefis",
+     "d": "12/31"
+    },
+    {
+     "t": "What’s Your New Year’s Resolution?",
+     "u": "https://finance.yahoo.com/small-business/articles/resolution-050300419.html",
+     "s": "The Daily Upside",
+     "d": "12/29"
+    }
+   ]
   },
   {
    "market": "us",
@@ -4239,7 +4759,27 @@
    "per": 5.47,
    "per_fwd": 2.42,
    "pbr": 5.43,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "What Is Sandisk (SNDK) Signaling With $10.5 Billion In Buybacks?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-signaling-10-5-050928037.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "MU, SKHY, SNDK In Focus As TrendForce Says Soaring Memory Costs Dent Gadget Sales — Flags January 2027 Demand Risks",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/mu-skhy-sndk-focus-trendforce-033932992.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    },
+    {
+     "t": "Micron Is Up 150% in 2026, and Its CEO Doesn’t “See When Supply Catches Up.” Take Profits, or Buy More?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/micron-150-2026-ceo-doesn-213643237.html",
+     "s": "TIKR",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -4311,7 +4851,27 @@
    "per": 430.6,
    "per_fwd": 179.0,
    "pbr": 17.16,
-   "peg": 38.2
+   "peg": 38.2,
+   "news": [
+    {
+     "t": "Jeff Bezos-backed Tesla rival gives buyers a July 2027 problem",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/jeff-bezos-backed-tesla-rival-043300820.html",
+     "s": "TheStreet",
+     "d": "12/31"
+    },
+    {
+     "t": "'I Cut Them Off': Elon Musk Says Tesla and SpaceX Lost Anthropic Access Over 'Tainted Data', but Got It Back Within Days",
+     "u": "https://finance.yahoo.com/technology/ai/articles/cut-them-off-elon-musk-024401743.html",
+     "s": "Benzinga",
+     "d": "12/31"
+    },
+    {
+     "t": "Elon Musk’s Nvidia post misses a big 2027 stock warning",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-nvidia-post-misses-003700652.html",
+     "s": "TheStreet",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -4383,7 +4943,27 @@
    "per": 19.95,
    "per_fwd": 14.79,
    "pbr": 3.19,
-   "peg": 12.02
+   "peg": 12.02,
+   "news": [
+    {
+     "t": "UnitedHealth Group (UNH) Is Back In Focus, What Is Catching Attention?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-back-focus-070724389.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "‘They Would Run Away From This Deal in a Second,’ Mark Cuban Just Wrote of UnitedHealth’s Latest Takeover Bid. Here’s t…",
+     "u": "https://finance.yahoo.com/healthcare/articles/run-away-deal-second-mark-011700932.html",
+     "s": "24/7 Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "UnitedHealth Group (UNH) Dips More Than Broader Market: What You Should Know",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-dips-more-215005135.html",
+     "s": "Zacks",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -4455,7 +5035,27 @@
    "per": 36.26,
    "per_fwd": 18.19,
    "pbr": 12.64,
-   "peg": 0.51
+   "peg": 0.51,
+   "news": [
+    {
+     "t": "Musk: Sun-Powered AI Could Be “Quadrillions More Than Human.” SpaceX’s Valuation Rides on Putting It in Orbit",
+     "u": "https://finance.yahoo.com/technology/ai/articles/musk-sun-powered-ai-could-232039817.html",
+     "s": "TIKR",
+     "d": "12/31"
+    },
+    {
+     "t": "Vertiv Is Down About 50% From Its High Even After Raising Guidance. Here's What It Needs to Show in 2027.",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/vertiv-down-50-high-even-215801647.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "6th Palm Beach CorpGov Forum: Complete 15 Panel Coverage",
+     "u": "https://finance.yahoo.com/technology/ai/articles/6th-palm-beach-corpgov-forum-214209238.html",
+     "s": "CorpGov.com",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -4527,7 +5127,27 @@
    "per": 11.07,
    "per_fwd": 9.81,
    "pbr": 1.48,
-   "peg": 1.02
+   "peg": 1.02,
+   "news": [
+    {
+     "t": "FOMC faces two early 2027 rate hikes as Wells Fargo warns of economic slowdown risks",
+     "u": "https://finance.yahoo.com/economy/policy/articles/fomc-faces-two-early-2027-182400864.html",
+     "s": "Proactive",
+     "d": "12/31"
+    },
+    {
+     "t": "$100,000 In Checking Pays You Almost Nothing. How Much Does Your Bank Make On It?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/100-000-checking-pays-almost-133535636.html",
+     "s": "Trefis",
+     "d": "12/30"
+    },
+    {
+     "t": "Dear Wells Fargo Stock Fans, Mark Your Calendars for January 14",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/dear-wells-fargo-stock-fans-112406883.html",
+     "s": "Barchart",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "us",
@@ -4599,7 +5219,27 @@
    "per": 23.07,
    "per_fwd": 11.74,
    "pbr": 8.81,
-   "peg": 1.59
+   "peg": 1.59,
+   "news": [
+    {
+     "t": "The Zacks Analyst Blog Highlights Sanmina, Taiwan, Adobe and Applied Materials",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-sanmina-064500557.html",
+     "s": "Zacks",
+     "d": "12/31"
+    },
+    {
+     "t": "Is Record Revenue Altering The Investment Case For Applied Materials Stock?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/record-revenue-altering-investment-case-060813413.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "Wedbush Flags 2 Stocks as Long-Term Winners in the Memory Boom",
+     "u": "https://finance.yahoo.com/technology/articles/wedbush-flags-2-stocks-long-230855790.html",
+     "s": "GuruFocus.com",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -4671,7 +5311,27 @@
    "per": 22.53,
    "per_fwd": 17.84,
    "pbr": 12.23,
-   "peg": 1.01
+   "peg": 1.01,
+   "news": [
+    {
+     "t": "Atlas Energy Amends Cost Reimbursement Deal, Upsizes Bridge Facility to $549 Million",
+     "u": "https://finance.yahoo.com/energy/articles/atlas-energy-amends-cost-reimbursement-222759789.html",
+     "s": "MT Newswires",
+     "d": "12/31"
+    },
+    {
+     "t": "Caterpillar (CAT) Dips More Than Broader Market: What You Should Know",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-dips-more-broader-214503614.html",
+     "s": "Zacks",
+     "d": "12/31"
+    },
+    {
+     "t": "Atlas Energy Solutions Expands Cost Reimbursement Agreement and Upsizes Bridge Facility",
+     "u": "https://finance.yahoo.com/energy/articles/atlas-energy-solutions-expands-cost-211500693.html",
+     "s": "Business Wire",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -4743,7 +5403,27 @@
    "per": 11.55,
    "per_fwd": 10.83,
    "pbr": 2.19,
-   "peg": 4.23
+   "peg": 4.23,
+   "news": [
+    {
+     "t": "Why Goldman Sachs (GS) Dipped More Than Broader Market Today",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/why-goldman-sachs-gs-dipped-215004742.html",
+     "s": "Zacks",
+     "d": "12/31"
+    },
+    {
+     "t": "Williams to Participate in Keynote Fireside Chat at the Goldman Sachs Energy, CleanTech & Utilities Conference 2027",
+     "u": "https://finance.yahoo.com/energy/articles/williams-participate-keynote-fireside-chat-211500162.html",
+     "s": "Business Wire",
+     "d": "12/31"
+    },
+    {
+     "t": "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/goldman-cutting-memory-stocks-one-203227432.html",
+     "s": "24/7 Wall St.",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -4815,7 +5495,27 @@
    "per": null,
    "per_fwd": 31.53,
    "pbr": 2.61,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trad…",
+     "u": "https://finance.yahoo.com/technology/ai/articles/amd-could-steal-spotlight-nvidia-044331662.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    },
+    {
+     "t": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT,…",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-third-235120943.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    },
+    {
+     "t": "Intel Eyes New CPU Bet as It Looks to Strengthen Data Center Business",
+     "u": "https://finance.yahoo.com/technology/articles/intel-eyes-cpu-bet-looks-221945583.html",
+     "s": "GuruFocus.com",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -4887,7 +5587,27 @@
    "per": 101.08,
    "per_fwd": 26.82,
    "pbr": 11.34,
-   "peg": 13.36
+   "peg": 13.36,
+   "news": [
+    {
+     "t": "VanEck Reveals 6 Stocks To Watch For 2027",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/vaneck-reveals-6-stocks-watch-050000400.html",
+     "s": "BeInCrypto",
+     "d": "12/31"
+    },
+    {
+     "t": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trad…",
+     "u": "https://finance.yahoo.com/technology/ai/articles/amd-could-steal-spotlight-nvidia-044331662.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    },
+    {
+     "t": "Why AI hardware wins or loses before customers ever use it",
+     "u": "https://finance.yahoo.com/technology/ai/articles/why-ai-hardware-wins-loses-020300830.html",
+     "s": "TheStreet",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -4959,7 +5679,27 @@
    "per": 21.96,
    "per_fwd": 24.87,
    "pbr": 4.79,
-   "peg": 0.6
+   "peg": 0.6,
+   "news": [
+    {
+     "t": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trad…",
+     "u": "https://finance.yahoo.com/technology/ai/articles/amd-could-steal-spotlight-nvidia-044331662.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    },
+    {
+     "t": "Jeff Bezos-backed Tesla rival gives buyers a July 2027 problem",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/jeff-bezos-backed-tesla-rival-043300820.html",
+     "s": "TheStreet",
+     "d": "12/31"
+    },
+    {
+     "t": "Citadel's Griffin maps AI to a bubble that turned $10,000 into millions",
+     "u": "https://finance.yahoo.com/technology/ai/articles/citadels-griffin-maps-ai-bubble-034700392.html",
+     "s": "TheStreet",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -5031,7 +5771,27 @@
    "per": 2267.5,
    "per_fwd": 163.95,
    "pbr": 47.43,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 — Calls It ‘Probably The Most Underestimated’ Large Cap",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-says-msft-could-040937880.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    },
+    {
+     "t": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
+     "u": "https://finance.yahoo.com/technology/ai/articles/zscaler-ceo-says-ai-attacks-015515508.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    },
+    {
+     "t": "Aggressive: Hold AI Labs Liable “for the Rules They Are Already Breaking,” Demands Bill Gurley. Anthropic Is First Up",
+     "u": "https://finance.yahoo.com/technology/ai/articles/aggressive-hold-ai-labs-liable-003146856.html",
+     "s": "TIKR",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -5103,7 +5863,21 @@
    "per": 15.15,
    "per_fwd": 10.29,
    "pbr": -497.04,
-   "peg": 0.56
+   "peg": 0.56,
+   "news": [
+    {
+     "t": "Broadcom vs. Dell Technologies: Which AI-Driven Stock Is a Better Buy for 2027?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/broadcom-vs-dell-technologies-ai-012003225.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "What Did Rubrik Show Before Its Stock Took Off?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/did-rubrik-show-stock-took-224650695.html",
+     "s": "Trefis",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -5175,7 +5949,27 @@
    "per": 70.2,
    "per_fwd": 55.03,
    "pbr": 70.23,
-   "peg": 1.9
+   "peg": 1.9,
+   "news": [
+    {
+     "t": "Has Fortinet (FTNT) Run Too Far Following Its FortiAgent Launch?",
+     "u": "https://finance.yahoo.com/technology/ai/articles/fortinet-ftnt-run-too-far-010919458.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "How Wyoming Cyberattack Attention And AI Launch Have Changed The Case For Fortinet Stock",
+     "u": "https://finance.yahoo.com/technology/ai/articles/wyoming-cyberattack-attention-ai-launch-000956771.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B, Says S3 Partners",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/gemini-code-theft-triggers-cybersecurity-232250783.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -5247,7 +6041,27 @@
    "per": 22.04,
    "per_fwd": 20.17,
    "pbr": 3.79,
-   "peg": 2.85
+   "peg": 2.85,
+   "news": [
+    {
+     "t": "Why General Dynamics Stock Is Back In Focus As Geopolitical Risks Rise",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/why-general-dynamics-stock-back-220822699.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "These 3 Defense Dividend Stocks Have Record Backlogs and Keep Giving Investors a Raise",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/3-defense-dividend-stocks-record-191713089.html",
+     "s": "24/7 Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "What Could GD Stock Be Worth In Three Years?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/could-gd-stock-worth-three-123027805.html",
+     "s": "Trefis",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "us",
@@ -5319,7 +6133,27 @@
    "per": 40.16,
    "per_fwd": 37.61,
    "pbr": 20.73,
-   "peg": 1.19
+   "peg": 1.19,
+   "news": [
+    {
+     "t": "3 Defense Stocks Investors Are Watching As Taiwan Strait Risks Rise",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/3-defense-stocks-investors-watching-080707660.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "General Electric Awarded $169.9 Million Army Contract Modification",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/general-electric-awarded-169-9-224713688.html",
+     "s": "MT Newswires",
+     "d": "12/31"
+    },
+    {
+     "t": "General Electric (GE) Is Back In Focus, But What Is Driving The Attention?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/general-electric-ge-back-focus-210827500.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -5391,7 +6225,27 @@
    "per": 19.83,
    "per_fwd": 6.09,
    "pbr": 1.23,
-   "peg": 1.06
+   "peg": 1.06,
+   "news": [
+    {
+     "t": "GM Stock Leads US Auto Picks As Trade Rules Reshape Competition",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/gm-stock-leads-us-auto-060816930.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "50 Years on Top Isn’t Saving Ford Stock",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/50-years-top-isn-t-190255749.html",
+     "s": "24/7 Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "Detroit's Big Three Just Hit an Unfortunate Milestone",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/detroits-big-three-just-hit-152002503.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -5463,7 +6317,27 @@
    "per": 17.4,
    "per_fwd": 15.72,
    "pbr": 2.32,
-   "peg": 7.89
+   "peg": 7.89,
+   "news": [
+    {
+     "t": "What Could GD Stock Be Worth In Three Years?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/could-gd-stock-worth-three-123027805.html",
+     "s": "Trefis",
+     "d": "12/30"
+    },
+    {
+     "t": "HII Mission Technologies Announces Leadership Updates to Support Continued Growth",
+     "u": "https://finance.yahoo.com/technology/articles/hii-mission-technologies-announces-leadership-150000319.html",
+     "s": "GlobeNewswire",
+     "d": "12/29"
+    },
+    {
+     "t": "3 US Defense Stocks With Federal Revenue That Could Hold Up Better",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/3-us-defense-stocks-federal-231314328.html",
+     "s": "Simply Wall St.",
+     "d": "12/28"
+    }
+   ]
   },
   {
    "market": "us",
@@ -5535,7 +6409,27 @@
    "per": 51.97,
    "per_fwd": 34.47,
    "pbr": 9.32,
-   "peg": 4.27
+   "peg": 4.27,
+   "news": [
+    {
+     "t": "Truist’s Top MedTech Picks for 2027",
+     "u": "https://finance.yahoo.com/healthcare/articles/truist-top-medtech-picks-2027-152723338.html",
+     "s": "Investing.com",
+     "d": "12/31"
+    },
+    {
+     "t": "Why Intuitive Surgical Is Choosing Volume Over Price",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/why-intuitive-surgical-choosing-volume-181003684.html",
+     "s": "Trefis",
+     "d": "12/29"
+    },
+    {
+     "t": "Own Boston Scientific For Growth? Plan On Waiting",
+     "u": "https://finance.yahoo.com/healthcare/articles/own-boston-scientific-growth-plan-181003530.html",
+     "s": "Trefis",
+     "d": "12/29"
+    }
+   ]
   },
   {
    "market": "us",
@@ -5607,7 +6501,27 @@
    "per": 24.06,
    "per_fwd": 19.83,
    "pbr": 6.62,
-   "peg": 1.54
+   "peg": 1.54,
+   "news": [
+    {
+     "t": "Google to Appeal as California’s Crackdown on Addictive Social Media Features Clears Legal Hurdle: Report (UPDATED)",
+     "u": "https://finance.yahoo.com/media-advertising/articles/google-appeal-california-crackdown-addictive-041834230.html",
+     "s": "Benzinga",
+     "d": "12/31"
+    },
+    {
+     "t": "CRWV Stock Heads For December Win — CoreWeave Credit Spread Sinks Into Year-End After $7.3B Liquidity Push",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/crwv-stock-heads-december-win-024901001.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    },
+    {
+     "t": "Why AI hardware wins or loses before customers ever use it",
+     "u": "https://finance.yahoo.com/technology/ai/articles/why-ai-hardware-wins-loses-020300830.html",
+     "s": "TheStreet",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -5679,7 +6593,27 @@
    "per": 6.3,
    "per_fwd": 3.36,
    "pbr": 4.3,
-   "peg": 0.08
+   "peg": 0.08,
+   "news": [
+    {
+     "t": "MU, SKHY, SNDK In Focus As TrendForce Says Soaring Memory Costs Dent Gadget Sales — Flags January 2027 Demand Risks",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/mu-skhy-sndk-focus-trendforce-033932992.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    },
+    {
+     "t": "Micron Stock And Other AI Chip Names Outside China Investors Should Watch",
+     "u": "https://finance.yahoo.com/technology/ai/articles/micron-stock-other-ai-chip-031328676.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearly $600B",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/chamath-palihapitiya-crowns-micron-samsung-022512905.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -5751,7 +6685,27 @@
    "per": 140.08,
    "per_fwd": 82.97,
    "pbr": 45.68,
-   "peg": 1.41
+   "peg": 1.41,
+   "news": [
+    {
+     "t": "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027",
+     "u": "https://finance.yahoo.com/technology/ai/articles/pltr-stock-hits-record-high-052539300.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    },
+    {
+     "t": "Palantir Stock Climbs to an Intraday All-Time High",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-climbs-intraday-time-221558338.html",
+     "s": "GuruFocus.com",
+     "d": "12/31"
+    },
+    {
+     "t": "Michael Burry Shorted Palantir Stock at $208. It Just Hit a One-Year High",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-shorted-palantir-stock-221222649.html",
+     "s": "GuruFocus.com",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -5823,7 +6777,27 @@
    "per": 60.56,
    "per_fwd": 30.69,
    "pbr": 9.57,
-   "peg": 2.55
+   "peg": 2.55,
+   "news": [
+    {
+     "t": "Can FIX's 13% Service Revenue Growth Build a More Resilient Business?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/fixs-13-revenue-growth-build-140200871.html",
+     "s": "Zacks",
+     "d": "12/30"
+    },
+    {
+     "t": "Ken Fisher and 6 Other Big Funds Sold Sterling Infrastructure Last Quarter, While 5 Bought. Who’s Right?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/ken-fisher-6-other-big-104140621.html",
+     "s": "TIKR",
+     "d": "12/30"
+    },
+    {
+     "t": "Can Quanta's $64B Backlog Translate Into Durable Earnings in 2027?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/quantas-64b-backlog-translate-durable-142300041.html",
+     "s": "Zacks",
+     "d": "12/29"
+    }
+   ]
   },
   {
    "market": "us",
@@ -5895,7 +6869,27 @@
    "per": 34.03,
    "per_fwd": 25.89,
    "pbr": 4.08,
-   "peg": 1.51
+   "peg": 1.51,
+   "news": [
+    {
+     "t": "LHX or RTX: Which Is the Better Value Stock Right Now?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/lhx-rtx-better-value-stock-154001669.html",
+     "s": "Zacks",
+     "d": "12/31"
+    },
+    {
+     "t": "Can LHX's $1B Virginia Expansion Scale Its Rocket Motor Production?",
+     "u": "https://finance.yahoo.com/technology/articles/lhxs-1b-virginia-expansion-scale-140000344.html",
+     "s": "Zacks",
+     "d": "12/30"
+    },
+    {
+     "t": "U.S. defense stocks slip premarket as Trump notes ’extremely good’ Cuba talks",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/u-defense-stocks-slip-premarket-133047561.html",
+     "s": "Investing.com",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "us",
@@ -5967,7 +6961,27 @@
    "per": 629.17,
    "per_fwd": 55.06,
    "pbr": 11.6,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-street-wrap-analysts-back-080208602.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    },
+    {
+     "t": "2 Customers Brought In More Than Half of SpaceX's Revenue Last Quarter",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/2-customers-brought-more-half-071002053.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "SpaceX Shoots For The Moon In 2026’s Final Weekly Space Race — SPCX Slips But Beats ECHO, RDW, RKLB, FLY, LUNR And ASTS",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/spacex-shoots-moon-2026-final-050922485.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -6039,7 +7053,27 @@
    "per": 35.97,
    "per_fwd": 25.86,
    "pbr": 23.12,
-   "peg": 2.12
+   "peg": 2.12,
+   "news": [
+    {
+     "t": "Is Visa Stock a Buy, Sell, or Hold Within 1% of Its 52-Week High?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/visa-stock-buy-sell-hold-032002108.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "Bank Stocks Fell Into a Bear Market. 4 Financial Stocks to Buy That Are Within 5% of Their Highs.",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/bank-stocks-fell-bear-market-213501860.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "General Electric (GE) Is Back In Focus, But What Is Driving The Attention?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/general-electric-ge-back-focus-210827500.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -6111,7 +7145,27 @@
    "per": 19.25,
    "per_fwd": 14.49,
    "pbr": 12.45,
-   "peg": 1.82
+   "peg": 1.82,
+   "news": [
+    {
+     "t": "GE Vernova vs. Vistra: Which Power Stock Should You Buy for 2027?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-vs-vistra-power-150501818.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "CEG vs. VST: Which Nuclear Power Stock Has More Room to Run in 2027?",
+     "u": "https://finance.yahoo.com/energy/articles/ceg-vs-vst-nuclear-power-142300923.html",
+     "s": "Zacks",
+     "d": "12/30"
+    },
+    {
+     "t": "Amazon Just Locked Up 20 Years of Nuclear Power. Here’s the Stock to Research Before Investing More in AMZN",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/amazon-just-locked-20-years-123357487.html",
+     "s": "24/7 Wall St.",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "us",
@@ -6183,7 +7237,27 @@
    "per": 13.63,
    "per_fwd": 9.5,
    "pbr": 2.97,
-   "peg": 0.32
+   "peg": 0.32,
+   "news": [
+    {
+     "t": "Bill Ackman Says Stocks Are “Stupid Cheap.” 5 Undervalued Stocks With Massive Upside According to Wall Street",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/bill-ackman-says-stocks-stupid-202828213.html",
+     "s": "Insider Monkey",
+     "d": "12/31"
+    },
+    {
+     "t": "Oracle Is Down 40% in 2026 While Palantir Is Up 28%: Which Is the Better Buy?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/oracle-down-40-2026-while-202040509.html",
+     "s": "TIKR",
+     "d": "12/31"
+    },
+    {
+     "t": "CrowdStrike and Datadog surge as SaaSpocalypse 2.0 leaves Salesforce and ServiceNow in the dust: Chart of the Day",
+     "u": "https://finance.yahoo.com/markets/article/crowdstrike-and-datadog-surge-as-saaspocalypse-20-leaves-salesforce-and-servicenow-in-the-dust-chart-of-the-day-160133356.html",
+     "s": "Yahoo Finance",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -6255,7 +7329,27 @@
    "per": 43.47,
    "per_fwd": 26.32,
    "pbr": 29.64,
-   "peg": 1.2
+   "peg": 1.2,
+   "news": [
+    {
+     "t": "Amgen vs. Eli Lilly: Which Pharmaceutical Stock Is a Better Buy for 2027?",
+     "u": "https://finance.yahoo.com/healthcare/articles/amgen-vs-eli-lilly-pharmaceutical-230502886.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "Forget Novo Nordisk. This Weight Loss Stock Is the Smarter Buy Heading Into 2027.",
+     "u": "https://finance.yahoo.com/healthcare/articles/forget-novo-nordisk-weight-loss-185002512.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "Merck, Lilly, Teva and United Therapeutics emerge as BofA's top picks for 2027",
+     "u": "https://finance.yahoo.com/healthcare/articles/merck-lilly-teva-united-therapeutics-171000886.html",
+     "s": "Proactive",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -6327,7 +7421,27 @@
    "per": 33.65,
    "per_fwd": 21.35,
    "pbr": 1174.35,
-   "peg": 1.57
+   "peg": 1.57,
+   "news": [
+    {
+     "t": "Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-30-223528878.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "Here’s the 1 ETF I Would Put $1,000 Into This January",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/1-etf-put-1-000-223345545.html",
+     "s": "24/7 Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "ASML Wins $6.9 Billion SK hynix Order With Deliveries Through 2028",
+     "u": "https://finance.yahoo.com/technology/articles/asml-wins-6-9-billion-215821683.html",
+     "s": "GuruFocus.com",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -6399,7 +7513,27 @@
    "per": 33.64,
    "per_fwd": 26.27,
    "pbr": 8.84,
-   "peg": 3.92
+   "peg": 3.92,
+   "news": [
+    {
+     "t": "Can XE's Project Drive Growth in the Advanced Nuclear Energy Market?",
+     "u": "https://finance.yahoo.com/energy/articles/xes-project-drive-growth-advanced-120900669.html",
+     "s": "Zacks",
+     "d": "12/30"
+    },
+    {
+     "t": "Can BWXT's Advanced Reactor R&D Boost Its Nuclear Technology Business?",
+     "u": "https://finance.yahoo.com/energy/articles/bwxts-advanced-reactor-r-d-113000976.html",
+     "s": "Zacks",
+     "d": "12/30"
+    },
+    {
+     "t": "Cathie Wood and 4 Other Big Funds Bought BWX Last Quarter, While 8 Sold. Who’s Right?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-4-other-big-101433411.html",
+     "s": "TIKR",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "us",
@@ -6471,7 +7605,27 @@
    "per": 21.78,
    "per_fwd": 20.25,
    "pbr": 2.91,
-   "peg": 0.67
+   "peg": 0.67,
+   "news": [
+    {
+     "t": "Constellation Energy Corporation (CEG) Suffers a Larger Drop Than the General Market: Key Insights",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-corporation-ceg-suffers-214503252.html",
+     "s": "Zacks",
+     "d": "12/31"
+    },
+    {
+     "t": "Oklo Is Down 5% Today and 73% This Year as NuScale and Other Nuclear Stocks Slide. Can OKLO Stock Hit $25 by 2027?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/oklo-down-5-today-73-185332604.html",
+     "s": "24/7 Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "What Is Constellation Energy (CEG) Doing With AI In Its Nuclear Fleet?",
+     "u": "https://finance.yahoo.com/technology/ai/articles/constellation-energy-ceg-doing-ai-160536462.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -6543,7 +7697,27 @@
    "per": null,
    "per_fwd": 6.72,
    "pbr": 1.34,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "GM Stock Leads US Auto Picks As Trade Rules Reshape Competition",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/gm-stock-leads-us-auto-060816930.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "Musk: Tesla vs Other Cars Is “Like Smartphone vs Flip Phone.” Near-Record Sales Say Tesla’s Car Business Is Back",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/musk-tesla-vs-other-cars-205516921.html",
+     "s": "TIKR",
+     "d": "12/31"
+    },
+    {
+     "t": "50 Years on Top Isn’t Saving Ford Stock",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/50-years-top-isn-t-190255749.html",
+     "s": "24/7 Wall St.",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -6615,7 +7789,27 @@
    "per": null,
    "per_fwd": -263.76,
    "pbr": 3.22,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Why Is Nano Nuclear Energy Inc. (NNE) Down 26.1% Since Last Earnings Report?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/why-nano-nuclear-energy-inc-153002004.html",
+     "s": "Zacks",
+     "d": "12/31"
+    },
+    {
+     "t": "Trump’s Energy Department Moves to Block Risky Foreign Grid Batteries and Inverters. That’s Good News for Tesla and GE…",
+     "u": "https://finance.yahoo.com/energy/articles/trump-energy-department-moves-block-131010999.html",
+     "s": "TIKR",
+     "d": "12/27"
+    },
+    {
+     "t": "Musk: Grok Training Has “Massive Power Fluctuations.” That Makes Tesla’s Megapacks Harder for SpaceX to Do Without",
+     "u": "https://finance.yahoo.com/energy/articles/musk-grok-training-massive-power-201940303.html",
+     "s": "TIKR",
+     "d": "12/27"
+    }
+   ]
   },
   {
    "market": "us",
@@ -6687,7 +7881,27 @@
    "per": 21.19,
    "per_fwd": 30.43,
    "pbr": 18.77,
-   "peg": 0.04
+   "peg": 0.04,
+   "news": [
+    {
+     "t": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-street-wrap-analysts-back-080208602.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    },
+    {
+     "t": "GE Vernova stock nearly doubled: Here's what's behind it",
+     "u": "https://finance.yahoo.com/energy/articles/ge-vernova-stock-nearly-doubled-013700859.html",
+     "s": "TheStreet",
+     "d": "12/31"
+    },
+    {
+     "t": "General Electric (GE) Is Back In Focus, But What Is Driving The Attention?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/general-electric-ge-back-focus-210827500.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -6759,7 +7973,27 @@
    "per": 42.46,
    "per_fwd": 22.95,
    "pbr": 6.92,
-   "peg": 2.19
+   "peg": 2.19,
+   "news": [
+    {
+     "t": "Eaton vs. Corning: Which Stock Is a Better Buy for 2027?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/eaton-vs-corning-stock-better-211556082.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "Applied Optoelectronics Is Down 14% in 2026 While Corning Is Up 20%: Which Is the Better Buy?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/applied-optoelectronics-down-14-2026-172716918.html",
+     "s": "TIKR",
+     "d": "12/31"
+    },
+    {
+     "t": "Ciena Is Down 59% From Its June High. What Will It Take to Get Back to $630?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/ciena-down-59-june-high-154059709.html",
+     "s": "TIKR",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -6831,7 +8065,27 @@
    "per": 19.61,
    "per_fwd": -23.54,
    "pbr": 2.78,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "How Quantum Index Inclusion Will Impact D Wave Quantum Stock Investors",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/quantum-index-inclusion-impact-d-080647634.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "IonQ Inc. (IONQ) is Suddenly Surging. Here’s Why",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/ionq-inc-ionq-suddenly-surging-035945399.html",
+     "s": "Insider Monkey",
+     "d": "12/31"
+    },
+    {
+     "t": "New Nasdaq quantum stock tops $2 billion despite generating no revenue",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-quantum-stock-tops-2-020300806.html",
+     "s": "TheStreet",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -6903,7 +8157,27 @@
    "per": 34.07,
    "per_fwd": 19.48,
    "pbr": 27.43,
-   "peg": 1.97
+   "peg": 1.97,
+   "news": [
+    {
+     "t": "Wedbush Flags 2 Stocks as Long-Term Winners in the Memory Boom",
+     "u": "https://finance.yahoo.com/technology/articles/wedbush-flags-2-stocks-long-230855790.html",
+     "s": "GuruFocus.com",
+     "d": "12/31"
+    },
+    {
+     "t": "KLA Is Down 54% From Its June High. What Will It Take to Get Back to $300?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/kla-down-54-june-high-185040430.html",
+     "s": "TIKR",
+     "d": "12/31"
+    },
+    {
+     "t": "KLA and Teradyne Are Both Down 55% From Their Highs: Which Is the Better Buy?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/kla-teradyne-both-down-55-144038253.html",
+     "s": "TIKR",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "us",
@@ -6975,7 +8249,27 @@
    "per": 26.21,
    "per_fwd": 14.33,
    "pbr": 15.79,
-   "peg": 1.52
+   "peg": 1.52,
+   "news": [
+    {
+     "t": "Lam Research (LRCX) Falls More Steeply Than Broader Market: What Investors Need to Know",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/lam-research-lrcx-falls-more-215004601.html",
+     "s": "Zacks",
+     "d": "12/31"
+    },
+    {
+     "t": "Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell’s Buyout Offer",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-gained-11-hedge-194236036.html",
+     "s": "Insider Monkey",
+     "d": "12/31"
+    },
+    {
+     "t": "How Lam Research (LRCX) Made Hedge Funds’ Top 30 Despite Losing 17 Holders in Q3",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/lam-research-lrcx-made-hedge-194051867.html",
+     "s": "Insider Monkey",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -7047,7 +8341,27 @@
    "per": 18.0,
    "per_fwd": 16.57,
    "pbr": 8.73,
-   "peg": 0.71
+   "peg": 0.71,
+   "news": [
+    {
+     "t": "Netflix (NFLX) Could Chase A Risky Acquisition As Growth Slows",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-could-chase-risky-001018106.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "The Dealmaking 3: Top 3 Sports Tech Stories of 2026 – WHOOP, Genius Sports & MLB ABS",
+     "u": "https://finance.yahoo.com/media-advertising/articles/dealmaking-3-top-3-sports-222740618.html",
+     "s": "CorpGov.com",
+     "d": "12/31"
+    },
+    {
+     "t": "Netflix Stock Fell A Third, Its Business Did Not",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/netflix-stock-fell-third-business-201708378.html",
+     "s": "Trefis",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -7119,7 +8433,27 @@
    "per": 40.56,
    "per_fwd": 14.06,
    "pbr": 3.42,
-   "peg": 17.56
+   "peg": 17.56,
+   "news": [
+    {
+     "t": "ON Semiconductor Could Benefit From the AI Power Boom. Wall Street Sees 35% Upside",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-could-benefit-ai-power-202655511.html",
+     "s": "Insider Monkey",
+     "d": "12/31"
+    },
+    {
+     "t": "Navitas Semiconductor Is Down 18% in 2026 While Arm Is Up 56%: Which Is the Better Buy?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/navitas-semiconductor-down-18-2026-190741246.html",
+     "s": "TIKR",
+     "d": "12/31"
+    },
+    {
+     "t": "ON Semiconductor Corp. (ON) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-corp-sees-more-significant-215005115.html",
+     "s": "Zacks",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "us",
@@ -7191,7 +8525,27 @@
    "per": 19.35,
    "per_fwd": 10.44,
    "pbr": 4.67,
-   "peg": 1.75
+   "peg": 1.75,
+   "news": [
+    {
+     "t": "CRWV Stock Heads For December Win — CoreWeave Credit Spread Sinks Into Year-End After $7.3B Liquidity Push",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/crwv-stock-heads-december-win-024901001.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    },
+    {
+     "t": "Why AI hardware wins or loses before customers ever use it",
+     "u": "https://finance.yahoo.com/technology/ai/articles/why-ai-hardware-wins-loses-020300830.html",
+     "s": "TheStreet",
+     "d": "12/31"
+    },
+    {
+     "t": "CGDV's Perfect Dip Record Says Less Than It Seems",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/cgdvs-perfect-dip-record-says-010919926.html",
+     "s": "Trefis",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -7263,7 +8617,27 @@
    "per": null,
    "per_fwd": -22.53,
    "pbr": 3.22,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "How Quantum Index Inclusion Will Impact D Wave Quantum Stock Investors",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/quantum-index-inclusion-impact-d-080647634.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "Stock Market Today, Dec. 30: IonQ Rises, Defying the Broader Market's Decline",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-30-221214633.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "IonQ Owners' Bigger Cost Is New Shares",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/ionq-owners-bigger-cost-shares-212434605.html",
+     "s": "Trefis",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -7335,7 +8709,27 @@
    "per": null,
    "per_fwd": -17.28,
    "pbr": 0.76,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Quantum computing stocks: sentiment, fundamentals, and a relative ranking",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/quantum-computing-stocks-sentiment-fundamentals-210752741.html",
+     "s": "Investing.com",
+     "d": "12/31"
+    },
+    {
+     "t": "‘An Important Operational Milestone,’ Says Rigetti CEO Subodh Kulkarni. The Quantum Stock Has Lost 53% This Year Despit…",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/important-operational-milestone-says-rigetti-150431676.html",
+     "s": "24/7 Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "Quantum Computing (QUBT), Why Is It Drawing Attention Today?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/quantum-computing-qubt-why-drawing-061104538.html",
+     "s": "Simply Wall St.",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "us",
@@ -7407,7 +8801,27 @@
    "per": null,
    "per_fwd": -47.81,
    "pbr": 6.62,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "New Nasdaq quantum stock tops $2 billion despite generating no revenue",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-quantum-stock-tops-2-020300806.html",
+     "s": "TheStreet",
+     "d": "12/31"
+    },
+    {
+     "t": "Rigetti Computing vs. IonQ: Which Is the Better Quantum Computing Stock to Own for the Next 5 Years?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/rigetti-computing-vs-ionq-better-225702545.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "Stock Market Today, Dec. 30: IonQ Rises, Defying the Broader Market's Decline",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-30-221214633.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -7479,7 +8893,27 @@
    "per": 5.68,
    "per_fwd": 3.75,
    "pbr": 1.45,
-   "peg": 0.06
+   "peg": 0.06,
+   "news": [
+    {
+     "t": "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/cash-bribes-restricted-nvidia-chips-061321451.html",
+     "s": "Benzinga",
+     "d": "12/31"
+    },
+    {
+     "t": "Super Micro's Backlog Waits on Customer Build-Outs",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/super-micros-backlog-waits-customer-210424923.html",
+     "s": "Trefis",
+     "d": "12/31"
+    },
+    {
+     "t": "Super Micro (SMCI) Trades at Four Times Earnings. Bargain or Value Trap?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/super-micro-smci-trades-four-204442504.html",
+     "s": "Insider Monkey",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -7551,7 +8985,27 @@
    "per": 22.12,
    "per_fwd": 14.57,
    "pbr": 65.57,
-   "peg": 0.63
+   "peg": 0.63,
+   "news": [
+    {
+     "t": "The Zacks Analyst Blog Highlights Sanmina, Taiwan, Adobe and Applied Materials",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-sanmina-064500557.html",
+     "s": "Zacks",
+     "d": "12/31"
+    },
+    {
+     "t": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
+     "u": "https://finance.yahoo.com/technology/ai/articles/googles-quiet-ai-chip-surge-231016023.html",
+     "s": "GuruFocus.com",
+     "d": "12/31"
+    },
+    {
+     "t": "3 Great Companies on My Watch List for 2027, and the Stock Price I'd Want for Each",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/3-great-companies-watch-list-224401127.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -7623,7 +9077,27 @@
    "per": 50.17,
    "per_fwd": 17.99,
    "pbr": -112.61,
-   "peg": 7.12
+   "peg": 7.12,
+   "news": [
+    {
+     "t": "AbbVie vs. Bristol Myers Squibb: Which Pharma Giant's Stock Is a Better Buy for 2027?",
+     "u": "https://finance.yahoo.com/healthcare/articles/abbvie-vs-bristol-myers-squibb-000501160.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "3 Dividend Pharma Stocks for 2027 With Income and Pipeline Potential",
+     "u": "https://finance.yahoo.com/healthcare/articles/3-dividend-pharma-stocks-2027-155400656.html",
+     "s": "Zacks",
+     "d": "12/31"
+    },
+    {
+     "t": "Should You Sell AbbVie Stock Or Hold It?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/sell-abbvie-stock-hold-143038016.html",
+     "s": "Trefis",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "us",
@@ -7695,7 +9169,27 @@
    "per": 27.41,
    "per_fwd": 18.78,
    "pbr": 17.82,
-   "peg": 2.26
+   "peg": 2.26,
+   "news": [
+    {
+     "t": "Amgen vs. Eli Lilly: Which Pharmaceutical Stock Is a Better Buy for 2027?",
+     "u": "https://finance.yahoo.com/healthcare/articles/amgen-vs-eli-lilly-pharmaceutical-230502886.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "Amgen (AMGN) Is Up 45% This Year. Can MariTide Carry It Further?",
+     "u": "https://finance.yahoo.com/healthcare/articles/amgen-amgn-45-maritide-carry-203754741.html",
+     "s": "Insider Monkey",
+     "d": "12/31"
+    },
+    {
+     "t": "Amgen’s (AMGN) Obesity Drug MariTide Could Be a Game Changer. Hedge Funds Are Taking Notice",
+     "u": "https://finance.yahoo.com/healthcare/articles/amgen-amgn-obesity-drug-maritide-202417617.html",
+     "s": "Insider Monkey",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -7767,7 +9261,27 @@
    "per": 33.34,
    "per_fwd": 22.89,
    "pbr": 49.73,
-   "peg": 0.12
+   "peg": 0.12,
+   "news": [
+    {
+     "t": "Zeta Global vs. AppLovin: Which AI Ad Tech Stock is the Better Buy?",
+     "u": "https://finance.yahoo.com/media-advertising/articles/zeta-global-vs-applovin-ai-172300429.html",
+     "s": "Zacks",
+     "d": "12/31"
+    },
+    {
+     "t": "Newmont vs. AppLovin: Gold-Miner Hedge vs. Whale 13F Darling—Pick Your 2027 Shock Absorber",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/newmont-vs-applovin-gold-miner-134537239.html",
+     "s": "24/7 Wall St.",
+     "d": "12/30"
+    },
+    {
+     "t": "AppLovin Corporation (APP) Is a Trending Stock: Facts to Know Before Betting on It",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/applovin-corporation-app-trending-stock-130006325.html",
+     "s": "Zacks",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "us",
@@ -7839,7 +9353,27 @@
    "per": 42.29,
    "per_fwd": 12.78,
    "pbr": 16.74,
-   "peg": 0.97
+   "peg": 0.97,
+   "news": [
+    {
+     "t": "VanEck Reveals 6 Stocks To Watch For 2027",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/vaneck-reveals-6-stocks-watch-050000400.html",
+     "s": "BeInCrypto",
+     "d": "12/31"
+    },
+    {
+     "t": "Broadcom vs. Dell Technologies: Which AI-Driven Stock Is a Better Buy for 2027?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/broadcom-vs-dell-technologies-ai-012003225.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "CGDV's Perfect Dip Record Says Less Than It Seems",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/cgdvs-perfect-dip-record-says-010919926.html",
+     "s": "Trefis",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -7911,7 +9445,27 @@
    "per": 36.54,
    "per_fwd": 22.71,
    "pbr": 10.48,
-   "peg": 5.18
+   "peg": 5.18,
+   "news": [
+    {
+     "t": "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns",
+     "u": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-sees-fresh-000931989.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "Why Cisco Stock Bumped Higher Today",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/why-cisco-stock-bumped-higher-000630131.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "You Haven't Missed Cisco, But The Bar Is High",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/havent-missed-cisco-bar-high-215548691.html",
+     "s": "Trefis",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -7983,7 +9537,27 @@
    "per": 24.37,
    "per_fwd": 21.54,
    "pbr": 7.6,
-   "peg": 0.97
+   "peg": 0.97,
+   "news": [
+    {
+     "t": "What IBM's Quantum Expansion Means For Shareholders",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/ibms-quantum-expansion-means-shareholders-042047762.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "Quantum computing stocks: sentiment, fundamentals, and a relative ranking",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/quantum-computing-stocks-sentiment-fundamentals-210752741.html",
+     "s": "Investing.com",
+     "d": "12/31"
+    },
+    {
+     "t": "Can IBM Accelerate Quantum Innovation Through Its California Deal?",
+     "u": "https://finance.yahoo.com/technology/ai/articles/ibm-accelerate-quantum-innovation-california-135400479.html",
+     "s": "Zacks",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "us",
@@ -8055,7 +9629,27 @@
    "per": 22.53,
    "per_fwd": 19.04,
    "pbr": 14.5,
-   "peg": 4.16
+   "peg": 4.16,
+   "news": [
+    {
+     "t": "Lockheed Martin Unit Awarded US Air Force Contract Modification",
+     "u": "https://finance.yahoo.com/technology/articles/lockheed-martin-unit-awarded-us-225314316.html",
+     "s": "MT Newswires",
+     "d": "12/31"
+    },
+    {
+     "t": "Lockheed Martin (LMT) Advances While Market Declines: Some Information for Investors",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-lmt-advances-while-220005846.html",
+     "s": "Zacks",
+     "d": "12/31"
+    },
+    {
+     "t": "These 3 Defense Dividend Stocks Have Record Backlogs and Keep Giving Investors a Raise",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/3-defense-dividend-stocks-record-191713089.html",
+     "s": "24/7 Wall St.",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -8127,7 +9721,27 @@
    "per": 35.4,
    "per_fwd": 29.18,
    "pbr": 87.37,
-   "peg": 1.92
+   "peg": 1.92,
+   "news": [
+    {
+     "t": "What Is Putting Mastercard (MA) Back In The Spotlight?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/putting-mastercard-ma-back-spotlight-220708160.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "Bank Stocks Fell Into a Bear Market. 4 Financial Stocks to Buy That Are Within 5% of Their Highs.",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/bank-stocks-fell-bear-market-213501860.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "Mastercard (MA) Is Betting on AI-Powered Payments. Hedge Funds Are Taking Notice",
+     "u": "https://finance.yahoo.com/technology/ai/articles/mastercard-ma-betting-ai-powered-202317401.html",
+     "s": "Insider Monkey",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -8199,7 +9813,27 @@
    "per": 18.55,
    "per_fwd": 19.62,
    "pbr": 4.47,
-   "peg": 8.69
+   "peg": 8.69,
+   "news": [
+    {
+     "t": "Northrop Grumman (NOC) Just Put Itself Back In The Spotlight",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/northrop-grumman-noc-just-put-051016106.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "These 3 Defense Dividend Stocks Have Record Backlogs and Keep Giving Investors a Raise",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/3-defense-dividend-stocks-record-191713089.html",
+     "s": "24/7 Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "Is Boeing Stock Still Worth Holding? $100,000 Became $79,000",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/boeing-stock-still-worth-holding-142524527.html",
+     "s": "Trefis",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "us",
@@ -8271,7 +9905,27 @@
    "per": 917.4,
    "per_fwd": 106.11,
    "pbr": 14.94,
-   "peg": 17.0
+   "peg": 17.0,
+   "news": [
+    {
+     "t": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-street-wrap-analysts-back-080208602.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    },
+    {
+     "t": "Gen Digital (GEN) Breaks New Ground With Shares at an All-Time High",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/gen-digital-gen-breaks-ground-040644184.html",
+     "s": "Insider Monkey",
+     "d": "12/31"
+    },
+    {
+     "t": "Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B, Says S3 Partners",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/gemini-code-theft-triggers-cybersecurity-232250783.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -8343,7 +9997,27 @@
    "per": 38.23,
    "per_fwd": 26.09,
    "pbr": 4.9,
-   "peg": 18.01
+   "peg": 18.01,
+   "news": [
+    {
+     "t": "Thermo Fisher (TMO) and ASML Each Had 125 Hedge Fund Holders. ASML Led by $8 Billion in Holdings",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/thermo-fisher-tmo-asml-had-194001871.html",
+     "s": "Insider Monkey",
+     "d": "12/31"
+    },
+    {
+     "t": "$1 Million In XLV Or GLD Became About $3 Million In Ten Years",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/1-million-xlv-gld-became-144007487.html",
+     "s": "Trefis",
+     "d": "12/30"
+    },
+    {
+     "t": "Should Investors Add TMO Stock to Their Portfolios Now?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/investors-add-tmo-stock-portfolios-122200754.html",
+     "s": "Zacks",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "us",
@@ -8415,7 +10089,27 @@
    "per": null,
    "per_fwd": 53.5,
    "pbr": 17.88,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
+     "u": "https://finance.yahoo.com/technology/ai/articles/zscaler-ceo-says-ai-attacks-015515508.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    },
+    {
+     "t": "Why Zscaler Stock Now Moves Almost in Step With CrowdStrike",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/why-zscaler-stock-now-moves-215015648.html",
+     "s": "GuruFocus.com",
+     "d": "12/31"
+    },
+    {
+     "t": "Zscaler Stock Just Hit a New 52-Week High. Here’s What Barchart’s Options Data Says Could Come Next",
+     "u": "https://finance.yahoo.com/markets/options/articles/zscaler-stock-just-hit-52-214057985.html",
+     "s": "Barchart",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -8490,7 +10184,27 @@
    "per": null,
    "per_fwd": -367.84,
    "pbr": -2.25,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Anthropic PBC (ANT) Could Be 94% Overvalued After Everli Partnership News",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/anthropic-pbc-ant-could-94-080613800.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-street-wrap-analysts-back-080208602.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    },
+    {
+     "t": "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/anthropic-jumped-13-joining-nasdaq-065002059.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -8562,7 +10276,27 @@
    "per": 22.53,
    "per_fwd": 20.71,
    "pbr": 17.86,
-   "peg": 233.38
+   "peg": 233.38,
+   "news": [
+    {
+     "t": "The Smartest Dividend Stocks to Buy With $2,000 Right Now",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/smartest-dividend-stocks-buy-2-052002003.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "New Year’s Day 2027: What’s open & what’s closed?",
+     "u": "https://finance.yahoo.com/small-business/articles/day-2027-open-closed-223942726.html",
+     "s": "TheStreet",
+     "d": "12/31"
+    },
+    {
+     "t": "Home Depot (HD) Falls More Steeply Than Broader Market: What Investors Need to Know",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-falls-more-214504887.html",
+     "s": "Zacks",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -8634,7 +10368,27 @@
    "per": null,
    "per_fwd": 15.47,
    "pbr": 12.29,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell’s Buyout Offer",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-gained-11-hedge-194236036.html",
+     "s": "Insider Monkey",
+     "d": "12/31"
+    },
+    {
+     "t": "This AI Infrastructure Company Is Betting on Light to Solve a Growing Data Center Problem",
+     "u": "https://finance.yahoo.com/technology/ai/articles/ai-infrastructure-company-betting-light-194200539.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "SanDisk (SNDK) Generated 44% of Sales From Data Centers, Up From 12% a Year Earlier",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-generated-44-sales-194150067.html",
+     "s": "Insider Monkey",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us",
@@ -8706,7 +10460,27 @@
    "per": 98.73,
    "per_fwd": 18.23,
    "pbr": 7.27,
-   "peg": 18.37
+   "peg": 18.37,
+   "news": [
+    {
+     "t": "A “Shortage of DSP Chips” Is Credo’s Opening Against Marvell’s Estimated 60% to 70% Share",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/shortage-dsp-chips-credo-opening-213638552.html",
+     "s": "TIKR",
+     "d": "12/31"
+    },
+    {
+     "t": "Nvidia’s AI Chip Dominance Faces a 2027 Inference Test",
+     "u": "https://finance.yahoo.com/technology/ai/articles/nvidia-ai-chip-dominance-faces-201532121.html",
+     "s": "24/7 Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "Michael Burry Swapped His NVIDIA Calls for Broadcom Last Week. Broadcom Has Climbed 26% in a Month, While NVIDIA Is Fal…",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-swapped-nvidia-calls-195632474.html",
+     "s": "24/7 Wall St.",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -8778,7 +10552,27 @@
    "per": 14.29,
    "per_fwd": 13.47,
    "pbr": 0.84,
-   "peg": 2.23
+   "peg": 2.23,
+   "news": [
+    {
+     "t": "AI 에이전트 ‘버드’ 키우는 네이버, 건당 6원에 웹사이트 조작하는...",
+     "u": "https://n.news.naver.com/mnews/article/366/0001215167",
+     "s": "조선비즈",
+     "d": "12/31"
+    },
+    {
+     "t": "네이버 AI ‘버드’, 소상공인 매장 관리까지…쿠폰·매출 분석 지원",
+     "u": "https://n.news.naver.com/mnews/article/366/0001215164",
+     "s": "조선비즈",
+     "d": "12/31"
+    },
+    {
+     "t": "[마켓인]네이버도 유진도 막혔다…연말 M&A 덮친 규제 리스크",
+     "u": "https://n.news.naver.com/mnews/article/018/0006433446",
+     "s": "이데일리",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -8850,7 +10644,27 @@
    "per": 238.58,
    "per_fwd": null,
    "pbr": 10.46,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "개인 '삼전닉스' 사고 ‘셀트리온’ 팔고…외국인과 정반대 행보",
+     "u": "https://n.news.naver.com/mnews/article/018/0006433375",
+     "s": "이데일리",
+     "d": "12/31"
+    },
+    {
+     "t": "작년엔 3종목 있었는데…10배 수익 '텐베거' 올해는 無",
+     "u": "https://n.news.naver.com/mnews/article/003/0014416615",
+     "s": "뉴시스",
+     "d": "12/31"
+    },
+    {
+     "t": "올해 수익률 왕좌, 6배 뛴 대한광통신…안철수 '안랩'도 537%↑",
+     "u": "https://n.news.naver.com/mnews/article/003/0014416312",
+     "s": "뉴시스",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -8922,7 +10736,27 @@
    "per": 7.38,
    "per_fwd": 6.76,
    "pbr": 0.56,
-   "peg": 0.74
+   "peg": 0.74,
+   "news": [
+    {
+     "t": "'최대 40개월치 월급' 내건 농협은행…599명 명예퇴직",
+     "u": "https://n.news.naver.com/mnews/article/586/0000145463",
+     "s": "시사저널",
+     "d": "12/31"
+    },
+    {
+     "t": "전열 정비 마친 4대銀… 연금·WM 키우고, 디지털자산 선점",
+     "u": "https://n.news.naver.com/mnews/article/014/0005627387",
+     "s": "파이낸셜뉴스",
+     "d": "12/31"
+    },
+    {
+     "t": "신한·하나·우리銀, 신용대출 한도 ‘연소득’으로 되돌린다",
+     "u": "https://n.news.naver.com/mnews/article/011/0004698512",
+     "s": "서울경제",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -8994,7 +10828,27 @@
    "per": 4.32,
    "per_fwd": 3.19,
    "pbr": 2.6,
-   "peg": 0.09
+   "peg": 0.09,
+   "news": [
+    {
+     "t": "삼성전자·SK하이닉스 中 공장 장비 반입 美 승인, 해 넘길 듯",
+     "u": "https://n.news.naver.com/mnews/article/366/0001215174",
+     "s": "조선비즈",
+     "d": "12/31"
+    },
+    {
+     "t": "목표가 하향 리포트 50% 급증…반도체·車 ‘희비’",
+     "u": "https://n.news.naver.com/mnews/article/011/0004698504",
+     "s": "서울경제",
+     "d": "12/31"
+    },
+    {
+     "t": "경제에 목소리 낸 한동훈 “코스피 수치는 목표 아닌 결과였어야”",
+     "u": "https://n.news.naver.com/mnews/article/029/0003067213",
+     "s": "디지털타임스",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -9066,7 +10920,27 @@
    "per": 54.79,
    "per_fwd": 39.45,
    "pbr": 6.56,
-   "peg": 1.01
+   "peg": 1.01,
+   "news": [
+    {
+     "t": "목표가 하향 리포트 50% 급증…반도체·車 ‘희비’",
+     "u": "https://n.news.naver.com/mnews/article/011/0004698504",
+     "s": "서울경제",
+     "d": "12/31"
+    },
+    {
+     "t": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망",
+     "u": "https://n.news.naver.com/mnews/article/015/0005371948",
+     "s": "한국경제",
+     "d": "12/31"
+    },
+    {
+     "t": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 31일)",
+     "u": "https://n.news.naver.com/mnews/article/015/0005371934",
+     "s": "한국경제",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -9138,7 +11012,27 @@
    "per": 2.11,
    "per_fwd": 1.73,
    "pbr": 1.36,
-   "peg": 0.08
+   "peg": 0.08,
+   "news": [
+    {
+     "t": "기승전 반도체…10위권서 사라진 '조방원' [2026 증시 결산]",
+     "u": "https://n.news.naver.com/mnews/article/586/0000145428",
+     "s": "시사저널",
+     "d": "12/31"
+    },
+    {
+     "t": "개인 '삼전닉스' 사고 ‘셀트리온’ 팔고…외국인과 정반대 행보",
+     "u": "https://n.news.naver.com/mnews/article/018/0006433375",
+     "s": "이데일리",
+     "d": "12/31"
+    },
+    {
+     "t": "반도체가 끌고 전쟁이 갈랐다…재계 달라진 돈벌이 순위 [2026 기업 결...",
+     "u": "https://n.news.naver.com/mnews/article/586/0000145419",
+     "s": "시사저널",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -9210,7 +11104,27 @@
    "per": 65.74,
    "per_fwd": 44.59,
    "pbr": 1.62,
-   "peg": 0.94
+   "peg": 0.94,
+   "news": [
+    {
+     "t": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망",
+     "u": "https://n.news.naver.com/mnews/article/015/0005371948",
+     "s": "한국경제",
+     "d": "12/31"
+    },
+    {
+     "t": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 31일)",
+     "u": "https://n.news.naver.com/mnews/article/015/0005371934",
+     "s": "한국경제",
+     "d": "12/31"
+    },
+    {
+     "t": "10조 양극재 계약이 1.6조 ‘뚝’…K배터리, 삼원계 줄이고 LFP 속도전",
+     "u": "https://n.news.naver.com/mnews/article/018/0006433373",
+     "s": "이데일리",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -9282,7 +11196,27 @@
    "per": 63.16,
    "per_fwd": 48.59,
    "pbr": 24.68,
-   "peg": 1.62
+   "peg": 1.62,
+   "news": [
+    {
+     "t": "개인 '삼전닉스' 사고 ‘셀트리온’ 팔고…외국인과 정반대 행보",
+     "u": "https://n.news.naver.com/mnews/article/018/0006433375",
+     "s": "이데일리",
+     "d": "12/31"
+    },
+    {
+     "t": "[격변 2026] 기술수출 20조 넘겼는데…제약업계 덮친 '약가 인하'",
+     "u": "https://n.news.naver.com/mnews/article/119/0003172875",
+     "s": "데일리안",
+     "d": "12/31"
+    },
+    {
+     "t": "“올해 232조 넘게 팔았다”…국장 떠난 외국인, 그래도 ‘이것’은 ...",
+     "u": "https://n.news.naver.com/mnews/article/009/0005785234",
+     "s": "매일경제",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -9354,7 +11288,27 @@
    "per": 13.87,
    "per_fwd": 11.7,
    "pbr": 0.8,
-   "peg": 0.63
+   "peg": 0.63,
+   "news": [
+    {
+     "t": "실손·자동차보험 개편, 카드사 고금리 충격...금융권 덮친 해킹 사태...",
+     "u": "https://n.news.naver.com/mnews/article/123/0002397275",
+     "s": "조세일보",
+     "d": "12/31"
+    },
+    {
+     "t": "신동빈·현정은·황병우…2027년 '붉은 양의 해' 양띠 리더 누구?",
+     "u": "https://n.news.naver.com/mnews/article/421/0009375114",
+     "s": "뉴스1",
+     "d": "12/31"
+    },
+    {
+     "t": "올해 생보사 배타적사용권 2배 증가…삼성생명·한화손보 업권 최다",
+     "u": "https://n.news.naver.com/mnews/article/003/0014417463",
+     "s": "뉴시스",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -9426,7 +11380,27 @@
    "per": 8.69,
    "per_fwd": 7.44,
    "pbr": 0.87,
-   "peg": 0.44
+   "peg": 0.44,
+   "news": [
+    {
+     "t": "“올해 232조 넘게 팔았다”…국장 떠난 외국인, 그래도 ‘이것’은 ...",
+     "u": "https://n.news.naver.com/mnews/article/009/0005785234",
+     "s": "매일경제",
+     "d": "12/31"
+    },
+    {
+     "t": "올해 증시 막 내렸다…개미가 가장 많이 사고 판 종목은?",
+     "u": "https://n.news.naver.com/mnews/article/119/0003172632",
+     "s": "데일리안",
+     "d": "12/31"
+    },
+    {
+     "t": "“쓰던 배도 친환경으로”…K조선·해운, 친환경 선박 전환 박차",
+     "u": "https://n.news.naver.com/mnews/article/018/0006432852",
+     "s": "이데일리",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -9498,7 +11472,27 @@
    "per": 36.8,
    "per_fwd": 27.26,
    "pbr": 1.18,
-   "peg": 0.78
+   "peg": 0.78,
+   "news": [
+    {
+     "t": "목표가 하향 리포트 50% 급증…반도체·車 ‘희비’",
+     "u": "https://n.news.naver.com/mnews/article/011/0004698504",
+     "s": "서울경제",
+     "d": "12/31"
+    },
+    {
+     "t": "휴게소 커피 2000원 이하 판매… 편의점 24시간 운영 [새해 이렇게 달...",
+     "u": "https://n.news.naver.com/mnews/article/014/0005627370",
+     "s": "파이낸셜뉴스",
+     "d": "12/31"
+    },
+    {
+     "t": "네이버·두나무 결합 불허에 여야 비판…박민규·이복현 쓴소리(종합...",
+     "u": "https://n.news.naver.com/mnews/article/018/0006433466",
+     "s": "이데일리",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -9570,7 +11564,27 @@
    "per": 9.94,
    "per_fwd": 9.96,
    "pbr": 1.56,
-   "peg": -61.88
+   "peg": -61.88,
+   "news": [
+    {
+     "t": "[단독] 보스턴다이내믹스, 1조 유상증자 추진",
+     "u": "https://n.news.naver.com/mnews/article/015/0005371597",
+     "s": "한국경제",
+     "d": "12/30"
+    },
+    {
+     "t": "[2026 증시 결산]'대박' 반도체 빼곤 대부분 내수株…'최악' K콘텐츠",
+     "u": "https://n.news.naver.com/mnews/article/277/0005862393",
+     "s": "아시아경제",
+     "d": "12/30"
+    },
+    {
+     "t": "중고차 시장도 실속이 대세…가성비 좋은 경차 지금 팔때",
+     "u": "https://n.news.naver.com/mnews/article/015/0005370947",
+     "s": "한국경제",
+     "d": "12/29"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -9642,7 +11656,27 @@
    "per": 30.55,
    "per_fwd": 16.7,
    "pbr": 4.18,
-   "peg": 0.2
+   "peg": 0.2,
+   "news": [
+    {
+     "t": "대웅그룹 부사장 4명 인사…신약 개발·글로벌 생산 역량 강화",
+     "u": "https://n.news.naver.com/mnews/article/009/0005785379",
+     "s": "매일경제",
+     "d": "12/31"
+    },
+    {
+     "t": "AI 신약개발 경쟁 본격화⋯국내 제약사 저마다 다른 승부수",
+     "u": "https://n.news.naver.com/mnews/article/296/0000109297",
+     "s": "코메디닷컴",
+     "d": "12/31"
+    },
+    {
+     "t": "한미사이언스, 무가당 두유 누적 827만팩 판매",
+     "u": "https://n.news.naver.com/mnews/article/366/0001215149",
+     "s": "조선비즈",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -9714,7 +11748,27 @@
    "per": 15.14,
    "per_fwd": 15.36,
    "pbr": 2.82,
-   "peg": -10.68
+   "peg": -10.68,
+   "news": [
+    {
+     "t": "[CES 2027] 먹고 자고 꾸미는 일상까지⋯AI에 빠진 뷰티·헬스케어",
+     "u": "https://n.news.naver.com/mnews/article/031/0001088694",
+     "s": "아이뉴스24",
+     "d": "12/31"
+    },
+    {
+     "t": "수출은 K뷰티 브랜드가 이끌었는데… 주가는 ‘화장품 공장’이 날았...",
+     "u": "https://n.news.naver.com/mnews/article/366/0001215063",
+     "s": "조선비즈",
+     "d": "12/31"
+    },
+    {
+     "t": "67년생 유태영부터 91년생 권인구까지…패션·뷰티업계 양띠 경영인 누...",
+     "u": "https://n.news.naver.com/mnews/article/629/0000566738",
+     "s": "더팩트",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -9786,7 +11840,27 @@
    "per": 43.16,
    "per_fwd": 40.54,
    "pbr": 8.52,
-   "peg": 6.28
+   "peg": 6.28,
+   "news": [
+    {
+     "t": "[초기술강국 α 알파코리아] AI가 세포 관리, 로봇이 시료 운송 … 삼...",
+     "u": "https://n.news.naver.com/mnews/article/009/0005785457",
+     "s": "매일경제",
+     "d": "12/31"
+    },
+    {
+     "t": "기업 공시 [12월 31일]",
+     "u": "https://n.news.naver.com/mnews/article/011/0004698474",
+     "s": "서울경제",
+     "d": "12/31"
+    },
+    {
+     "t": "삼성바이오, 스위스 CDMO 기업 인수 일정 한 달 연기",
+     "u": "https://n.news.naver.com/mnews/article/366/0001215144",
+     "s": "조선비즈",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -9858,7 +11932,27 @@
    "per": 15.88,
    "per_fwd": 17.01,
    "pbr": 1.77,
-   "peg": -2.56
+   "peg": -2.56,
+   "news": [
+    {
+     "t": "허장현 강원테크노파크 원장, 3년9개월 임기 마치고 퇴임",
+     "u": "https://n.news.naver.com/mnews/article/087/0001241693",
+     "s": "강원일보",
+     "d": "12/30"
+    },
+    {
+     "t": "방경만 KT&G 사장, 글로벌 확장·주주환원으로 성장 선순환 구축[2026 ...",
+     "u": "https://n.news.naver.com/mnews/article/050/0000115086",
+     "s": "한경비즈니스",
+     "d": "12/30"
+    },
+    {
+     "t": "오늘의 메모[12월 30일]",
+     "u": "https://n.news.naver.com/mnews/article/011/0004697527",
+     "s": "서울경제",
+     "d": "12/29"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -9930,7 +12024,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": 82.88,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "[CES 2027] 개막 D-7 中서 등장한 미녀 로봇 '노라'",
+     "u": "https://n.news.naver.com/mnews/article/031/0001088695",
+     "s": "아이뉴스24",
+     "d": "12/31"
+    },
+    {
+     "t": "中 물량공세 맞선 K로봇…몸체부터 두뇌까지 CES 총출동",
+     "u": "https://n.news.naver.com/mnews/article/119/0003172871",
+     "s": "데일리안",
+     "d": "12/31"
+    },
+    {
+     "t": "코스피 9천선 밟고 5천선 마감…다사다난했던 한 해 [어제장 오늘장]",
+     "u": "https://n.news.naver.com/mnews/article/374/0000552257",
+     "s": "SBS Biz",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -10002,7 +12116,27 @@
    "per": null,
    "per_fwd": 416.35,
    "pbr": 2.17,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "박정희는 왜 컬러TV를 허용하지 않았을까... 읽히지 못한 간곡한 편지...",
+     "u": "https://n.news.naver.com/mnews/article/469/0000974763",
+     "s": "한국일보",
+     "d": "12/31"
+    },
+    {
+     "t": "트럼프, 1월 1일부터 구리 관세 15%…구리값 급등, 韓영향은?",
+     "u": "https://n.news.naver.com/mnews/article/018/0006433333",
+     "s": "이데일리",
+     "d": "12/31"
+    },
+    {
+     "t": "ETF 하락률 1~7위가 하이닉스 단종레",
+     "u": "https://n.news.naver.com/mnews/article/015/0005371540",
+     "s": "한국경제",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -10074,7 +12208,27 @@
    "per": 5.55,
    "per_fwd": 3.91,
    "pbr": 1.9,
-   "peg": 0.09
+   "peg": 0.09,
+   "news": [
+    {
+     "t": "AI 투자 열기에 역풍 맞은 中 스마트폰…가성비 하락",
+     "u": "https://n.news.naver.com/mnews/article/018/0006433477",
+     "s": "이데일리",
+     "d": "12/31"
+    },
+    {
+     "t": "삼성·SK하이닉스 中공장 장비 반입 허가 오늘 만료…美 승인 지연에...",
+     "u": "https://n.news.naver.com/mnews/article/025/0003576586",
+     "s": "중앙일보",
+     "d": "12/31"
+    },
+    {
+     "t": "[비즈톡톡] 내년 스마트폰 2대 중 1대는 AI폰… 삼성·애플, AI로 돈 벌...",
+     "u": "https://n.news.naver.com/mnews/article/366/0001215173",
+     "s": "조선비즈",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -10146,7 +12300,27 @@
    "per": 50.79,
    "per_fwd": 42.1,
    "pbr": 9.31,
-   "peg": 2.04
+   "peg": 2.04,
+   "news": [
+    {
+     "t": "\"내년 코스피 7000 회복 기대…반도체·전력·건설·로봇 주목하라\"",
+     "u": "https://n.news.naver.com/mnews/article/003/0014417679",
+     "s": "뉴시스",
+     "d": "12/31"
+    },
+    {
+     "t": "미 블룸에너지와 ‘AI 전력동맹’… 함께 실적 ‘쑥’",
+     "u": "https://n.news.naver.com/mnews/article/469/0000974759",
+     "s": "한국일보",
+     "d": "12/31"
+    },
+    {
+     "t": "2027년 재계 세대교체…'젊은 오너家' 경영 보폭 넓힌다",
+     "u": "https://n.news.naver.com/mnews/article/138/0002253886",
+     "s": "디지털데일리",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -10218,7 +12392,27 @@
    "per": 26.44,
    "per_fwd": 24.3,
    "pbr": 3.46,
-   "peg": 2.75
+   "peg": 2.75,
+   "news": [
+    {
+     "t": "\"완전자동 자주포\" … 한화에어로 'K9A2' 개발 마쳤다",
+     "u": "https://n.news.naver.com/mnews/article/009/0005785414",
+     "s": "매일경제",
+     "d": "12/31"
+    },
+    {
+     "t": "한화에어로, K9 자주포 성능개량 K9A2 개발 완료",
+     "u": "https://n.news.naver.com/mnews/article/374/0000552358",
+     "s": "SBS Biz",
+     "d": "12/31"
+    },
+    {
+     "t": "[2026결산]히트작 터지고, 주인 바뀌고...게임계 흔든 10가지 소식",
+     "u": "https://n.news.naver.com/mnews/article/236/0000258814",
+     "s": "포모스",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -10290,7 +12484,27 @@
    "per": 3.55,
    "per_fwd": 6.15,
    "pbr": 0.35,
-   "peg": -0.15
+   "peg": -0.15,
+   "news": [
+    {
+     "t": "[2026 에너지·친환경 기술大賞] 패트론엔젤, 산업현장 맞춤형 ‘안전...",
+     "u": "https://n.news.naver.com/mnews/article/025/0003576582",
+     "s": "중앙일보",
+     "d": "12/31"
+    },
+    {
+     "t": "홈플러스, 1월 전 매장 '셧다운' 예고… 입점업체에 철수 통보",
+     "u": "https://n.news.naver.com/mnews/article/088/0001048893",
+     "s": "매일신문",
+     "d": "12/31"
+    },
+    {
+     "t": "개인 '삼전닉스' 사고 ‘셀트리온’ 팔고…외국인과 정반대 행보",
+     "u": "https://n.news.naver.com/mnews/article/018/0006433375",
+     "s": "이데일리",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -10362,7 +12576,27 @@
    "per": 12.15,
    "per_fwd": 11.6,
    "pbr": 1.03,
-   "peg": 2.44
+   "peg": 2.44,
+   "news": [
+    {
+     "t": "휴게소 커피 2000원 이하 판매… 편의점 24시간 운영 [새해 이렇게 달...",
+     "u": "https://n.news.naver.com/mnews/article/014/0005627370",
+     "s": "파이낸셜뉴스",
+     "d": "12/31"
+    },
+    {
+     "t": "통신 3사 ‘인공지능 데이터센터’에 투자 늘린다",
+     "u": "https://n.news.naver.com/mnews/article/082/0001414411",
+     "s": "부산일보",
+     "d": "12/31"
+    },
+    {
+     "t": "KT 이음큐브, KTX 조회부터 결제·발권까지 한 번에 가능",
+     "u": "https://n.news.naver.com/mnews/article/018/0006433454",
+     "s": "이데일리",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -10434,7 +12668,27 @@
    "per": 9.65,
    "per_fwd": 8.52,
    "pbr": 0.61,
-   "peg": 0.65
+   "peg": 0.65,
+   "news": [
+    {
+     "t": "휴게소 커피 2000원 이하 판매… 편의점 24시간 운영 [새해 이렇게 달...",
+     "u": "https://n.news.naver.com/mnews/article/014/0005627370",
+     "s": "파이낸셜뉴스",
+     "d": "12/31"
+    },
+    {
+     "t": "통신 3사 ‘인공지능 데이터센터’에 투자 늘린다",
+     "u": "https://n.news.naver.com/mnews/article/082/0001414411",
+     "s": "부산일보",
+     "d": "12/31"
+    },
+    {
+     "t": "KT 이음큐브, KTX 조회부터 결제·발권까지 한 번에 가능",
+     "u": "https://n.news.naver.com/mnews/article/018/0006433454",
+     "s": "이데일리",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -10506,7 +12760,27 @@
    "per": 80.72,
    "per_fwd": null,
    "pbr": 19.66,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "올해 증시 막 내렸다…개미가 가장 많이 사고 판 종목은?",
+     "u": "https://n.news.naver.com/mnews/article/119/0003172632",
+     "s": "데일리안",
+     "d": "12/31"
+    },
+    {
+     "t": "중국에 판 韓 반도체 장비, 수리도 美 허락받아야 하나",
+     "u": "https://n.news.naver.com/mnews/article/037/0000039426",
+     "s": "주간동아",
+     "d": "12/31"
+    },
+    {
+     "t": "'삼전닉스' 포모에 코스닥 팔았는데…엇박자 개미 계좌 '피바람'",
+     "u": "https://n.news.naver.com/mnews/article/421/0009373808",
+     "s": "뉴스1",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -10578,7 +12852,27 @@
    "per": 8.99,
    "per_fwd": 7.03,
    "pbr": 2.81,
-   "peg": 0.25
+   "peg": 0.25,
+   "news": [
+    {
+     "t": "“금값 추락에” 명암 엇갈린 산업계",
+     "u": "https://n.news.naver.com/mnews/article/050/0000115137",
+     "s": "한경비즈니스",
+     "d": "12/30"
+    },
+    {
+     "t": "개미 '빚투 26조' 다시 늘었다…삼전닉스 기대 접고 '로봇'에 베팅",
+     "u": "https://n.news.naver.com/mnews/article/421/0009369096",
+     "s": "뉴스1",
+     "d": "12/29"
+    },
+    {
+     "t": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 24일)",
+     "u": "https://n.news.naver.com/mnews/article/015/0005369492",
+     "s": "한국경제",
+     "d": "12/24"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -10650,7 +12944,27 @@
    "per": 6.23,
    "per_fwd": null,
    "pbr": 3.26,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "넥스트레이드, 내년 1분기 거래 종목 630개로 확대…카카오 등 90개 편...",
+     "u": "https://n.news.naver.com/mnews/article/011/0004696341",
+     "s": "서울경제",
+     "d": "12/24"
+    },
+    {
+     "t": "연말 숏커버링 기대감에…공매도 잔고 상위 종목 '주목'",
+     "u": "https://n.news.naver.com/mnews/article/003/0014398132",
+     "s": "뉴시스",
+     "d": "12/22"
+    },
+    {
+     "t": "“팹리스도 수출 효자” 제주반도체 4억·파두 1억불",
+     "u": "https://n.news.naver.com/mnews/article/050/0000114480",
+     "s": "한경비즈니스",
+     "d": "12/14"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -10722,7 +13036,27 @@
    "per": 24.55,
    "per_fwd": 24.0,
    "pbr": 8.96,
-   "peg": 10.49
+   "peg": 10.49,
+   "news": [
+    {
+     "t": "\"내년 코스피 7000 회복 기대…반도체·전력·건설·로봇 주목하라\"",
+     "u": "https://n.news.naver.com/mnews/article/003/0014417679",
+     "s": "뉴시스",
+     "d": "12/31"
+    },
+    {
+     "t": "HD현대일렉, 신영덕풍력발전에 EPC 공급…2225억원 규모",
+     "u": "https://n.news.naver.com/mnews/article/011/0004698431",
+     "s": "서울경제",
+     "d": "12/31"
+    },
+    {
+     "t": "\"제조AX, 아직 60점 수준\"…매출·이익·경쟁력으로 증명해야",
+     "u": "https://n.news.naver.com/mnews/article/092/0002451503",
+     "s": "지디넷코리아",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -10794,7 +13128,27 @@
    "per": 24.25,
    "per_fwd": 20.91,
    "pbr": 17.08,
-   "peg": 1.31
+   "peg": 1.31,
+   "news": [
+    {
+     "t": "[CES 2027] 먹고 자고 꾸미는 일상까지⋯AI에 빠진 뷰티·헬스케어",
+     "u": "https://n.news.naver.com/mnews/article/031/0001088694",
+     "s": "아이뉴스24",
+     "d": "12/31"
+    },
+    {
+     "t": "“올해 232조 넘게 팔았다”…국장 떠난 외국인, 그래도 ‘이것’은 ...",
+     "u": "https://n.news.naver.com/mnews/article/009/0005785234",
+     "s": "매일경제",
+     "d": "12/31"
+    },
+    {
+     "t": "에이피알메디큐브, 약국 유통 제품군 확대",
+     "u": "https://n.news.naver.com/mnews/article/029/0003067177",
+     "s": "디지털타임스",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -10866,7 +13220,27 @@
    "per": 11.82,
    "per_fwd": 10.63,
    "pbr": 2.9,
-   "peg": 0.95
+   "peg": 0.95,
+   "news": [
+    {
+     "t": "[초기술강국 α 알파코리아] 데이터센터 지키는 괴물 발전기 … K엔진...",
+     "u": "https://n.news.naver.com/mnews/article/009/0005785458",
+     "s": "매일경제",
+     "d": "12/31"
+    },
+    {
+     "t": "기승전 반도체…10위권서 사라진 '조방원' [2026 증시 결산]",
+     "u": "https://n.news.naver.com/mnews/article/586/0000145428",
+     "s": "시사저널",
+     "d": "12/31"
+    },
+    {
+     "t": "HD현대중공업, 3만7000명에 성과금 5000억원",
+     "u": "https://n.news.naver.com/mnews/article/417/0001169868",
+     "s": "시대신문",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -10938,7 +13312,27 @@
    "per": 24.73,
    "per_fwd": 19.83,
    "pbr": 5.96,
-   "peg": 0.8
+   "peg": 0.8,
+   "news": [
+    {
+     "t": "반도체 시장 판도 바뀐다…정부가 점찍은 미래 먹거리는",
+     "u": "https://n.news.naver.com/mnews/article/123/0002397100",
+     "s": "조세일보",
+     "d": "12/29"
+    },
+    {
+     "t": "올해 외국인 '셀트리온'…개미는 삼전닉스·현대차 '픽'",
+     "u": "https://n.news.naver.com/mnews/article/003/0014409124",
+     "s": "뉴시스",
+     "d": "12/28"
+    },
+    {
+     "t": "'민선 9기' 대구시, 출범 6개월 만에 1조원 육박 투자 유치",
+     "u": "https://n.news.naver.com/mnews/article/088/0001048014",
+     "s": "매일신문",
+     "d": "12/27"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -11010,7 +13404,27 @@
    "per": 11.39,
    "per_fwd": 16.46,
    "pbr": 0.96,
-   "peg": -0.53
+   "peg": -0.53,
+   "news": [
+    {
+     "t": "네이버·두나무 결합 불허에 여야 비판…박민규·이복현 쓴소리(종합...",
+     "u": "https://n.news.naver.com/mnews/article/018/0006433466",
+     "s": "이데일리",
+     "d": "12/31"
+    },
+    {
+     "t": "트리니티항공, 유럽 후퇴 뒤 기단 확대에도 가동률 '뚝'",
+     "u": "https://n.news.naver.com/mnews/article/293/0000095697",
+     "s": "블로터",
+     "d": "12/31"
+    },
+    {
+     "t": "제주항공, 109억 원 들여 아시아나 격납고 품는다… 새해엔 정비까지",
+     "u": "https://n.news.naver.com/mnews/article/661/0000088953",
+     "s": "JIBS",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -11082,7 +13496,27 @@
    "per": 6.21,
    "per_fwd": 6.31,
    "pbr": 0.81,
-   "peg": -4.15
+   "peg": -4.15,
+   "news": [
+    {
+     "t": "올해 생보사 배타적사용권 2배 증가…삼성생명·한화손보 업권 최다",
+     "u": "https://n.news.naver.com/mnews/article/003/0014417463",
+     "s": "뉴시스",
+     "d": "12/31"
+    },
+    {
+     "t": "정비공임에 페인트값까지 오른다…내년 내 車보험료는",
+     "u": "https://n.news.naver.com/mnews/article/119/0003172631",
+     "s": "데일리안",
+     "d": "12/31"
+    },
+    {
+     "t": "[손해율 워치] DB손보 車보험, 개선 폭 최하위에도 손익률 '선두권'",
+     "u": "https://n.news.naver.com/mnews/article/293/0000095640",
+     "s": "블로터",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -11154,7 +13588,27 @@
    "per": 12.75,
    "per_fwd": 11.58,
    "pbr": 0.83,
-   "peg": 1.15
+   "peg": 1.15,
+   "news": [
+    {
+     "t": "목표가 하향 리포트 50% 급증…반도체·車 ‘희비’",
+     "u": "https://n.news.naver.com/mnews/article/011/0004698504",
+     "s": "서울경제",
+     "d": "12/31"
+    },
+    {
+     "t": "12월 증시 상승 주도한 로봇 '손동작' 주목…'CES 공개' 기대감↑",
+     "u": "https://n.news.naver.com/mnews/article/421/0009375267",
+     "s": "뉴스1",
+     "d": "12/31"
+    },
+    {
+     "t": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망",
+     "u": "https://n.news.naver.com/mnews/article/015/0005371948",
+     "s": "한국경제",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -11226,7 +13680,27 @@
    "per": 36.71,
    "per_fwd": 34.58,
    "pbr": 2.3,
-   "peg": 5.62
+   "peg": 5.62,
+   "news": [
+    {
+     "t": "[NOW AI] 4.6조 프론티어AI, 해외 클라우드 열렸다…국내 기업 몫은?",
+     "u": "https://n.news.naver.com/mnews/article/293/0000095690",
+     "s": "블로터",
+     "d": "12/31"
+    },
+    {
+     "t": "삼성SDS 성과급 연봉의 2~3% 예고…노조 “12% 이상 지급해야”",
+     "u": "https://n.news.naver.com/mnews/article/366/0001215158",
+     "s": "조선비즈",
+     "d": "12/31"
+    },
+    {
+     "t": "\"해킹 대응 요청 30배 폭증\"…클라우드 덮친 AI 공포",
+     "u": "https://n.news.naver.com/mnews/article/018/0006433382",
+     "s": "이데일리",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -11298,7 +13772,27 @@
    "per": 18.08,
    "per_fwd": 15.33,
    "pbr": 2.63,
-   "peg": 0.86
+   "peg": 0.86,
+   "news": [
+    {
+     "t": "목표가 하향 리포트 50% 급증…반도체·車 ‘희비’",
+     "u": "https://n.news.naver.com/mnews/article/011/0004698504",
+     "s": "서울경제",
+     "d": "12/31"
+    },
+    {
+     "t": "538% 폭등한 '이 주식'…올해 상승률 휩쓴 테마주는?",
+     "u": "https://n.news.naver.com/mnews/article/018/0006433308",
+     "s": "이데일리",
+     "d": "12/31"
+    },
+    {
+     "t": "올해 수익률 왕좌, 6배 뛴 대한광통신…안철수 '안랩'도 537%↑",
+     "u": "https://n.news.naver.com/mnews/article/003/0014416312",
+     "s": "뉴시스",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -11370,7 +13864,27 @@
    "per": 41.75,
    "per_fwd": 40.54,
    "pbr": 3.05,
-   "peg": 13.57
+   "peg": 13.57,
+   "news": [
+    {
+     "t": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망",
+     "u": "https://n.news.naver.com/mnews/article/015/0005371948",
+     "s": "한국경제",
+     "d": "12/31"
+    },
+    {
+     "t": "셀트리온, '스테키마' 자동주사제형 국내 품목허가 획득",
+     "u": "https://n.news.naver.com/mnews/article/008/0005462595",
+     "s": "머니투데이",
+     "d": "12/31"
+    },
+    {
+     "t": "셀트리온, 자가면역질환 치료제 '스테키마' 자동주사제 국내 허가",
+     "u": "https://n.news.naver.com/mnews/article/123/0002397268",
+     "s": "조세일보",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -11442,7 +13956,27 @@
    "per": 17.14,
    "per_fwd": 20.54,
    "pbr": 5.85,
-   "peg": -1.24
+   "peg": -1.24,
+   "news": [
+    {
+     "t": "수출은 K뷰티 브랜드가 이끌었는데… 주가는 ‘화장품 공장’이 날았...",
+     "u": "https://n.news.naver.com/mnews/article/366/0001215063",
+     "s": "조선비즈",
+     "d": "12/31"
+    },
+    {
+     "t": "K뷰티 수출 훈풍 탄 코스맥스…글로벌 생산능력 40억개 시대 연다",
+     "u": "https://n.news.naver.com/mnews/article/011/0004698080",
+     "s": "서울경제",
+     "d": "12/30"
+    },
+    {
+     "t": "[마린유니콘](18)더마레… 연어·송어 대신 김에서 바이오 핵심 재생소...",
+     "u": "https://n.news.naver.com/mnews/article/082/0001414177",
+     "s": "부산일보",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -11514,7 +14048,27 @@
    "per": 207.95,
    "per_fwd": 143.29,
    "pbr": 3.7,
-   "peg": 3.18
+   "peg": 3.18,
+   "news": [
+    {
+     "t": "한화시스템, 전차·장갑차 '두뇌' 브랜드화…'IVS' 상표 출원",
+     "u": "https://n.news.naver.com/mnews/article/003/0014417723",
+     "s": "뉴시스",
+     "d": "12/31"
+    },
+    {
+     "t": "한화시스템, 233억 원 규모 국방 AI 기술 개발 착수",
+     "u": "https://n.news.naver.com/mnews/article/037/0000039420",
+     "s": "주간동아",
+     "d": "12/31"
+    },
+    {
+     "t": "쿠바發 불기둥에…방산주 경계령",
+     "u": "https://n.news.naver.com/mnews/article/018/0006432872",
+     "s": "이데일리",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -11586,7 +14140,27 @@
    "per": 18.01,
    "per_fwd": 16.38,
    "pbr": 5.37,
-   "peg": 1.64
+   "peg": 1.64,
+   "news": [
+    {
+     "t": "‘불닭 어머니’의 먹방, 200만뷰 터졌다",
+     "u": "https://n.news.naver.com/mnews/article/014/0005627350",
+     "s": "파이낸셜뉴스",
+     "d": "12/31"
+    },
+    {
+     "t": "[120g 계산서]① 매출 3위 삼양식품, 원가율 54%로 판 뒤집다",
+     "u": "https://n.news.naver.com/mnews/article/293/0000095696",
+     "s": "블로터",
+     "d": "12/31"
+    },
+    {
+     "t": "회장님 앞에서 불닭 먹고 승진 요청…외국인들 열광한 이유 [영상]",
+     "u": "https://n.news.naver.com/mnews/article/015/0005371822",
+     "s": "한국경제",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -11658,7 +14232,27 @@
    "per": 13.41,
    "per_fwd": 13.75,
    "pbr": 1.37,
-   "peg": -5.57
+   "peg": -5.57,
+   "news": [
+    {
+     "t": "목표가 하향 리포트 50% 급증…반도체·車 ‘희비’",
+     "u": "https://n.news.naver.com/mnews/article/011/0004698504",
+     "s": "서울경제",
+     "d": "12/31"
+    },
+    {
+     "t": "12월 증시 상승 주도한 로봇 '손동작' 주목…'CES 공개' 기대감↑",
+     "u": "https://n.news.naver.com/mnews/article/421/0009375267",
+     "s": "뉴스1",
+     "d": "12/31"
+    },
+    {
+     "t": "中 물량공세 맞선 K로봇…몸체부터 두뇌까지 CES 총출동",
+     "u": "https://n.news.naver.com/mnews/article/119/0003172871",
+     "s": "데일리안",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -11730,7 +14324,27 @@
    "per": 3.98,
    "per_fwd": 3.82,
    "pbr": 0.88,
-   "peg": 0.92
+   "peg": 0.92,
+   "news": [
+    {
+     "t": "\"中, 친환경 선박도 추월하려해\"…HD현대 정기선, 위기의식 주문",
+     "u": "https://n.news.naver.com/mnews/article/015/0005371989",
+     "s": "한국경제",
+     "d": "12/31"
+    },
+    {
+     "t": "정기선 HD현대 회장 “시장 재설계·AI 네이티브·안전이 3대 경영 전...",
+     "u": "https://n.news.naver.com/mnews/article/020/0003773805",
+     "s": "동아일보",
+     "d": "12/31"
+    },
+    {
+     "t": "정기선 회장, HD현대 지분 10% 눈앞…47억원 추가 매입",
+     "u": "https://n.news.naver.com/mnews/article/417/0001169881",
+     "s": "시대신문",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "kr",
@@ -11802,7 +14416,27 @@
    "per": 31.7,
    "per_fwd": 27.12,
    "pbr": 7.68,
-   "peg": 1.6
+   "peg": 1.6,
+   "news": [
+    {
+     "t": "환희와 충격이 공존한 2026년 증시…내년은 어떨까 [증시 인사이트]",
+     "u": "https://n.news.naver.com/mnews/article/374/0000552361",
+     "s": "SBS Biz",
+     "d": "12/31"
+    },
+    {
+     "t": "\"내년 코스피 7000 회복 기대…반도체·전력·건설·로봇 주목하라\"",
+     "u": "https://n.news.naver.com/mnews/article/003/0014417679",
+     "s": "뉴시스",
+     "d": "12/31"
+    },
+    {
+     "t": "반도체 넘어 전력·조선까지 번진 AI 특수…수익성 검증 ‘시험대’ ...",
+     "u": "https://n.news.naver.com/mnews/article/016/0002743924",
+     "s": "헤럴드경제",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us_etf",
@@ -11874,7 +14508,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027.",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/schwabs-dividend-etf-beating-p-052401899.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-picking-stocks-decades-000719157.html",
+     "s": "24/7 Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "If I Only Had $100 per Month to Invest, Here's the ETF I'd Buy Without a Second Thought",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/only-had-100-per-month-225702079.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us_etf",
@@ -11946,7 +14600,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Sector Update: Financial Stocks Retreat Late Afternoon",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-afternoon-210447100.html",
+     "s": "MT Newswires",
+     "d": "12/31"
+    },
+    {
+     "t": "Sector Update: Financial",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-204729485.html",
+     "s": "MT Newswires",
+     "d": "12/31"
+    },
+    {
+     "t": "Sector Update: Financial Stocks Retreat Wednesday Afternoon",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-wednesday-190045260.html",
+     "s": "MT Newswires",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us_etf",
@@ -12018,7 +14692,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "2027 Could Bring More Volatility. Here Are 3 Habits That Help Investors Stay Calm.",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/2027-could-bring-more-volatility-113001856.html",
+     "s": "Motley Fool",
+     "d": "12/29"
+    },
+    {
+     "t": "2 New Tailwinds Could Help Anthropic Stock After Its Nasdaq-100 Sell-Off",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/2-tailwinds-could-help-anthropic-182500306.html",
+     "s": "MarketBeat",
+     "d": "12/24"
+    },
+    {
+     "t": "Move Over, QQQ: Why Nasdaq-100 Investors Are Pouring More Money Into QQQM in 2026",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/move-over-qqq-why-nasdaq-190006139.html",
+     "s": "Benzinga",
+     "d": "12/23"
+    }
+   ]
   },
   {
    "market": "us_etf",
@@ -12090,7 +14784,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick.",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-down-25-vanguards-062301550.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    },
+    {
+     "t": "Should You Invest in the Vanguard Information Technology Index Fund ETF Shares (VGT)?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/invest-vanguard-information-technology-index-102002255.html",
+     "s": "Zacks",
+     "d": "12/30"
+    },
+    {
+     "t": "If You'd Invested $5,000 in VGT 10 Years Ago, Here's What It Would Be Worth Today",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/youd-invested-5-000-vgt-095002294.html",
+     "s": "Motley Fool",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "us_etf",
@@ -12162,7 +14876,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Sector Update: Energy Stocks Lower in Late Afternoon Trading",
+     "u": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-lower-afternoon-210746612.html",
+     "s": "MT Newswires",
+     "d": "12/31"
+    },
+    {
+     "t": "Sector Update: Energy",
+     "u": "https://finance.yahoo.com/energy/articles/sector-energy-204259833.html",
+     "s": "MT Newswires",
+     "d": "12/31"
+    },
+    {
+     "t": "If the Stock Market Crashes in 2027, Here's the 1 ETF I'm Still Buying",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-crashes-2027-heres-194200649.html",
+     "s": "Motley Fool",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us_etf",
@@ -12234,7 +14968,15 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Amplify ETFs Launches Top 10™ Semiconductors ETF (CPU), Expanding Top 10™ Suite",
+     "u": "https://finance.yahoo.com/technology/articles/amplify-etfs-launches-top-10-110000646.html",
+     "s": "GlobeNewswire",
+     "d": "10/07"
+    }
+   ]
   },
   {
    "market": "us_etf",
@@ -12306,7 +15048,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Which Quanta Services ETF Fits After Its Record Backlog?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/quanta-services-etf-fits-record-141053471.html",
+     "s": "Simply Wall St.",
+     "d": "12/02"
+    },
+    {
+     "t": "Why Bloom Energy's Risks Could Look Smaller Inside 3 ETFs",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/why-bloom-energys-risks-could-211134671.html",
+     "s": "Simply Wall St.",
+     "d": "12/02"
+    },
+    {
+     "t": "Defiance's AIPO ETF Adds Exposure to Crusoe, a Privately Held AI Infrastructure Company",
+     "u": "https://finance.yahoo.com/technology/ai/articles/defiances-aipo-etf-adds-exposure-135700011.html",
+     "s": "GlobeNewswire",
+     "d": "12/01"
+    }
+   ]
   },
   {
    "market": "us_etf",
@@ -12378,7 +15140,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Which Rocket Lab ETF Best Fits Its Record Launch Year?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-etf-best-fits-130717397.html",
+     "s": "Simply Wall St.",
+     "d": "12/28"
+    },
+    {
+     "t": "Cathie Wood Just Sold Nvidia and Bought This Chip Stock. Should You Follow Her Lead?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-just-sold-nvidia-110502934.html",
+     "s": "Motley Fool",
+     "d": "12/20"
+    },
+    {
+     "t": "Cathie Wood Has Sold Palantir 4 Times in 3 Weeks. I Wouldn’t Follow Her Out",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sold-palantir-4-163413245.html",
+     "s": "TIKR",
+     "d": "12/17"
+    }
+   ]
   },
   {
    "market": "us_etf",
@@ -12450,7 +15232,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT,…",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-third-235120943.html",
+     "s": "Stocktwits",
+     "d": "12/31"
+    },
+    {
+     "t": "Dow Jones Today: What Investors Should Watch in Trading This Morning",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/dow-jones-today-investors-watch-145315307.html",
+     "s": "24/7 Wall St.",
+     "d": "12/30"
+    },
+    {
+     "t": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-145040414.html",
+     "s": "24/7 Wall St.",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "us_etf",
@@ -12522,7 +15324,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Quantum computing stocks: sentiment, fundamentals, and a relative ranking",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/quantum-computing-stocks-sentiment-fundamentals-210752741.html",
+     "s": "Investing.com",
+     "d": "12/31"
+    },
+    {
+     "t": "Defiance Quantum ETF (QTUM) Increases Its Position in Quantum eMotion by 53%",
+     "u": "https://finance.yahoo.com/technology/ai/articles/defiance-quantum-etf-qtum-increases-143000912.html",
+     "s": "TMX Newsfile",
+     "d": "12/21"
+    },
+    {
+     "t": "IBM, One of 86 Stocks in Defiance's QTUM ETF, Hosts Its 2026 Quantum Day Today",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/ibm-one-86-stocks-defiances-143000402.html",
+     "s": "GlobeNewswire",
+     "d": "12/10"
+    }
+   ]
   },
   {
    "market": "us_etf",
@@ -12594,7 +15416,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/schg-vs-qqq-vs-vug-223317310.html",
+     "s": "24/7 Wall St.",
+     "d": "12/19"
+    },
+    {
+     "t": "Still Working Full Time at 74? Your Current 401(k) May Not Owe an RMD Until You Retire. These 3 ETFs Fit the Longer Run…",
+     "u": "https://finance.yahoo.com/markets/options/articles/still-working-full-time-74-153306904.html",
+     "s": "24/7 Wall St.",
+     "d": "12/12"
+    },
+    {
+     "t": "When the Biggest Raise of Your Career Arrives at 59, These 3 ETFs Make Sure It Reaches Retirement",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/biggest-raise-career-arrives-59-153316821.html",
+     "s": "24/7 Wall St.",
+     "d": "12/05"
+    }
+   ]
   },
   {
    "market": "us_etf",
@@ -12666,7 +15508,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Stock Market News for Dec 31, 2026",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-31-072000614.html",
+     "s": "Zacks",
+     "d": "12/31"
+    },
+    {
+     "t": "3 Power Companies Caused Over Half Of Utility Fund XLU's Loss When Stocks Fell In 2025",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/3-power-companies-caused-over-110021735.html",
+     "s": "Trefis",
+     "d": "12/29"
+    },
+    {
+     "t": "Stock Market News for Dec 29, 2026",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-29-092800861.html",
+     "s": "Zacks",
+     "d": "12/29"
+    }
+   ]
   },
   {
    "market": "us_etf",
@@ -12738,7 +15600,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Sector Update: Consumer Stocks Decline Late Afternoon",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-afternoon-205248874.html",
+     "s": "MT Newswires",
+     "d": "12/31"
+    },
+    {
+     "t": "Sector Update: Consumer",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-202510948.html",
+     "s": "MT Newswires",
+     "d": "12/31"
+    },
+    {
+     "t": "Sector Update: Consumer Stocks Lower in Afternoon Trading",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-184844050.html",
+     "s": "MT Newswires",
+     "d": "12/31"
+    }
+   ]
   },
   {
    "market": "us_etf",
@@ -12810,7 +15692,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Cathie Wood's $3.3 Million Tesla Stock Sale Hides a Big Twist",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-3-3-million-231249478.html",
+     "s": "GuruFocus.com",
+     "d": "12/31"
+    },
+    {
+     "t": "Why Anthropic Risks May Look Smaller Inside 3 ETFs",
+     "u": "https://finance.yahoo.com/technology/ai/articles/why-anthropic-risks-may-look-160602434.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-ark-boosts-tsmc-142500547.html",
+     "s": "Proactive",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "us_etf",
@@ -12882,7 +15784,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "5 Artificial Intelligence ETFs that Have Surpassed Nasdaq-100 in 2026",
+     "u": "https://finance.yahoo.com/markets/options/articles/5-artificial-intelligence-etfs-surpassed-120000685.html",
+     "s": "Zacks",
+     "d": "12/23"
+    },
+    {
+     "t": "Wary of Anthropic Stock? Invest in These 4 ETFs Instead",
+     "u": "https://finance.yahoo.com/technology/ai/articles/wary-anthropic-stock-invest-4-120100914.html",
+     "s": "Zacks",
+     "d": "12/18"
+    },
+    {
+     "t": "Which ETFs Give You Anthropic Without Betting Only On It?",
+     "u": "https://finance.yahoo.com/technology/ai/articles/etfs-anthropic-without-betting-only-151114488.html",
+     "s": "Simply Wall St.",
+     "d": "12/17"
+    }
+   ]
   },
   {
    "market": "us_etf",
@@ -12954,7 +15876,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",
+     "u": "https://finance.yahoo.com/markets/options/articles/nvidia-microsoft-alphabet-just-got-231325292.html",
+     "s": "GuruFocus.com",
+     "d": "12/31"
+    },
+    {
+     "t": "This Memory Underdog Has Crushed MU, WDC, DRAM In 2026 — Wall Street Sees Another 140% Upside",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/memory-underdog-crushed-mu-wdc-061706670.html",
+     "s": "Stocktwits",
+     "d": "12/29"
+    },
+    {
+     "t": "ETFs' $2 Trillion Year, Give or Take a Hockey Team",
+     "u": "https://finance.yahoo.com/markets/options/articles/etfs-2-trillion-hockey-team-203524914.html",
+     "s": "etf.com",
+     "d": "12/29"
+    }
+   ]
   },
   {
    "market": "us_etf",
@@ -13026,7 +15968,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Tema Enters Japan with Nine JFSA-Approved ETF Solutions",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/tema-enters-japan-nine-jfsa-170000820.html",
+     "s": "Business Wire",
+     "d": "12/31"
+    },
+    {
+     "t": "A Guide to Space ETF Investment",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/guide-space-etf-investment-124300358.html",
+     "s": "Zacks",
+     "d": "12/22"
+    },
+    {
+     "t": "A Guide to Space ETF Investment",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/guide-space-etf-investment-122400051.html",
+     "s": "Zacks",
+     "d": "12/22"
+    }
+   ]
   },
   {
    "market": "us_etf",
@@ -13098,7 +16060,15 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Weekly Options Come to the 2X Long DRAM ETF (RAM)",
+     "u": "https://finance.yahoo.com/markets/options/articles/weekly-options-come-2x-long-140700952.html",
+     "s": "TMX Newsfile",
+     "d": "11/04"
+    }
+   ]
   },
   {
    "market": "us_etf",
@@ -13170,7 +16140,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "Update: US Equity Indexes Slump Third Day Following Hawkish Fed Meeting Minutes",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slump-third-214738366.html",
+     "s": "MT Newswires",
+     "d": "12/31"
+    },
+    {
+     "t": "How Much ASML Do You Really Get Through 3 ETFs?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/much-asml-really-3-etfs-180755467.html",
+     "s": "Simply Wall St.",
+     "d": "12/31"
+    },
+    {
+     "t": "Oil Prices, Fed Minutes Cap Wall Street Pre-Bell; Asia, Europe Up",
+     "u": "https://finance.yahoo.com/economy/policy/articles/oil-prices-fed-minutes-cap-111510919.html",
+     "s": "MT Newswires",
+     "d": "12/30"
+    }
+   ]
   },
   {
    "market": "us_etf",
@@ -13242,7 +16232,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "NVDA, INTC, MU Face Emboldened China In 2027 — Huawei Touts Record $150B Sales This Year, More Investment",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/nvda-intc-mu-face-emboldened-082637308.html",
+     "s": "Stocktwits",
+     "d": "12/30"
+    },
+    {
+     "t": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini — NVDA, GOOG, SBUX, SPCX, COIN In Focus",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-most-225325657.html",
+     "s": "Stocktwits",
+     "d": "12/30"
+    },
+    {
+     "t": "Is iShares Semiconductor ETF (SOXX) a Strong ETF Right Now?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/ishares-semiconductor-etf-soxx-strong-102003157.html",
+     "s": "Zacks",
+     "d": "12/29"
+    }
+   ]
   },
   {
    "market": "kr_etf",
@@ -13314,7 +16324,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "[ETF워치]반도체 넘어 광통신·메모리까지...AI ETF가 휩쓴 한 주",
+     "u": "https://n.news.naver.com/mnews/article/648/0000053650",
+     "s": "비즈워치",
+     "d": "12/19"
+    },
+    {
+     "t": "'주가만 오른 게 아니었네'…은행주 투자자들 웃는 이유 [분석+]",
+     "u": "https://n.news.naver.com/mnews/article/015/0005363559",
+     "s": "한국경제",
+     "d": "12/09"
+    },
+    {
+     "t": "변동성 속 빛난 '방어주'…금융株에 몰린 투자자들",
+     "u": "https://n.news.naver.com/mnews/article/088/0001041414",
+     "s": "매일신문",
+     "d": "11/20"
+    }
+   ]
   },
   {
    "market": "kr_etf",
@@ -13386,7 +16416,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "상폐 심사 때만 몸집 불리기 꼼수…'좀비 ETF' 64개로 급증",
+     "u": "https://n.news.naver.com/mnews/article/009/0005783273",
+     "s": "매일경제",
+     "d": "12/27"
+    },
+    {
+     "t": "코스피 결국 5천선도 밀렸다…지수 2월 초 수준으로 회귀",
+     "u": "https://n.news.naver.com/mnews/article/002/0002466333",
+     "s": "프레시안",
+     "d": "11/17"
+    },
+    {
+     "t": "개미들의 선택은 '이것'으로 몰렸다…한 주 수익률 싹쓸이",
+     "u": "https://n.news.naver.com/mnews/article/008/0005418443",
+     "s": "머니투데이",
+     "d": "09/26"
+    }
+   ]
   },
   {
    "market": "kr_etf",
@@ -13458,7 +16508,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "100개 넘는 반도체 ETF…2026년 수익률 1등은?[ETFvsETF]",
+     "u": "https://n.news.naver.com/mnews/article/008/0005462256",
+     "s": "머니투데이",
+     "d": "12/31"
+    },
+    {
+     "t": "레버리지 밀리고 파킹형 부상… ETF '1조 클럽' 대거 물갈이",
+     "u": "https://n.news.naver.com/mnews/article/014/0005623968",
+     "s": "파이낸셜뉴스",
+     "d": "12/23"
+    },
+    {
+     "t": "활황 타고 나온 '한국 올인' TDF…석 달 새 -20%대 추락",
+     "u": "https://n.news.naver.com/mnews/article/008/0005455701",
+     "s": "머니투데이",
+     "d": "12/15"
+    }
+   ]
   },
   {
    "market": "kr_etf",
@@ -13530,7 +16600,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "213조 팔아치운 외국인 ‘사자’ 돌아섰다…8일까지 기다려보라는데 ...",
+     "u": "https://n.news.naver.com/mnews/article/009/0005772610",
+     "s": "매일경제",
+     "d": "12/03"
+    },
+    {
+     "t": "반도체 소부장 ETF 일주일새 32% 질주",
+     "u": "https://n.news.naver.com/mnews/article/011/0004682340",
+     "s": "서울경제",
+     "d": "11/15"
+    },
+    {
+     "t": "'블루웨이브 쇼크'에도 일주일새 32% '쑥'...든든한 ETF는?",
+     "u": "https://n.news.naver.com/mnews/article/008/0005441006",
+     "s": "머니투데이",
+     "d": "11/14"
+    }
+   ]
   },
   {
    "market": "kr_etf",
@@ -13602,7 +16692,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "앤트로픽 ETF, 편입 비중부터 확인하세요",
+     "u": "https://n.news.naver.com/mnews/article/015/0005363326",
+     "s": "한국경제",
+     "d": "12/08"
+    },
+    {
+     "t": "앤트로픽 공모가마저 깨졌는데…줄줄이 베팅 나선 이유 [이수의 ETF줌...",
+     "u": "https://n.news.naver.com/mnews/article/015/0005359331",
+     "s": "한국경제",
+     "d": "11/28"
+    },
+    {
+     "t": "일반 ETF 속에 3배 레버리지…규제 우회 논란",
+     "u": "https://n.news.naver.com/mnews/article/011/0004676771",
+     "s": "서울경제",
+     "d": "10/29"
+    }
+   ]
   },
   {
    "market": "kr_etf",
@@ -13674,7 +16784,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "100개 넘는 반도체 ETF…2026년 수익률 1등은?[ETFvsETF]",
+     "u": "https://n.news.naver.com/mnews/article/008/0005462256",
+     "s": "머니투데이",
+     "d": "12/31"
+    },
+    {
+     "t": "반도체 ETF 20%대 하락…소부장도 21% 빠져",
+     "u": "https://n.news.naver.com/mnews/article/030/0003491088",
+     "s": "전자신문",
+     "d": "11/30"
+    },
+    {
+     "t": "같은 반도체 ETF인데 수익률 천차만별…편입 종목 따져봐야[ETF 업&다운...",
+     "u": "https://n.news.naver.com/mnews/article/421/0009265836",
+     "s": "뉴스1",
+     "d": "11/03"
+    }
+   ]
   },
   {
    "market": "kr_etf",
@@ -13746,7 +16876,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "'힘빠진' 밸류업 ETF… 이달 18.5% 빠졌다",
+     "u": "https://n.news.naver.com/mnews/article/014/0005592644",
+     "s": "파이낸셜뉴스",
+     "d": "10/21"
+    },
+    {
+     "t": "같은 밸류업 ETF인데 수익률 최대 39%P 차이…왜?[ETFvsETF]",
+     "u": "https://n.news.naver.com/mnews/article/008/0005370243",
+     "s": "머니투데이",
+     "d": "06/11"
+    },
+    {
+     "t": "‘이건 정말 놀랍다’ 외국인도 이길 기세…개미가 사면 주가 오르는...",
+     "u": "https://n.news.naver.com/mnews/article/016/0002654835",
+     "s": "헤럴드경제",
+     "d": "06/10"
+    }
+   ]
   },
   {
    "market": "kr_etf",
@@ -13818,7 +16968,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "AI 조정장속 의외의 승자 '경기소비재 ETF'",
+     "u": "https://n.news.naver.com/mnews/article/014/0005553062",
+     "s": "파이낸셜뉴스",
+     "d": "07/26"
+    },
+    {
+     "t": "AI반도체 밸류체인 상위권… ‘저평가 매력’ 은행주도 강세[ETF 스퀘...",
+     "u": "https://n.news.naver.com/mnews/article/014/0005531491",
+     "s": "파이낸셜뉴스",
+     "d": "06/07"
+    },
+    {
+     "t": "AI·로봇주 달군 '젠슨 황 효과'…관련 ETF 수익률 상위권[펀드와치]",
+     "u": "https://n.news.naver.com/mnews/article/018/0006299648",
+     "s": "이데일리",
+     "d": "06/07"
+    }
+   ]
   },
   {
    "market": "kr_etf",
@@ -13890,7 +17060,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "'황제 ETF' 속출에 불붙은 분할·병합…국회 문턱 넘나",
+     "u": "https://n.news.naver.com/mnews/article/003/0014388998",
+     "s": "뉴시스",
+     "d": "12/17"
+    },
+    {
+     "t": "반도체 주춤한 사이 기지개 켠 2차전지株…ESS가 구원투수 될까",
+     "u": "https://n.news.naver.com/mnews/article/088/0001045058",
+     "s": "매일신문",
+     "d": "12/10"
+    },
+    {
+     "t": "롤러코스터 증시에 ETF 괴리율 ‘폭증’…11월에만 1000건 돌파 [투자...",
+     "u": "https://n.news.naver.com/mnews/article/016/0002729668",
+     "s": "헤럴드경제",
+     "d": "11/27"
+    }
+   ]
   },
   {
    "market": "kr_etf",
@@ -13962,7 +17152,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "양자컴ETF '뜀박질'…\"금융사 PQC 도입 속도\"",
+     "u": "https://n.news.naver.com/mnews/article/015/0005368171",
+     "s": "한국경제",
+     "d": "12/21"
+    },
+    {
+     "t": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 21일)",
+     "u": "https://n.news.naver.com/mnews/article/015/0005368084",
+     "s": "한국경제",
+     "d": "12/21"
+    },
+    {
+     "t": "수익성 회복 기대에 반등하는 철강株...이달 들어 국내 주요 업종 가운...",
+     "u": "https://n.news.naver.com/mnews/article/023/0004014286",
+     "s": "조선일보",
+     "d": "12/09"
+    }
+   ]
   },
   {
    "market": "kr_etf",
@@ -14034,7 +17244,21 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "노후자금 몰빵했는데 어쩌나…25% 추락한 ETF 정체 [김연지의 연금빌...",
+     "u": "https://n.news.naver.com/mnews/article/015/0005356649",
+     "s": "한국경제",
+     "d": "11/22"
+    },
+    {
+     "t": "반도체 쇼크에 코스피 휘청…헬스케어·게임 ETF ‘선방’[펀드와치]",
+     "u": "https://n.news.naver.com/mnews/article/018/0006405977",
+     "s": "이데일리",
+     "d": "11/08"
+    }
+   ]
   },
   {
    "market": "kr_etf",
@@ -14106,7 +17330,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "증시 반등에 증안펀드 증액 추진까지…증권株 수익률 '쑥'",
+     "u": "https://n.news.naver.com/mnews/article/088/0001043262",
+     "s": "매일신문",
+     "d": "12/01"
+    },
+    {
+     "t": "변동성 속 빛난 '방어주'…금융株에 몰린 투자자들",
+     "u": "https://n.news.naver.com/mnews/article/088/0001041414",
+     "s": "매일신문",
+     "d": "11/20"
+    },
+    {
+     "t": "외국인 귀환에 다시 자사주 방패…힘받는 코스피 바닥론",
+     "u": "https://n.news.naver.com/mnews/article/011/0004676433",
+     "s": "서울경제",
+     "d": "10/29"
+    }
+   ]
   },
   {
    "market": "kr_etf",
@@ -14178,7 +17422,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "코스닥 우량주 ETF 만든다는데…유사 상품 거래대금 89% ‘뚝’",
+     "u": "https://n.news.naver.com/mnews/article/011/0004696009",
+     "s": "서울경제",
+     "d": "12/23"
+    },
+    {
+     "t": "외인 돌아오나… 코스피 ‘곱버스’·코스닥 ‘레버리지’ 동시 베팅",
+     "u": "https://n.news.naver.com/mnews/article/014/0005620403",
+     "s": "파이낸셜뉴스",
+     "d": "12/16"
+    },
+    {
+     "t": "\"정부가 심폐소생, 연말부터 반등한다\"…개미들 1조 넘게 베팅",
+     "u": "https://n.news.naver.com/mnews/article/008/0005448984",
+     "s": "머니투데이",
+     "d": "12/01"
+    }
+   ]
   },
   {
    "market": "kr_etf",
@@ -14250,7 +17514,21 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "기술주 폭락에 갈 곳 잃은 투자자들…필수소비재株 급부상",
+     "u": "https://n.news.naver.com/mnews/article/088/0001041978",
+     "s": "매일신문",
+     "d": "11/24"
+    },
+    {
+     "t": "반도체에 물린 투자자들 하나둘씩 대피…불붙은 순환매, 자금 쏠린 ET...",
+     "u": "https://n.news.naver.com/mnews/article/009/0005718664",
+     "s": "매일경제",
+     "d": "08/09"
+    }
+   ]
   },
   {
    "market": "kr_etf",
@@ -14322,7 +17600,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "금값 식었는데…달아오른 개미들",
+     "u": "https://n.news.naver.com/mnews/article/018/0006432887",
+     "s": "이데일리",
+     "d": "12/30"
+    },
+    {
+     "t": "\"금도 물렸다, 손절은 아깝고 버티긴 무섭고\"…역대급 폭락에 개미들...",
+     "u": "https://n.news.naver.com/mnews/article/029/0003066820",
+     "s": "디지털타임스",
+     "d": "12/29"
+    },
+    {
+     "t": "“금 사모으라던 부모님, 말수 줄었습니다”…연초대비 24% 녹았다",
+     "u": "https://n.news.naver.com/mnews/article/009/0005783358",
+     "s": "매일경제",
+     "d": "12/28"
+    }
+   ]
   },
   {
    "market": "kr_etf",
@@ -14394,7 +17692,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "환율에 갇힌 美 증시 수익률…타임폴리오, 종목 교체로 '돌파'",
+     "u": "https://n.news.naver.com/mnews/article/014/0005627300",
+     "s": "파이낸셜뉴스",
+     "d": "12/31"
+    },
+    {
+     "t": "'나스닥 ETF' 美에 역수출한 타임폴리오…\"제일 큰 판에서 붙어볼 것\"",
+     "u": "https://n.news.naver.com/mnews/article/015/0005369325",
+     "s": "한국경제",
+     "d": "12/24"
+    },
+    {
+     "t": "하락장서 손실 2배 액티브ETF…리스크관리 도마 위",
+     "u": "https://n.news.naver.com/mnews/article/215/0001277147",
+     "s": "한국경제TV",
+     "d": "12/22"
+    }
+   ]
   },
   {
    "market": "kr_etf",
@@ -14466,7 +17784,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "100개 넘는 반도체 ETF…2026년 수익률 1등은?[ETFvsETF]",
+     "u": "https://n.news.naver.com/mnews/article/008/0005462256",
+     "s": "머니투데이",
+     "d": "12/31"
+    },
+    {
+     "t": "'3배 수익률' 1등 ETF만 믿었는데…1억 넣은 개미들은 반토막 났다",
+     "u": "https://n.news.naver.com/mnews/article/030/0003497757",
+     "s": "전자신문",
+     "d": "12/16"
+    },
+    {
+     "t": "롤러코스피에서도 지켜낸 수익률… '2026 대한민국 펀드대상' 성료",
+     "u": "https://n.news.naver.com/mnews/article/008/0005449172",
+     "s": "머니투데이",
+     "d": "12/01"
+    }
+   ]
   },
   {
    "market": "kr_etf",
@@ -14538,7 +17876,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "연금개미의 변심…반도체 혼합 ETF 던진다",
+     "u": "https://n.news.naver.com/mnews/article/011/0004694047",
+     "s": "서울경제",
+     "d": "12/17"
+    },
+    {
+     "t": "롤러코스피에서도 지켜낸 수익률… '2026 대한민국 펀드대상' 성료",
+     "u": "https://n.news.naver.com/mnews/article/008/0005449172",
+     "s": "머니투데이",
+     "d": "12/01"
+    },
+    {
+     "t": "급변하는 AI 투자환경, 발 빠른 대응이 성과로 이어졌다",
+     "u": "https://n.news.naver.com/mnews/article/008/0005448668",
+     "s": "머니투데이",
+     "d": "12/01"
+    }
+   ]
   },
   {
    "market": "kr_etf",
@@ -14610,7 +17968,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "격동의 증시, ETF도 희비…'사이버보안' 웃고 '곱버스' 울었다",
+     "u": "https://n.news.naver.com/mnews/article/079/0004225556",
+     "s": "노컷뉴스",
+     "d": "12/31"
+    },
+    {
+     "t": "고개드는 조선株…전문가 \"밸류 매력적\"",
+     "u": "https://n.news.naver.com/mnews/article/008/0005457432",
+     "s": "머니투데이",
+     "d": "12/18"
+    },
+    {
+     "t": "LNG선 '잭팟'에 美 함정 수주 기대까지…조선株, 증시 역풍에도 순항",
+     "u": "https://n.news.naver.com/mnews/article/088/0001046385",
+     "s": "매일신문",
+     "d": "12/17"
+    }
+   ]
   },
   {
    "market": "kr_etf",
@@ -14682,7 +18060,27 @@
    "per": null,
    "per_fwd": null,
    "pbr": null,
-   "peg": null
+   "peg": null,
+   "news": [
+    {
+     "t": "\"내 계좌만 -17% 주르륵\"...다른 AI전력 ETF '수익률 40%' 찍을 때...왜...",
+     "u": "https://n.news.naver.com/mnews/article/008/0005453275",
+     "s": "머니투데이",
+     "d": "12/10"
+    },
+    {
+     "t": "한동안 맥 못 추더니…수익률 상위권 휩쓴 ETF",
+     "u": "https://n.news.naver.com/mnews/article/215/0001275539",
+     "s": "한국경제TV",
+     "d": "12/09"
+    },
+    {
+     "t": "[머니플로우] 최근 증시반등에 예탁금 90조원 회복…추가 증가는 미지...",
+     "u": "https://n.news.naver.com/mnews/article/001/0016481930",
+     "s": "연합뉴스",
+     "d": "12/05"
+    }
+   ]
   },
   {
    "market": "crypto",
@@ -14715,7 +18113,7 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -3.24,
    "dd52": -56.6,
-   "cmf": 0.003,
+   "cmf": 0.007,
    "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
@@ -14762,10 +18160,10 @@
    "ticker": "CRO",
    "name": "크로노스",
    "board": "빗썸",
-   "close": 42.4,
+   "close": 42.64,
    "prev_close": 42.16,
    "price_dec": 8,
-   "change_pct": 0.57,
+   "change_pct": 1.14,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -14776,7 +18174,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -7.3,
+   "ret20": -6.8,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "1차 이내",
@@ -14785,29 +18183,29 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -9.49,
-   "dd52": -64.1,
-   "cmf": -0.305,
+   "wk30_slope": -9.48,
+   "dd52": -63.9,
+   "cmf": -0.296,
    "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 38.3,
-     "text": "RSI 38.3 · 10일 최저 35.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (1차 이내)"
+     "value": 39.2,
+     "text": "RSI 39.2 · 10일 최저 35.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (1차 이내)"
     },
     "OBV": {
      "score": 25,
      "max": 25,
-     "value": -7.3,
-     "text": "20일 주가 -7.3% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
+     "value": -6.8,
+     "text": "20일 주가 -6.8% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -2.191354,
-     "text": "MACD -2.19 / 시그널 -2.37 · 골든크로스 없음"
+     "value": -2.172208,
+     "text": "MACD -2.17 / 시그널 -2.37 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -14834,10 +18232,10 @@
    "ticker": "DOT",
    "name": "폴카닷",
    "board": "빗썸",
-   "close": 736.0,
+   "close": 733.0,
    "prev_close": 724.0,
    "price_dec": 8,
-   "change_pct": 1.66,
+   "change_pct": 1.24,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -14848,7 +18246,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -0.3,
+   "ret20": -0.7,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
@@ -14857,29 +18255,29 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -9.95,
-   "dd52": -63.7,
-   "cmf": -0.018,
+   "wk30_slope": -9.96,
+   "dd52": -63.8,
+   "cmf": -0.023,
    "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 44.0,
-     "text": "RSI 44.0 · 10일 최저 36.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 43.4,
+     "text": "RSI 43.4 · 10일 최저 36.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 25,
      "max": 25,
-     "value": -0.3,
-     "text": "20일 주가 -0.3% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
+     "value": -0.7,
+     "text": "20일 주가 -0.7% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -33.602358,
-     "text": "MACD -33.6 / 시그널 -39.65 · 골든크로스 없음"
+     "value": -33.841675,
+     "text": "MACD -33.84 / 시그널 -39.7 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -14906,10 +18304,10 @@
    "ticker": "POL",
    "name": "폴리곤에코시스템토큰",
    "board": "빗썸",
-   "close": 77.15,
+   "close": 77.25,
    "prev_close": 75.66,
    "price_dec": 8,
-   "change_pct": 1.97,
+   "change_pct": 2.1,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -14920,7 +18318,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -7.6,
+   "ret20": -7.5,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "1차 이내",
@@ -14930,28 +18328,28 @@
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
    "wk30_slope": -5.64,
-   "dd52": -53.0,
-   "cmf": -0.06,
+   "dd52": -52.9,
+   "cmf": -0.056,
    "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 25,
      "max": 25,
-     "value": 39.6,
-     "text": "RSI 39.6 · 10일 최저 25.7(30 미만) → 현재 39.6, 기준선 재돌파 · 상한 1차 40/2차 45 (1차 이내)"
+     "value": 39.8,
+     "text": "RSI 39.8 · 10일 최저 25.7(30 미만) → 현재 39.8, 기준선 재돌파 · 상한 1차 40/2차 45 (1차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -7.6,
-     "text": "20일 주가 -7.6% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+     "value": -7.5,
+     "text": "20일 주가 -7.5% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -4.505691,
-     "text": "MACD -4.51 / 시그널 -5.37 · 골든크로스 없음"
+     "value": -4.497713,
+     "text": "MACD -4.5 / 시그널 -5.36 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -14974,14 +18372,86 @@
   },
   {
    "market": "crypto",
+   "sym": "SUI",
+   "ticker": "SUI",
+   "name": "수이",
+   "board": "빗썸",
+   "close": 761.0,
+   "prev_close": 754.0,
+   "price_dec": 8,
+   "change_pct": 0.93,
+   "as_of": "12/31 (목)",
+   "as_of_iso": "2026-12-31",
+   "currency": "KRW",
+   "is_us": false,
+   "deep_bottom": null,
+   "deep_bottom_label": null,
+   "total": 55,
+   "stage": 0,
+   "stage1": false,
+   "stage2": false,
+   "ret20": -0.5,
+   "cap1": 40.0,
+   "cap2": 45.0,
+   "cap_state": "2차 이내",
+   "block": "RSI 과매도 후 반등 미충족",
+   "obv_state": "매집 다이버전스",
+   "db_state": "쌍바닥 성립",
+   "wk_state": "추세 미충족",
+   "wk30_phase": "4단계 하락",
+   "wk30_slope": -7.03,
+   "dd52": -59.2,
+   "cmf": -0.07,
+   "cmf_ok": false,
+   "rsi_ref": 30,
+   "calc": {
+    "RSI": {
+     "score": 0,
+     "max": 25,
+     "value": 43.5,
+     "text": "RSI 43.5 · 10일 최저 39.4 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+    },
+    "OBV": {
+     "score": 25,
+     "max": 25,
+     "value": -0.5,
+     "text": "20일 주가 -0.5% · 20일 주가 ≤0% 속 OBV 20일 상승 (매집 다이버전스)"
+    },
+    "MACD": {
+     "score": 0,
+     "max": 10,
+     "value": -28.568351,
+     "text": "MACD -28.57 / 시그널 -34.52 · 골든크로스 없음"
+    },
+    "주봉": {
+     "score": 0,
+     "max": 10,
+     "value": null,
+     "text": "20주선 하락·60주선 하회"
+    },
+    "쌍바닥": {
+     "score": 30,
+     "max": 30,
+     "value": null,
+     "text": "저점 745 (26일 전) → 740 (3일 전) 차 +0.7% · 사이 반등 고점 822(+10.3%) · 간격 23일"
+    }
+   },
+   "desc": "수이(Move 언어 기반 고속 L1 체인)",
+   "per": null,
+   "per_fwd": null,
+   "pbr": null,
+   "peg": null
+  },
+  {
+   "market": "crypto",
    "sym": "ALGO",
    "ticker": "ALGO",
    "name": "알고랜드",
    "board": "빗썸",
-   "close": 158.0,
+   "close": 157.0,
    "prev_close": 161.0,
    "price_dec": 8,
-   "change_pct": -1.86,
+   "change_pct": -2.48,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -14992,7 +18462,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 18.8,
+   "ret20": 18.0,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -15001,29 +18471,29 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "20주선 상승 전환",
    "wk30_phase": "3단계 천장",
-   "wk30_slope": -2.21,
-   "dd52": -18.1,
-   "cmf": -0.139,
+   "wk30_slope": -2.23,
+   "dd52": -18.7,
+   "cmf": -0.145,
    "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 62.1,
-     "text": "RSI 62.1 · 10일 최저 52.8 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 61.3,
+     "text": "RSI 61.3 · 10일 최저 52.8 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 18.8,
-     "text": "20일 주가 +18.8% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 18.0,
+     "text": "20일 주가 +18.0% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": 6.321474,
-     "text": "MACD +6.32 / 시그널 +5.05 · 골든크로스 없음"
+     "value": 6.241702,
+     "text": "MACD +6.24 / 시그널 +5.04 · 골든크로스 없음"
     },
     "주봉": {
      "score": 10,
@@ -15050,10 +18520,10 @@
    "ticker": "ARB",
    "name": "아비트럼",
    "board": "빗썸",
-   "close": 134.0,
+   "close": 133.0,
    "prev_close": 130.0,
    "price_dec": 8,
-   "change_pct": 3.08,
+   "change_pct": 2.31,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -15064,7 +18534,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 3.9,
+   "ret20": 3.1,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
@@ -15073,29 +18543,29 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "20주선 상승 전환",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -0.98,
-   "dd52": -57.3,
-   "cmf": -0.047,
+   "wk30_slope": -1.0,
+   "dd52": -57.6,
+   "cmf": -0.053,
    "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 43.3,
-     "text": "RSI 43.3 · 10일 최저 39.9 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 42.4,
+     "text": "RSI 42.4 · 10일 최저 39.9 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 3.9,
-     "text": "20일 주가 +3.9% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 3.1,
+     "text": "20일 주가 +3.1% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -5.510127,
-     "text": "MACD -5.51 / 시그널 -5.65 · 골든크로스 없음"
+     "value": -5.589899,
+     "text": "MACD -5.59 / 시그널 -5.67 · 골든크로스 없음"
     },
     "주봉": {
      "score": 10,
@@ -15122,10 +18592,10 @@
    "ticker": "A",
    "name": "볼타",
    "board": "빗썸",
-   "close": 75.5,
+   "close": 75.48,
    "prev_close": 74.13,
    "price_dec": 8,
-   "change_pct": 1.85,
+   "change_pct": 1.82,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -15147,15 +18617,15 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -4.68,
    "dd52": -49.7,
-   "cmf": -0.085,
+   "cmf": -0.08,
    "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 47.7,
-     "text": "RSI 47.7 · 10일 최저 39.1 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 47.6,
+     "text": "RSI 47.6 · 10일 최저 39.1 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
@@ -15166,7 +18636,7 @@
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -1.890606,
+     "value": -1.892201,
      "text": "MACD -1.89 / 시그널 -2.51 · 골든크로스 없음"
     },
     "주봉": {
@@ -15219,7 +18689,7 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -7.82,
    "dd52": -57.8,
-   "cmf": -0.058,
+   "cmf": -0.056,
    "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
@@ -15266,10 +18736,10 @@
    "ticker": "AVAX",
    "name": "아발란체",
    "board": "빗썸",
-   "close": 7725.0,
+   "close": 7665.0,
    "prev_close": 7590.0,
    "price_dec": 8,
-   "change_pct": 1.78,
+   "change_pct": 0.99,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -15280,7 +18750,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 2.9,
+   "ret20": 2.1,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
@@ -15289,29 +18759,29 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -5.9,
-   "dd52": -50.6,
-   "cmf": -0.118,
+   "wk30_slope": -5.92,
+   "dd52": -51.0,
+   "cmf": -0.126,
    "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 44.5,
-     "text": "RSI 44.5 · 10일 최저 39.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 43.2,
+     "text": "RSI 43.2 · 10일 최저 39.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 2.9,
-     "text": "20일 주가 +2.9% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 2.1,
+     "text": "20일 주가 +2.1% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -240.823482,
-     "text": "MACD -240.82 / 시그널 -285.86 · 골든크로스 없음"
+     "value": -245.609807,
+     "text": "MACD -245.61 / 시그널 -286.81 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -15338,10 +18808,10 @@
    "ticker": "DOGE",
    "name": "도지코인",
    "board": "빗썸",
-   "close": 64.77,
+   "close": 64.56,
    "prev_close": 63.04,
    "price_dec": 8,
-   "change_pct": 2.74,
+   "change_pct": 2.41,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -15352,7 +18822,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 3.6,
+   "ret20": 3.3,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
@@ -15362,28 +18832,28 @@
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
    "wk30_slope": -9.85,
-   "dd52": -62.1,
-   "cmf": -0.106,
+   "dd52": -62.2,
+   "cmf": -0.107,
    "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 44.8,
-     "text": "RSI 44.8 · 10일 최저 39.4 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 44.4,
+     "text": "RSI 44.4 · 10일 최저 39.4 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 3.6,
-     "text": "20일 주가 +3.6% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 3.3,
+     "text": "20일 주가 +3.3% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -2.119625,
-     "text": "MACD -2.12 / 시그널 -2.64 · 골든크로스 없음"
+     "value": -2.136377,
+     "text": "MACD -2.14 / 시그널 -2.65 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -15410,10 +18880,10 @@
    "ticker": "HBAR",
    "name": "헤데라",
    "board": "빗썸",
-   "close": 61.85,
+   "close": 61.29,
    "prev_close": 61.26,
    "price_dec": 8,
-   "change_pct": 0.96,
+   "change_pct": 0.05,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -15424,7 +18894,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -1.3,
+   "ret20": -2.2,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
@@ -15433,29 +18903,29 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -8.6,
-   "dd52": -61.6,
-   "cmf": -0.112,
+   "wk30_slope": -8.62,
+   "dd52": -61.9,
+   "cmf": -0.132,
    "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 41.9,
-     "text": "RSI 41.9 · 10일 최저 35.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 40.1,
+     "text": "RSI 40.1 · 10일 최저 35.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -1.3,
-     "text": "20일 주가 -1.3% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+     "value": -2.2,
+     "text": "20일 주가 -2.2% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -2.145466,
-     "text": "MACD -2.15 / 시그널 -2.6 · 골든크로스 없음"
+     "value": -2.190138,
+     "text": "MACD -2.19 / 시그널 -2.61 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -15482,10 +18952,10 @@
    "ticker": "LINK",
    "name": "체인링크",
    "board": "빗썸",
-   "close": 10510.0,
+   "close": 10360.0,
    "prev_close": 10170.0,
    "price_dec": 8,
-   "change_pct": 3.34,
+   "change_pct": 1.87,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -15496,7 +18966,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 11.7,
+   "ret20": 10.1,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -15505,29 +18975,29 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -2.9,
-   "dd52": -48.5,
-   "cmf": 0.034,
+   "wk30_slope": -2.94,
+   "dd52": -49.3,
+   "cmf": 0.023,
    "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 48.3,
-     "text": "RSI 48.3 · 10일 최저 40.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 45.8,
+     "text": "RSI 45.8 · 10일 최저 40.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 11.7,
-     "text": "20일 주가 +11.7% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 10.1,
+     "text": "20일 주가 +10.1% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -226.618732,
-     "text": "MACD -226.62 / 시그널 -324.43 · 골든크로스 없음"
+     "value": -238.584543,
+     "text": "MACD -238.58 / 시그널 -326.82 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -15579,7 +19049,7 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -9.37,
    "dd52": -61.9,
-   "cmf": -0.11,
+   "cmf": -0.103,
    "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
@@ -15651,7 +19121,7 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -7.31,
    "dd52": -56.7,
-   "cmf": 0.368,
+   "cmf": 0.369,
    "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
@@ -15698,10 +19168,10 @@
    "ticker": "SOL",
    "name": "솔라나",
    "board": "빗썸",
-   "close": 82300.0,
+   "close": 81650.0,
    "prev_close": 81300.0,
    "price_dec": 8,
-   "change_pct": 1.23,
+   "change_pct": 0.43,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -15712,7 +19182,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 8.1,
+   "ret20": 7.2,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -15721,29 +19191,29 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -4.16,
-   "dd52": -50.3,
-   "cmf": 0.08,
+   "wk30_slope": -4.18,
+   "dd52": -50.7,
+   "cmf": 0.073,
    "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 48.3,
-     "text": "RSI 48.3 · 10일 최저 40.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 47.1,
+     "text": "RSI 47.1 · 10일 최저 40.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 8.1,
-     "text": "20일 주가 +8.1% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 7.2,
+     "text": "20일 주가 +7.2% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -2050.546065,
-     "text": "MACD -2,051 / 시그널 -3,260 · 골든크로스 없음"
+     "value": -2102.397917,
+     "text": "MACD -2,102 / 시그널 -3,270 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -15766,86 +19236,14 @@
   },
   {
    "market": "crypto",
-   "sym": "SUI",
-   "ticker": "SUI",
-   "name": "수이",
-   "board": "빗썸",
-   "close": 768.0,
-   "prev_close": 754.0,
-   "price_dec": 8,
-   "change_pct": 1.86,
-   "as_of": "12/31 (목)",
-   "as_of_iso": "2026-12-31",
-   "currency": "KRW",
-   "is_us": false,
-   "deep_bottom": null,
-   "deep_bottom_label": null,
-   "total": 30,
-   "stage": 0,
-   "stage1": false,
-   "stage2": false,
-   "ret20": 0.4,
-   "cap1": 40.0,
-   "cap2": 45.0,
-   "cap_state": "2차 이내",
-   "block": "20일 주가 상승(눌림 아님)",
-   "obv_state": "눌림 아님",
-   "db_state": "쌍바닥 성립",
-   "wk_state": "추세 미충족",
-   "wk30_phase": "4단계 하락",
-   "wk30_slope": -7.01,
-   "dd52": -58.8,
-   "cmf": -0.061,
-   "cmf_ok": false,
-   "rsi_ref": 30,
-   "calc": {
-    "RSI": {
-     "score": 0,
-     "max": 25,
-     "value": 44.8,
-     "text": "RSI 44.8 · 10일 최저 39.4 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
-    },
-    "OBV": {
-     "score": 0,
-     "max": 25,
-     "value": 0.4,
-     "text": "20일 주가 +0.4% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
-    },
-    "MACD": {
-     "score": 0,
-     "max": 10,
-     "value": -28.009946,
-     "text": "MACD -28.01 / 시그널 -34.41 · 골든크로스 없음"
-    },
-    "주봉": {
-     "score": 0,
-     "max": 10,
-     "value": null,
-     "text": "20주선 하락·60주선 하회"
-    },
-    "쌍바닥": {
-     "score": 30,
-     "max": 30,
-     "value": null,
-     "text": "저점 745 (26일 전) → 740 (3일 전) 차 +0.7% · 사이 반등 고점 822(+10.3%) · 간격 23일"
-    }
-   },
-   "desc": "수이(Move 언어 기반 고속 L1 체인)",
-   "per": null,
-   "per_fwd": null,
-   "pbr": null,
-   "peg": null
-  },
-  {
-   "market": "crypto",
    "sym": "XLM",
    "ticker": "XLM",
    "name": "스텔라루멘",
    "board": "빗썸",
-   "close": 147.0,
+   "close": 146.0,
    "prev_close": 148.0,
    "price_dec": 8,
-   "change_pct": -0.68,
+   "change_pct": -1.35,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -15856,7 +19254,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -9.3,
+   "ret20": -9.9,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "1차 이내",
@@ -15865,29 +19263,29 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -6.62,
-   "dd52": -60.8,
-   "cmf": -0.222,
+   "wk30_slope": -6.63,
+   "dd52": -61.1,
+   "cmf": -0.236,
    "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 36.5,
-     "text": "RSI 36.5 · 10일 최저 36.5 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (1차 이내)"
+     "value": 35.8,
+     "text": "RSI 35.8 · 10일 최저 35.8 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (1차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -9.3,
-     "text": "20일 주가 -9.3% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+     "value": -9.9,
+     "text": "20일 주가 -9.9% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -5.643446,
-     "text": "MACD -5.64 / 시그널 -5.46 · 골든크로스 없음"
+     "value": -5.723218,
+     "text": "MACD -5.72 / 시그널 -5.47 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -15899,7 +19297,7 @@
      "score": 30,
      "max": 30,
      "value": null,
-     "text": "저점 146 (26일 전) → 147 (0일 전) 차 +0.7% · 사이 반등 고점 169(+15.0%) · 간격 26일"
+     "text": "저점 146 (26일 전) → 146 (0일 전) 차 +0.0% · 사이 반등 고점 169(+15.8%) · 간격 26일"
     }
    },
    "desc": "스텔라(국경 간 저비용 송금 네트워크)",
@@ -15914,10 +19312,10 @@
    "ticker": "XRP",
    "name": "엑스알피(리플)",
    "board": "빗썸",
-   "close": 1030.0,
+   "close": 1025.0,
    "prev_close": 1016.0,
    "price_dec": 8,
-   "change_pct": 1.38,
+   "change_pct": 0.89,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -15928,7 +19326,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": -0.4,
+   "ret20": -0.9,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "2차 이내",
@@ -15937,29 +19335,29 @@
    "db_state": "쌍바닥 성립",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -6.99,
-   "dd52": -52.7,
-   "cmf": -0.107,
+   "wk30_slope": -7.0,
+   "dd52": -52.9,
+   "cmf": -0.116,
    "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 41.3,
-     "text": "RSI 41.3 · 10일 최저 35.8 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
+     "value": 40.4,
+     "text": "RSI 40.4 · 10일 최저 35.8 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (2차 이내)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": -0.4,
-     "text": "20일 주가 -0.4% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
+     "value": -0.9,
+     "text": "20일 주가 -0.9% · OBV 신호 없음 (20일 하락·OBV 20일선 하회)"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -37.387638,
-     "text": "MACD -37.39 / 시그널 -45.81 · 골든크로스 없음"
+     "value": -37.786499,
+     "text": "MACD -37.79 / 시그널 -45.89 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -15986,10 +19384,10 @@
    "ticker": "BTC",
    "name": "비트코인",
    "board": "빗썸",
-   "close": 68632000.0,
+   "close": 68563000.0,
    "prev_close": 65978000.0,
    "price_dec": 8,
-   "change_pct": 4.02,
+   "change_pct": 3.92,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -16000,7 +19398,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 10.6,
+   "ret20": 10.4,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -16009,29 +19407,29 @@
    "db_state": "쌍바닥 없음",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -5.67,
+   "wk30_slope": -5.68,
    "dd52": -43.0,
-   "cmf": 0.025,
+   "cmf": 0.026,
    "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 52.7,
-     "text": "RSI 52.7 · 10일 최저 37.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 52.5,
+     "text": "RSI 52.5 · 10일 최저 37.0 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 10.6,
-     "text": "20일 주가 +10.6% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 10.4,
+     "text": "20일 주가 +10.4% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -1565369.96864,
-     "text": "MACD -1,565,370 / 시그널 -2,921,261 · 골든크로스 없음"
+     "value": -1570874.242144,
+     "text": "MACD -1,570,874 / 시그널 -2,922,362 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -16058,10 +19456,10 @@
    "ticker": "ETH",
    "name": "이더리움",
    "board": "빗썸",
-   "close": 2213000.0,
+   "close": 2200000.0,
    "prev_close": 2133000.0,
    "price_dec": 8,
-   "change_pct": 3.75,
+   "change_pct": 3.14,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -16072,7 +19470,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 15.2,
+   "ret20": 14.5,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -16081,29 +19479,29 @@
    "db_state": "쌍바닥 없음",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -3.88,
-   "dd52": -40.1,
-   "cmf": -0.045,
+   "wk30_slope": -3.9,
+   "dd52": -40.5,
+   "cmf": -0.052,
    "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 57.2,
-     "text": "RSI 57.2 · 10일 최저 43.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 56.4,
+     "text": "RSI 56.4 · 10일 최저 43.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 15.2,
-     "text": "20일 주가 +15.2% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 14.5,
+     "text": "20일 주가 +14.5% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -6428.681107,
-     "text": "MACD -6,429 / 시그널 -39,800 · 골든크로스 없음"
+     "value": -7465.718144,
+     "text": "MACD -7,466 / 시그널 -40,008 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -16130,10 +19528,10 @@
    "ticker": "TRX",
    "name": "트론",
    "board": "빗썸",
-   "close": 385.0,
+   "close": 383.0,
    "prev_close": 385.0,
    "price_dec": 8,
-   "change_pct": 0.0,
+   "change_pct": -0.52,
    "as_of": "12/31 (목)",
    "as_of_iso": "2026-12-31",
    "currency": "KRW",
@@ -16144,7 +19542,7 @@
    "stage": 0,
    "stage1": false,
    "stage2": false,
-   "ret20": 5.5,
+   "ret20": 4.9,
    "cap1": 40.0,
    "cap2": 45.0,
    "cap_state": "상한 초과",
@@ -16153,29 +19551,29 @@
    "db_state": "쌍바닥 없음",
    "wk_state": "추세 미충족",
    "wk30_phase": "4단계 하락",
-   "wk30_slope": -4.07,
-   "dd52": -30.8,
-   "cmf": 0.217,
+   "wk30_slope": -4.08,
+   "dd52": -31.1,
+   "cmf": 0.179,
    "cmf_ok": true,
    "rsi_ref": 30,
    "calc": {
     "RSI": {
      "score": 0,
      "max": 25,
-     "value": 49.9,
-     "text": "RSI 49.9 · 10일 최저 43.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
+     "value": 47.6,
+     "text": "RSI 47.6 · 10일 최저 43.7 (기준 30 미만 진입 없음) · 상한 1차 40/2차 45 (상한 초과)"
     },
     "OBV": {
      "score": 0,
      "max": 25,
-     "value": 5.5,
-     "text": "20일 주가 +5.5% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
+     "value": 4.9,
+     "text": "20일 주가 +4.9% · 20일 주가 상승 — 눌림 구간이 아니라 OBV 신호 무효"
     },
     "MACD": {
      "score": 0,
      "max": 10,
-     "value": -0.92207,
-     "text": "MACD -0.922 / 시그널 -2.63 · 골든크로스 없음"
+     "value": -1.081614,
+     "text": "MACD -1.08 / 시그널 -2.66 · 골든크로스 없음"
     },
     "주봉": {
      "score": 0,
@@ -16227,7 +19625,7 @@
    "wk30_phase": "4단계 하락",
    "wk30_slope": -1.37,
    "dd52": -12.1,
-   "cmf": -0.046,
+   "cmf": -0.05,
    "cmf_ok": false,
    "rsi_ref": 30,
    "calc": {
