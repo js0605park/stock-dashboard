@@ -1,0 +1,22 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>news 360 preview (temporary)</title>
+<style>html,body{margin:0;padding:0;background:#9aa3ad}iframe{display:block;width:360px;height:820px;border:0;background:#fff}</style></head>
+<body><script>
+const q=new URLSearchParams(location.search);
+const t=q.get('t');
+try{ if(t==='dark'||t==='light') localStorage.setItem('tt-theme',t); else if(t==='auto') localStorage.removeItem('tt-theme'); }catch(e){}
+try{ if(q.get('m')) localStorage.setItem('tt-market',q.get('m')); if(q.get('f')) localStorage.setItem('tt-filter',q.get('f')); if(q.get('v')) localStorage.setItem('tt-view',q.get('v')); }catch(e){}
+const f=document.createElement('iframe');
+f.src='index.html'+(location.hash||'');
+f.addEventListener('load',()=>{
+  const s=q.get('s');
+  const tick=()=>{ try{
+    const d=f.contentDocument;
+    if(s==='news'){ const el=d.getElementById('dnewscard'); if(el && !el.hidden){ el.scrollIntoView({block:'start'}); return true } }
+    if(s==='val'){ const el=d.querySelector('.valbar'); if(el){ el.scrollIntoView({block:'start'}); return true } }
+    if(s==='six'){ const el=d.querySelector('.six'); if(el){ el.scrollIntoView({block:'start'}); return true } }
+    if(!s) return true;
+  }catch(e){} return false };
+  let n=0; const iv=setInterval(()=>{ if(tick() || ++n>60) clearInterval(iv) },250);
+});
+document.body.appendChild(f);
+</script></body></html>
