@@ -21,6 +21,7 @@
       try{
         var d=f.contentDocument, ok=false;
         if(s==='si'){ var el=d.querySelector('.sibar'); if(el){ el.scrollIntoView({block:'center'}); ok=true } }
+        if(s==='sup'){ var el=d.querySelector('.supbar'); if(el){ el.scrollIntoView({block:'center'}); ok=true } }
         if(ok){ hits++; if(hits>=16) clearInterval(iv); }
       }catch(e){}
       if(n>90) clearInterval(iv);
