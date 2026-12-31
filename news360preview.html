@@ -6,7 +6,7 @@ const t=q.get('t');
 try{ if(t==='dark'||t==='light') localStorage.setItem('tt-theme',t); else if(t==='auto') localStorage.removeItem('tt-theme'); }catch(e){}
 try{ if(q.get('m')) localStorage.setItem('tt-market',q.get('m')); if(q.get('f')) localStorage.setItem('tt-filter',q.get('f')); if(q.get('v')) localStorage.setItem('tt-view',q.get('v')); }catch(e){}
 const f=document.createElement('iframe');
-f.src='index.html'+(location.hash||'');
+f.src='index.html?cb='+Date.now()+(location.hash||'');
 f.addEventListener('load',()=>{
   const s=q.get('s');
   const tick=()=>{ try{
