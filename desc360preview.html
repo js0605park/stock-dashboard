@@ -3,8 +3,19 @@
 <title>360 preview</title>
 <style>html,body{margin:0;padding:0;background:#9aa3af}iframe{display:block;width:360px;height:820px;border:0;position:absolute;left:0;top:0;background:#fff}</style>
 </head><body>
-<iframe id="fr" src="./index.html#000660.KS" title="preview"></iframe>
+<iframe id="fr" title="preview"></iframe>
 <script>
-try{var k=decodeURIComponent(location.hash.slice(1));if(k)document.getElementById('fr').src='./index.html#'+encodeURIComponent(k)}catch(e){}
+var p=new URLSearchParams(location.search),k='';
+try{k=decodeURIComponent(location.hash.slice(1))}catch(e){}
+var fr=document.getElementById('fr');
+fr.src='./index.html'+(k?'#'+encodeURIComponent(k):'');
+fr.addEventListener('load',function(){
+  try{
+    if(p.get('t')==='dark' && fr.contentWindow.localStorage.getItem('tt-theme')!=='dark'){
+      fr.contentWindow.localStorage.setItem('tt-theme','dark');
+      fr.contentWindow.location.reload();
+    }
+  }catch(e){}
+});
 </script>
 </body></html>
