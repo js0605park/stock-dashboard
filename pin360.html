@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>360 preview</title>
+<style>html,body{margin:0;padding:0;background:#9aa3af}iframe{display:block;width:360px;height:820px;border:0;position:absolute;left:0;top:0;background:#fff}</style>
+</head><body>
+<iframe id="fr" title="preview"></iframe>
+<script>
+var p=new URLSearchParams(location.search),h='';
+try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}
+var fr=document.getElementById('fr');
+fr.src='./index.html'+(h?'#'+encodeURIComponent(h):'');
+fr.addEventListener('load',function(){
+  try{
+    var want=p.get('t');
+    if(want && fr.contentWindow.localStorage.getItem('tt-theme')!==want){
+      fr.contentWindow.localStorage.setItem('tt-theme',want);
+      fr.contentWindow.location.reload();
+      return;
+    }
+    var m=p.get('m');
+    if(m){
+      var b=fr.contentDocument.querySelector('#tabs button[data-m="'+m+'"]');
+      if(b && !b.classList.contains('active')) b.click();
+    }
+  }catch(e){}
+});
+</script>
+</body></html>
