@@ -22,6 +22,7 @@
         if(si>=steps.length){ clearInterval(iv); d.documentElement.setAttribute('data-done','1'); return; }
         var st=steps[si], k=st.split(':')[0], v=st.slice(k.length+1);
         if(k==='market'){ var b=d.querySelector('#tabs button[data-m="'+v+'"]'); if(b){b.click(); si++; waitUntil=Date.now()+800;} return; }
+        if(k==='expand'){ var bx=d.getElementById('distbox'); if(!bx) return; if(!bx.open){ var sm2=bx.querySelector('summary'); if(sm2){sm2.click(); waitUntil=Date.now()+400;} return; } si++; waitUntil=Date.now()+300; return; }
         if(k==='open'){
           var box=d.getElementById('distbox'); if(!box) return;
           if(!box.open){ var sm=box.querySelector('summary'); if(sm){sm.click(); waitUntil=Date.now()+300;} return; }
