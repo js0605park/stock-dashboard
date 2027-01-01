@@ -130,15 +130,19 @@ h1,h2,h3,p{margin:0}
 .breadth .u{background:var(--up)} .breadth .d{background:var(--down)} .breadth .f{background:var(--flat);opacity:.5}
 .bleg{display:flex;justify-content:center;gap:14px;font-size:12px;margin-top:5px;color:var(--dim)}
 .bnote{font-size:12.5px;color:var(--dim);margin-top:8px}
-/* score distribution */
+/* score distribution: 막대를 누르면 해당 구간 종목 시트가 열린다 */
 .dist{margin-top:8px}
-.bars{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;align-items:end;height:64px}
-.bars div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;gap:2px}
-.bars b{font-size:11px;font-weight:750;color:var(--dim)}
-.bars i{display:block;width:100%;max-width:42px;border-radius:6px 6px 3px 3px;min-height:3px}
-.bars small{display:block;font-size:10.5px;color:var(--mute);margin-top:3px}
-.blabels{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
-.blabels small{font-size:10.5px;color:var(--mute);text-align:center}
+.disthint{margin-left:3px;font-size:11px;font-weight:600;color:var(--mute);letter-spacing:-.01em}
+.bars{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;align-items:end;height:86px}
+.dbar{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;gap:2px;margin:0;padding:4px 0 2px;border:0;border-radius:10px;background:none;color:inherit;font:inherit;cursor:pointer;transition:transform .2s var(--spring),background .18s}
+.dbar b{font-size:11px;font-weight:750;color:var(--dim)}
+.dbar i{display:block;width:100%;max-width:42px;border-radius:6px 6px 3px 3px;min-height:3px;transition:filter .15s,transform .2s var(--spring)}
+.dbar small{display:block;font-size:10.5px;color:var(--mute);margin-top:3px;white-space:nowrap}
+.dbar.zero b{color:var(--mute)}
+@media (hover:hover){.dbar:hover{background:var(--surface2)}.dbar:hover i{filter:brightness(1.12);transform:scaleX(1.04)}}
+.dbar:active{transform:scale(.95)}
+.dbar:active i{filter:brightness(1.08)}
+.dbar:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
 
 /* ============ controls ============ */
 .ctrl{position:sticky;top:0;z-index:30;padding:calc(8px + env(safe-area-inset-top)) 0 8px;margin-top:10px}
@@ -864,6 +868,49 @@ body{overscroll-behavior-y:none;min-height:100vh}
   .gd{font-size:13px}
   .ge{font-size:12px;padding:7px 9px 7px 10px}
 }
+
+/* ============ 점수 분포 구간 종목 바텀시트 ============ */
+#distSheet .dshd{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:8px 14px 2px 20px;flex:0 0 auto}
+#distSheet .dshd b{display:block;font-size:19px;font-weight:850;letter-spacing:-.03em;line-height:1.25}
+#distSheet .dshd span{display:block;font-size:12.5px;color:var(--dim);margin-top:3px;line-height:1.4}
+#distSheet .dshd .ib{width:38px;height:38px;background:var(--track);border:0;flex:0 0 auto}
+.dchips{display:flex;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none;padding:6px 14px 2px 20px;flex:0 0 auto}
+.dchips::-webkit-scrollbar{display:none}
+.dchips.sort{flex-wrap:wrap;overflow:visible;padding-top:7px;padding-bottom:8px}
+.dslab{flex:0 0 auto;font-size:11.5px;font-weight:750;color:var(--mute);padding-right:1px}
+.dchip{flex:0 0 auto;display:inline-flex;align-items:center;border:0;border-radius:999px;height:34px;padding:0 12px;font-size:13px;font-weight:750;color:var(--dim);background:var(--surface);cursor:pointer;white-space:nowrap;letter-spacing:-.02em}
+.dchip small{font-size:11px;margin-left:4px;opacity:.7;font-weight:800}
+.dchip.on{background:var(--ink);color:var(--bg)}
+.dchip.on small{opacity:.75}
+.dchips.sort .dchip{height:30px;font-size:12.5px;padding:0 11px}
+#distSheet .sbody{padding:0 14px calc(24px + env(safe-area-inset-bottom))}
+.dcnt{margin:2px 2px 8px;font-size:12px;font-weight:650;color:var(--mute)}
+.dcnt b{color:var(--ink);font-weight:800}
+.dlist{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.drow{display:flex;align-items:center;gap:8px;width:100%;padding:10px 12px;border:0;border-top:1px solid var(--line);background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.drow:first-child{border-top:0}
+@media (hover:hover){.drow:hover{background:var(--surface2)}}
+.drow:active{background:var(--track)}
+.drow:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+.dsc{flex:0 0 40px;display:flex;align-items:baseline;justify-content:center;gap:1px;white-space:nowrap}
+.dsc b{font-size:22px;font-weight:850;letter-spacing:-.05em;line-height:1.1}
+.dsc em{font-style:normal;font-size:10.5px;font-weight:700;color:var(--mute)}
+.dnm{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:3px}
+.dnm>b{font-size:15px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.02em}
+.dnm>b small{font-size:12px;font-weight:600;color:var(--dim);margin-left:3px}
+.dbs{display:flex;flex-wrap:wrap;gap:4px}
+.dbs .pill{font-size:10px;padding:1px 6px;line-height:1.45}
+.dpx{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-end;gap:1px;text-align:right;white-space:nowrap}
+.dpx b{font-size:15px;font-weight:750;letter-spacing:-.02em}
+.dpx i{font-style:normal;font-size:12.5px;font-weight:700}
+.dpx em{font-style:normal;font-size:11px;font-weight:650;color:var(--mute)}
+.dempty{padding:26px 12px 12px;text-align:center;font-size:13.5px;color:var(--dim);line-height:1.6}
+.dempty b{display:block;font-size:15px;font-weight:800;color:var(--ink);margin-bottom:4px}
+.dempty p{margin:0;word-break:keep-all}
+.dquick{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:12px}
+.dquick button{border:1px solid var(--line);border-radius:999px;height:34px;padding:0 13px;background:var(--surface);color:var(--ink);font-size:12.5px;font-weight:750;cursor:pointer;white-space:nowrap}
+.dquick button small{margin-left:4px;color:var(--mute);font-weight:750}
+.dquick button:active{transform:scale(.96)}
 </style>
 </head>
 <body>
@@ -954,6 +1001,18 @@ body{overscroll-behavior-y:none;min-height:100vh}
 </nav>
 
 <div class="scrim" id="scrim" hidden></div>
+
+<!-- 점수 분포 구간 종목 시트 (상세 시트보다 먼저 두어, 행을 누르면 상세가 그 위에 열린다) -->
+<section class="sheet" id="distSheet" hidden role="dialog" aria-modal="true" aria-labelledby="dstitle">
+  <div class="grab" aria-hidden="true"></div>
+  <div class="dshd">
+    <div class="dtt"><b id="dstitle">점수 분포</b><span id="dssub"></span></div>
+    <button class="ib press" id="dsclose" type="button" aria-label="닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="dchips" id="dsbins" role="tablist" aria-label="점수 구간"></div>
+  <div class="dchips sort" id="dssorts" role="group" aria-label="정렬 기준"></div>
+  <div class="sbody" id="dsbody"></div>
+</section>
 
 <section class="sheet" id="detail" hidden role="dialog" aria-modal="true" aria-labelledby="dtitle">
   <div class="grab" aria-hidden="true"></div>
@@ -1056,7 +1115,7 @@ function saveStars(){store.set('tt-stars-v1',JSON.stringify([...stars]))}
 const state={
   market:store.get('tt-market','us'), filter:store.get('tt-filter','s1'),
   sort:store.get('tt-sort','score'), view:store.get('tt-view','list'),
-  detail:null, search:false, mood:null, glossary:false
+  detail:null, search:false, mood:null, glossary:false, dist:null
 };
 if(!MK.concat('holdings').includes(state.market)) state.market='us';
 if(!['s1','s2','new','all','star'].includes(state.filter)) state.filter='s1';
@@ -1412,12 +1471,12 @@ function renderBrief(list){
     ((m.summary||[]).length?'<details class="bsum"><summary>시장 요약</summary>'+m.summary.map(l=>'<p>'+esc(l)+'</p>').join('')+'</details>':'')+
     distHTML(all);
 }
+const DIST_LABELS=['0–19','20–39','40–59','60–79','80–100'];
 function distHTML(all){
   const bins=[0,0,0,0,0]; all.forEach(s=>{if(s.total!=null)bins[Math.min(4,Math.floor(s.total/20))]++});
   const mx=Math.max(1,...bins), cols=['var(--red)','var(--red)','var(--amber)','var(--amber)','var(--green)'];
-  return '<details class="bsum" id="distbox"'+(store.get('tt-dist','0')==='1'?' open':'')+'><summary>점수 분포</summary><div class="dist"><div class="bars" role="img" aria-label="점수 분포 '+bins.map((n,i)=>(i*20)+'점대 '+n+'개').join(', ')+'">'+
-    bins.map((n,i)=>'<div><b>'+n+'</b><i style="height:'+Math.round(n/mx*44)+'px;background:'+cols[i]+';opacity:'+(n?.85:.25)+'"></i></div>').join('')+'</div>'+
-    '<div class="blabels">'+['0–19','20–39','40–59','60–79','80–100'].map(l=>'<small>'+l+'</small>').join('')+'</div></div></details>';
+  return '<details class="bsum" id="distbox"'+(store.get('tt-dist','0')==='1'?' open':'')+'><summary>점수 분포<small class="disthint">막대를 누르면 종목 목록이 열려요</small></summary><div class="dist"><div class="bars" role="group" aria-label="점수 분포 — 막대를 누르면 해당 점수 구간의 종목 목록이 열려요">'+
+    bins.map((n,i)=>'<button type="button" class="dbar'+(n?'':' zero')+'" data-bin="'+i+'" aria-label="'+DIST_LABELS[i]+'점 구간 '+n+'종목 보기"><b>'+n+'</b><i style="height:'+Math.round(n/mx*44)+'px;background:'+cols[i]+';opacity:'+(n?.85:.25)+'"></i><small>'+DIST_LABELS[i]+'</small></button>').join('')+'</div></div></details>';
 }
 function kpi(l,v,sub){return '<div class="kpi"><em>'+esc(l)+'</em><b>'+esc(v)+'</b><i>'+esc(sub)+'</i></div>'}
 
@@ -1796,6 +1855,7 @@ scrim.addEventListener('click',()=>{
   if(state.mood){closeMood();return}
   if(!$('sellsheet').hidden){closeSellSheet();return}
   if(state.detail){closeDetail(false);return}
+  if(state.dist!=null){closeDistSheet();return}
   if(state.search) closeSearch();
 });
 /* swipe down to close */
@@ -1991,7 +2051,7 @@ function peersHTML(s){
 }
 function nextSym(){
   const cur=state.detail; if(!cur) return null;
-  let list=curList.length?curList:[];
+  let list=(state.dist!=null&&distList.length)?distList:(curList.length?curList:[]);
   let i=list.findIndex(x=>x.sym===cur);
   if(i<0){const s=bySym[cur];if(!s)return null;list=marketRank(s).all;i=list.findIndex(x=>x.sym===cur)}
   if(list.length<2) return null;
@@ -2284,6 +2344,79 @@ $('glclear').addEventListener('click',()=>{$('glq').value='';renderGlossary();tr
 $('glchips').addEventListener('click',e=>{const b=e.target.closest('[data-gc]');if(b){glCat=b.dataset.gc;renderGlossary();$('glbody').scrollTop=0}});
 dragClose($('glossarySheet'),closeGlossary);
 
+/* ================================================================ score distribution sheet */
+let distList=[], distSort='score';
+const DIST_SORTS=[['score','점수순','점수 높은 순 · 동점이면 RSI 낮은 순'],['chg','상승순','오늘 등락률 높은 순'],['rsi','RSI 낮은순','RSI 낮은 순']];
+const DIST_SORT_LBL={score:'점수 높은 순',chg:'오늘 등락률 높은 순',rsi:'RSI 낮은 순'};
+function distRsi(s){const v=s.calc&&s.calc.RSI?s.calc.RSI.value:null;return v==null||isNaN(v)?null:Number(v)}
+function distRsiKey(s){const v=distRsi(s);return v==null?999:v}
+const DIST_SORT={
+  score:(a,b)=>(b.total-a.total)||(distRsiKey(a)-distRsiKey(b)),
+  chg:(a,b)=>(b.change_pct??-1e9)-(a.change_pct??-1e9)||(b.total-a.total),
+  rsi:(a,b)=>(distRsiKey(a)-distRsiKey(b))||(b.total-a.total)
+};
+function distBins(all){const c=[0,0,0,0,0]; all.forEach(s=>{if(s.total!=null)c[Math.min(4,Math.floor(s.total/20))]++}); return c;}
+function distStageBadge(s,rsi){
+  const b=stageBadge(stageOf(s),s.total,rsi,s.block);
+  if(b[0].indexOf('p2')===0) return ['p2','2차 바닥'];
+  if(b[0].indexOf('p1')===0) return ['p1','1차 바닥'];
+  if(b[0].indexOf('rsi-over')>=0) return ['p0 rsi-over','RSI 초과'];
+  if(b[0].indexOf('s4-block')>=0) return ['p0 s4-block','4단계 하락'];
+  return ['p0','관망'];
+}
+function distRowHTML(s){
+  const rsi=distRsi(s), sg=distStageBadge(s,rsi);
+  const rsiT=rsi==null?'RSI -':'RSI '+num(rsi,1);
+  return '<button type="button" class="drow" data-sym="'+esc(s.sym)+'" aria-label="'+esc(ttl(s))+' '+s.total+'점, '+esc(sg[1])+', '+rsiT+', 상세 보기">'+
+    '<span class="dsc"><b style="color:'+scoreColor(s.total)+'">'+s.total+'</b><em>점</em></span>'+
+    '<span class="dnm"><b>'+esc(ttl(s))+(sub(s)?' <small>'+esc(sub(s))+'</small>':'')+'</b>'+
+      '<span class="dbs"><i class="pill '+sg[0]+'">'+sg[1]+'</i>'+
+      (s.deep_bottom?'<i class="pill deep">'+esc(s.deep_bottom_label||'🔥 찐바닥')+'</i>':'')+
+      (s.cmf_ok?'<i class="pill cmf" title="CMF(20) '+cmfTxt(s.cmf)+' · 점수 미반영">CMF+</i>':'')+
+      '</span></span>'+
+    '<span class="dpx"><b>'+price(s)+'</b>'+pct(s.change_pct)+'<em>'+rsiT+'</em></span>'+
+    '</button>';
+}
+function renderDistSheet(){
+  if(state.dist==null) return;
+  const all=D.stocks.filter(s=>s.market===state.market);
+  const counts=distBins(all), bin=state.dist, m=D.markets[state.market]||{};
+  const list=all.filter(s=>s.total!=null&&Math.min(4,Math.floor(s.total/20))===bin).sort(DIST_SORT[distSort]||DIST_SORT.score);
+  distList=list;
+  $('dstitle').textContent='점수 분포 · '+DIST_LABELS[bin]+'점';
+  $('dssub').textContent=(m.label||MLABEL[state.market]||'')+' · '+list.length+'종목';
+  $('dsbins').innerHTML=DIST_LABELS.map((l,i)=>'<button type="button" role="tab" class="dchip'+(i===bin?' on':'')+'" aria-selected="'+(i===bin)+'" data-bin="'+i+'" aria-label="'+l+'점 구간, '+counts[i]+'종목 보기">'+l+'<small>'+counts[i]+'</small></button>').join('');
+  $('dssorts').innerHTML='<span class="dslab" aria-hidden="true">정렬</span>'+DIST_SORTS.map(x=>'<button type="button" class="dchip'+(distSort===x[0]?' on':'')+'" data-ds="'+x[0]+'" aria-pressed="'+(distSort===x[0])+'" title="'+x[2]+'" aria-label="'+x[2]+'으로 정렬">'+x[1]+'</button>').join('');
+  const body=$('dsbody');
+  if(!list.length){
+    const other=DIST_LABELS.map((l,i)=>[i,counts[i]]).filter(x=>x[1]>0);
+    body.innerHTML='<div class="dempty"><b>이 구간에 해당하는 종목이 없어요.</b><p>'+DIST_LABELS[bin]+'점 구간에 든 종목이 지금 없어요.'+(other.length?' 다른 구간으로 바로 옮겨 볼 수 있어요.':'')+'</p>'+
+      (other.length?'<div class="dquick">'+other.map(x=>'<button type="button" data-jump="'+x[0]+'">'+DIST_LABELS[x[0]]+'점<small>'+x[1]+'</small></button>').join('')+'</div>':'')+'</div>';
+    return;
+  }
+  body.innerHTML='<p class="dcnt"><b>'+list.length+'</b>종목 · '+DIST_SORT_LBL[distSort]+'</p><div class="dlist">'+list.map(distRowHTML).join('')+'</div>';
+}
+function openDistSheet(bin){
+  if(state.market==='holdings'||!D.markets[state.market]) return;
+  if(!(bin>=0&&bin<=4)) bin=0;
+  state.dist=bin; distSort='score';
+  renderDistSheet();
+  $('dsbody').scrollTop=0; $('dsbins').scrollLeft=0;
+  showSheet($('distSheet'));
+}
+function closeDistSheet(){
+  if(state.dist==null) return;
+  const bin=state.dist;
+  state.dist=null; distList=[];
+  hideSheet($('distSheet'));
+  try{const el=$('brief').querySelector('.dbar[data-bin="'+bin+'"]'); if(el) el.focus({preventScroll:true})}catch(_){}
+}
+$('dsbins').addEventListener('click',e=>{const b=e.target.closest('[data-bin]');if(!b)return;const n=+b.dataset.bin;if(state.dist==null||n===state.dist)return;state.dist=n;renderDistSheet();$('dsbody').scrollTop=0});
+$('dssorts').addEventListener('click',e=>{const b=e.target.closest('[data-ds]');if(!b)return;if(b.dataset.ds===distSort)return;distSort=b.dataset.ds;renderDistSheet();$('dsbody').scrollTop=0});
+$('dsbody').addEventListener('click',e=>{const j=e.target.closest('[data-jump]');if(j){state.dist=+j.dataset.jump;renderDistSheet();$('dsbody').scrollTop=0;return}const r=e.target.closest('.drow');if(r)openDetail(r.dataset.sym)});
+$('dsclose').addEventListener('click',closeDistSheet);
+dragClose($('distSheet'),closeDistSheet);
+
 /* ================================================================ sell sheet */
 function openSellSheet(sym){
   const h=holdingOf(sym); if(!h) return;
@@ -2384,7 +2517,7 @@ $('msclose').addEventListener('click',closeMood);
 $('grid').addEventListener('click',onCardActivate);
 $('grid').addEventListener('click',e=>{const k=e.target.closest('[data-pink]');if(k)pinKey(k.dataset.pink)});
 document.addEventListener('keydown',e=>{
-  if(state.market!=='holdings'||holdOpen||state.detail||state.search||state.glossary||!$('sellsheet').hidden) return;
+  if(state.market!=='holdings'||holdOpen||state.detail||state.search||state.glossary||state.dist!=null||!$('sellsheet').hidden) return;
   if(e.target.closest('input,select,textarea')) return;
   if(/^[0-9]$/.test(e.key)){e.preventDefault();pinKey(e.key)}
   else if(e.key==='Backspace'){e.preventDefault();pinKey('back')}
@@ -2392,6 +2525,7 @@ document.addEventListener('keydown',e=>{
 $('grid').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('.tc,.lr')){e.preventDefault();onCardActivate(e)}});
 $('brief').addEventListener('click',e=>{
   const lk=e.target.closest('#holdLockBtn'); if(lk){lockHoldings();return}
+  const db=e.target.closest('.dbar'); if(db){e.preventDefault();openDistSheet(+db.dataset.bin);return}
   const o=e.target.closest('[data-open]');if(o)openDetail(o.dataset.open)
 });
 $('brief').addEventListener('toggle',e=>{if(e.target.id==='distbox')store.set('tt-dist',e.target.open?'1':'0')},true);
@@ -2407,10 +2541,11 @@ document.addEventListener('keydown',e=>{
     if(state.mood){closeMood();return}
     if(!$('sellsheet').hidden){closeSellSheet();return}
     if(state.detail){closeDetail(false);return}
+    if(state.dist!=null){closeDistSheet();return}
     if(state.search){closeSearch();return}
   }
   if(e.key==='ArrowRight'&&state.detail&&$('sellsheet').hidden&&!e.target.closest('input,select,textarea')){const n=nextSym();if(n)openDetail(n);return}
-  if(e.key==='/'&&!e.target.closest('input,select,textarea')&&!state.search&&!state.glossary){e.preventDefault();openSearch()}
+  if(e.key==='/'&&!e.target.closest('input,select,textarea')&&!state.search&&!state.glossary&&state.dist==null){e.preventDefault();openSearch()}
 });
 window.addEventListener('popstate',()=>{
   if(state.detail) closeDetail(true);
@@ -2433,7 +2568,7 @@ function refresh(manual){
     if(!d||!d.stocks){if(manual)toast('새 데이터를 받지 못했어요');return}
     if(d.generated_at!==D.generated_at){
       ingest(d); HIST=null; histLoading=null;
-      renderHeader(); render(); loadHist().then(()=>render());
+      renderHeader(); render(); if(state.dist!=null) renderDistSheet(); loadHist().then(()=>render());
       toast('새 데이터로 바꿨어요 · '+d.generated_at_label);
     } else if(manual) toast('지금이 최신이에요 · '+D.generated_at_label);
   }).catch(()=>{b.classList.remove('spin');if(manual)toast('새 데이터를 받지 못했어요')});
