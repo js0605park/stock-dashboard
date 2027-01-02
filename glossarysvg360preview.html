@@ -17,6 +17,7 @@
       n++;
       try{
         var d=f.contentDocument;
+        if(p.get('dom')){ var gs=d.getElementById('glossarySheet'); if(gs&&gs.getAttribute('aria-hidden')!=='true') gs.setAttribute('aria-hidden','true'); }
         if(p.get('hide')&&!d.getElementById('pvhide')){ var st=d.createElement('style'); st.id='pvhide'; st.textContent='body>*:not(#glossarySheet):not(#scrim):not(script){display:none!important}'; (d.head||d.documentElement).appendChild(st); }
         var btn=d.getElementById('glossary');
         if(!btn) return;
